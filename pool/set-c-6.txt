@@ -1,256 +1,256 @@
-# collected: 2026-11-27 07:30 KST
-# window: 2026-11-26 00:00 ~ 2026-11-27 07:30 KST
+# collected: 2026-11-30 07:30 KST
+# window: 2026-11-27 00:00 ~ 2026-11-30 07:30 KST
 # part 6 of 6, lines: 250
 # format: date | media | title | url | tags
 # note: 직전 날짜 정기 수집본에 이미 실린 기사는 이 목록에서 제외되어 있음
 
-2026-11-26 10:00 | 디지털투데이 | 美 한국에 과잉생산 관세 15% 제안…협의 미흡하면 상향 | https://www.digitaltoday.co.kr/news/articleView.html?idxno=718311 | c26
-2026-11-26 10:00 | 이뉴스투데이 | 세계가 주목한 파라다이스 ESG 보고서···글로벌 '톱 100' 진입 | http://www.enewstoday.co.kr/news/articleView.html?idxno=2497357 | c48
-2026-11-26 09:58 | 임팩트온 | 【데일리 ESG 정책 브리핑】전환금융 실무기준 확정·자동차 전과정평가 제도화 | https://www.impacton.net/news/articleView.html?idxno=30835 | c3,sw
-2026-11-26 09:58 | megaeconomy.co.kr | 삼부토건, 호남고속철도 공사현장서 근로자 추락 사망 | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574157447575 | c20,c23
-2026-11-26 09:58 | 로이슈 | KT알파, 취약계층 200가구에 방한용품·보양식 지원 | https://www.lawissue.co.kr/view.php?ud=202611260951525657204ead0791_12 | c7
-2026-11-26 09:58 | 파이낸셜뉴스 | 롯데지주, 바이오 사업 성장성 강조…기업가치 제고 속도 | https://www.fnnews.com/news/202611260932130339 | c25
-2026-11-26 09:58 | news.bbsi.co.kr | 대구공공시설관리공단, 행안부 적극행정 경진대회 '대통령상' 수상 | https://news.bbsi.co.kr/news/articleView.html?idxno=4121009 | c34
-2026-11-26 09:58 | weeklytoday.com | [위클리오늘] KCC 소식(11.26) | http://www.weeklytoday.com/news/articleView.html?idxno=803322 | c48,c49
-2026-11-26 09:57 | sports.donga.com | “리조트 같은 정원”…더샵 조경 경쟁력, ‘더샵 천안라크원’에서 이어간다 | https://sports.donga.com/economy/article/all/20261126/135093844/1 | c15
-2026-11-26 09:56 | klnews.co.kr | 현대글로비스, 폐차업계와 손잡고 폐배터리 자원순환 물류망 구축 | https://www.klnews.co.kr/news/articleView.html?idxno=323725 | c5
-2026-11-26 09:56 | domin.co.kr | 덕진연못에 수달이 나타났다 | http://www.domin.co.kr/news/articleView.html?idxno=1576879 | c7
-2026-11-26 09:56 | jbnews.com | 미선나무 꽃 색 관련 후보 유전자 선발…국립산림품종관리센터 연구성과 공유 | https://www.jbnews.com/news/articleView.html?idxno=1516925 | c7
-2026-11-26 09:56 | 팝콘뉴스 | 롯데지주, 바이오 사업 기업가치 제고 본격화…송도 제1공장 가동 앞둬 | http://www.popcornnews.net/news/articleView.html?idxno=141618 | c25
-2026-11-26 09:56 | fntoday.co.kr | 대미 흑자 1천억 달러 돌파에도 관세 15% 상한 방어… 최악 피했다 | https://www.fntoday.co.kr/news/articleView.html?idxno=400363 | c26
-2026-11-26 09:55 | 뉴스핌 | [특징주] 나무가, 50억원 규모 자사주 소각 결정에 13%↑ | https://www.newspim.com/news/view/20261126000326 | c41
-2026-11-26 09:54 | thefairnews.co.kr | 버려지던 즉석밥 용기가 어린이 손에서 시계로 재탄생…CJ제일제당, ‘햇반 똑딱 프로젝트’ 실시 | https://www.thefairnews.co.kr/news/articleView.html?idxno=95570 | c5
-2026-11-26 09:54 | 국제뉴스 | 진보당 "노동자 잇단 사망에도 집행유예"…강력 반발 | https://www.gukjenews.com/news/articleView.html?idxno=3763622 | c20
-2026-11-26 09:54 | hidomin.com | 美 '과잉생산 관세' 한국 15% 유지…25% 인상 여지는 남겨 | https://www.hidomin.com/news/articleView.html?idxno=731107 | c26
-2026-11-26 09:54 | 이데일리 | 위세아이텍, 결산배당 확대·자사주 소각 추진 | https://www.edaily.co.kr/News/Read?newsId=02174646645649656&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c41
-2026-11-26 09:54 | jnilbo.com | S&P, 엔비디아 신용등급 강등 검토…AI 생태계 자금조달 비상 | https://www.jnilbo.com/news/articleView.html?idxno=90000086755 | c44
-2026-11-26 09:52 | 1conomynews.co.kr | 롯데그룹, 롯데바이오로직스 핵심 동력 삼는다…전략적 의미 공유 | https://www.1conomynews.co.kr/news/articleView.html?idxno=51582 | c25
-2026-11-26 09:52 | newsfc.co.kr | 15% 관세 상한 "선방"...호남반도체 등 '25% 인상' 불씨는 남아 | http://www.newsfc.co.kr/news/articleView.html?idxno=82749 | c26
-2026-11-26 09:52 | nextdaily.co.kr | 한국, 15% 관세 상한 방어...호남 반도체 클러스터 지목 '25% 인상' 가능성도 | https://www.nextdaily.co.kr/news/articleView.html?idxno=255338 | c26
-2026-11-26 09:52 | koreareport.co.kr | 삼성전기, 1조7천억 규모 자사주 12월 2일 소각 | https://www.koreareport.co.kr/news/articleView.html?idxno=55169 | c41
-2026-11-26 09:51 | 뉴시스 | 과잉생산 한숨 돌렸더니…"백악관, 韓 쿠팡 9000억대 과징금 비난" | https://www.newsis.com/view/NISX20261126_0003883931 | c26
-2026-11-26 09:50 | imwood.co.kr | 한상준 한국합판보드협회 회장 | https://www.imwood.co.kr/news/articleView.html?idxno=42382 | c1,c15
-2026-11-26 09:50 | ktv.go.kr | 국민 안전·고용·복지까지···AI로 달라지는 공공서비스 | https://www.ktv.go.kr/content/view?content_id=764624 | c16
-2026-11-26 09:50 | spochoo.com | ‘투수 최고 몸값’ 스쿠발, 계약 오피셜 뜬 날 고소당했다…원고 명단에 뉴욕 메츠도, 대체 무슨 일? | http://www.spochoo.com/news/articleView.html?idxno=132452 | c19
-2026-11-26 09:50 | newsworker.co.kr | 예산군, '홍보전산실·노인건강돌봄과' 신설... 205팀 체제 전환 | https://www.newsworker.co.kr/news/articleView.html?idxno=516270 | c20
-2026-11-26 09:50 | 글로벌경제신문 | 기업들 조정장에도 주식시장 '우르르'...때 아닌 '자사주 신드롬' 왜? [AI에 안나오는 e프리즘] | https://www.getnews.co.kr/news/articleView.html?idxno=888512 | c41
-2026-11-26 09:49 | 서울신문 | 최정은 서울시의원 “2030년 기후 약속, 2027년 예산에 답이 있어야”… 서울시 예산안 토론회 참석 | https://www.seoul.co.kr/news/publicnews/local_govern/smc_movement/2026/11/26/20261126500035?wlog_tag3=naver | c3
-2026-11-26 09:48 | 매일일보 | ESG 공시 의무화·탄소 규제 대응…대·중소기업 공급망 상생 해법 모색 | https://www.m-i.kr/news/articleView.html?idxno=2023645 | c14,c25,c26
-2026-11-26 09:48 | 연합뉴스 | 현대글로비스, 폐차 자원 회수·재사용 체계 구축 나선다 | https://www.yna.co.kr/view/AKR20261126042700003?input=1195m | c5
-2026-11-26 09:48 | womentimes.co.kr | KT알파, 취약계층 겨울나기 지원...온열담요 등 전달 | https://www.womentimes.co.kr/news/articleView.html?idxno=108271 | c7
-2026-11-26 09:48 | newsdream.kr | 롯데지주, 송도 바이오 캠퍼스서 IR 개최…CDMO 성장 전략 공유 | http://www.newsdream.kr/news/articleView.html?idxno=123061 | c25
-2026-11-26 09:48 | pointe.co.kr | 美 과잉생산 관세 15% 상한 방어…호남 반도체·디지털 규제 뇌관은 남아 | https://www.pointe.co.kr/news/articleView.html?idxno=88476 | c26
-2026-11-26 09:46 | newsfreezone.co.kr | 전주 시민여객 임금체불, 공공교통 관리체계 도마 | https://www.newsfreezone.co.kr/news/articleView.html?idxno=721437 | c17
-2026-11-26 09:46 | 핀포인트뉴스 | 상생협력재단, 공급망 ESG 규제 대응 상생 전략 모색 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=508274 | c25,c26
-2026-11-26 09:44 | 뷰어스 | 롯데, 바이오 사업에 8830억원 투자…송도 캠퍼스서 IR 개최 | https://theviewers.co.kr/View.aspx?No=4330269 | c25
-2026-11-26 09:44 | mbn.mk.co.kr | 대미 관세 15% 상한 유지…반도체·디지털 뇌관 여전 | http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233012 | c26
-2026-11-26 09:44 | 로이슈 | 파라다이스, 지속가능경영보고서 국제 공모전 금상 수상 | https://www.lawissue.co.kr/view.php?ud=202611260941468298204ead0791_12 | c48
-2026-11-26 09:42 | 더구루 | 롯데웰푸드, '자일리톨 테크' 캠페인 개시…김소현·손준호 부부 전면에 | https://www.theguru.co.kr/news/article.html?no=110230 | sw
-2026-11-26 09:42 | kdfnews.com | 현대글로비스, 폐차서 핵심 자원 회수…자동차 재활용 공급망 구축 추진 | http://www.kdfnews.com/news/articleView.html?idxno=191457 | c5,c6
-2026-11-26 09:42 | 데일리한국 | 천안시의회 윤철상 의원, 행정 효율성·조직문화 개선 촉구 | https://daily.hankooki.com/news/articleView.html?idxno=1429187 | c18
-2026-11-26 09:42 | theopiniontimes.news | 美 과잉생산 관세, 한국엔 15% 상한 유지…합의 이행 미흡하면 25% 검토 | https://theopiniontimes.news/%e7%be%8e-%ea%b3%bc%ec%9e%89%ec%83%9d%ec%82%b0-%ea%b4%80%ec%84%b8-%ed%95%9c%ea%b5%ad%ec%97%94-15-%ec%83%81%ed%95%9c-%ec%9c%a0%ec%a7%80%ed%95%a9%ec%9d%98-%ec%9d%b4%ed%96%89-%eb%af%b8%ed%9d%a1/ | c19,c26
-2026-11-26 09:40 | intn.co.kr | KCC, 지속가능성보고서 12년 연속 우수상…ESG 평가 A등급 획득 | https://www.intn.co.kr/news/articleView.html?idxno=3000530 | c46,c48,c49
-2026-11-26 09:40 | idaegu.com | [환경칼럼] '김치의 날'과 '세계 지중해식 식단의 날' | https://www.idaegu.com/news/articleView.html?idxno=667298 | c7
-2026-11-26 09:40 | imwood.co.kr | 김경중 목재산업단체총연합회 총회장 / 목재산업의 미래를 밝히는 든든한 동반자가 되기를 | https://www.imwood.co.kr/news/articleView.html?idxno=42372 | c15
-2026-11-26 09:40 | 한스경제 | 코레일, 미래 철도 학술세미나 개최...한국철도 '발전 방향' 모색 | http://www.hansbiz.co.kr/news/articleView.html?idxno=886982 | c20
-2026-11-26 09:38 | 한국정경신문 | 현대글로비스, 미래차 폐배터리·소재 공급망 구축..한국자동차해체재활용업협회와 맞손 | https://kpenews.com/View.aspx?No=4330281 | c5
-2026-11-26 09:38 | mstoday.co.kr | AI 수익성 불신 확산…코스피 불안한 반등 | https://www.mstoday.co.kr/news/articleView.html?idxno=200603 | c16
-2026-11-26 09:36 | 브릿지경제 | 현대글로비스, 자동차해체재활용업협회와 ‘맞손’… 폐차 자원순환 확대 | https://www.viva100.com/article/20261126500329 | c6
-2026-11-26 09:36 | 뉴스핌 | 美, 한국 반도체·車·석화 '과잉생산' 불만…15% 관세에 25% 압박 카드 | https://www.newspim.com/news/view/20261126000224 | c26
-2026-11-26 09:36 | kjmbc.co.kr | 전국 염전 전수조사.. '노동관계법 위반' 23곳 적발 | https://kjmbc.co.kr/NewsArticle/1547466 | c26
-2026-11-26 09:35 | 이데일리 | 트럼프 새 관세, 美소비자 지갑 더 얇아지나…"이르면 내년 1월부터" | https://www.edaily.co.kr/News/Read?newsId=02063126645649656&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c26
-2026-11-26 09:35 | 문화일보 | [속보]“불만족시 25% 인상”…미국, 한국에 관세 15% 제안 | https://www.munhwa.com/article/11634248?ref=naver | c26
-2026-11-26 09:34 | mediaus.co.kr | 美 과잉생산 관세 15% 유지 제안…25% 인상 여지 | https://www.mediaus.co.kr/news/articleView.html?idxno=319188 | c26
-2026-11-26 09:34 | 글로벌이코노믹 | 美 새 관세, 자동차·반도체 예외 추진…품목별 부담 달라진다 | https://www.g-enews.com/view.php?ud=2026112609302314509a1f309431_1 | c26
-2026-11-26 09:33 | 더구루 | 한화솔루션, 에어프로덕츠코리아와 PPA 체결…전력거래 신사업 확대 | https://www.theguru.co.kr/news/article.html?no=110219 | sw
-2026-11-26 09:32 | lawtv.kr | 美, 한국에 '관세 최고 25%' 으름장... 반도체·자동차 과잉생산 지목 | https://www.lawtv.kr/news/articleView.html?idxno=61530 | c19,c26
-2026-11-26 09:31 | joseilbo.com | 삼성전기, 1.73조 규모 자사주 소각…증권가 "재평가 기대" [주가동향] | http://www.joseilbo.com/news/news_read.php?uid=580464&class=53&grp= | c41
-2026-11-26 09:30 | 뉴스1 | 공급망 ESG·녹색전환 해법 모색…2026 상생 컨퍼런스 개최 | https://www.news1.kr/industry/sb-founded/6366582 | c14,c25,c26
-2026-11-26 09:30 | tournews21.com | 서울 7호선 청라연장 건설현장 ‘터널 붕락’ 실전 모의훈련... 현장·본부 재난대응 총점검 | https://www.tournews21.com/news/articleView.html?idxno=149336 | c20
-2026-11-26 09:30 | 포쓰저널 | 롯데지주, 8830억 투자 바이오사업으로 기업가치 높인다 | http://www.4th.kr/news/articleView.html?idxno=2122719 | c25
-2026-11-26 09:30 | 피플워치 | 삼성전기, 11년 묵힌 자사주 1.7조…폭락장에 소각한 효과는? | https://www.peoplewatch.co.kr/article/view/ppw202611260002 | c41
-2026-11-26 09:30 | 에너지경제 | [똑똑한한끼] 티젠, 동서식품, 오비맥주, 롯데칠성음료, 샘표, 헥토헬스케어 김석진LAB, CJ제일제당, 연세유업, 우성, 잭 다니엘스, 요기요 | https://www.ekn.kr/web/view.php?key=20261126029334936 | c48
-2026-11-26 09:29 | 노컷뉴스 | 포스코, UN 보고서에 글로벌 인권경영 모범사례 등재…책임경영 주목 | https://www.nocutnews.co.kr/news/6612783?utm_source=naver&utm_medium=article&utm_campaign=20261126092823 | c10,c18,c19,c24,c25,c26,c34
-2026-11-26 09:28 | 아주경제 | 현대글로비스, 폐차에서 자원 찾는다…車 배터리부터 재활용 | https://www.ajunews.com/view/20261126092518308 | c6
-2026-11-26 09:28 | 한국정경신문 | 한국·금호·넥센 타이어 3사, 경영 역량 입증..국가품질경영·지속가능성대회 나란히 수상 | https://kpenews.com/View.aspx?No=4330247 | c46
-2026-11-26 09:26 | 한겨레 | 금색 털 두른 4㎜ 비단벌레…시민과학자가 국내서 처음 발견 | https://www.hani.co.kr/arti/animalpeople/wild_animal/1289170.html | c7
-2026-11-26 09:26 | 산업일보 | 디더블유아이, 현장 중심 시설안전 관리 솔루션으로 안전관리 체계 고도화 | https://kidd.co.kr/news/248274 | c20
-2026-11-26 09:26 | 뉴스1 | 롯데, 바이오에 8830억 투자…송도 1공장 준공·첫 대규모 수주 | https://www.news1.kr/industry/distribution/6366564 | c25
-2026-11-26 09:26 | ceoscoredaily.com | 美, 韓 반도체·자동차 과잉생산 관세 15% 유지…“이행 위반시 25%까지 인상” 압박 | https://www.ceoscoredaily.com/page/view/2026112609094652219 | c26
-2026-11-26 09:26 | kado.net | 美 과잉생산 관세도 '15% 상한' 방어…반도체·디지털 뇌관은 여전 | https://www.kado.net/news/articleView.html?idxno=2087423 | c26
-2026-11-26 09:26 | 더구루 | HD현대 美조선소 설립 프로젝트 속도전…'합작 파트너' 키윗, 로비스트 영입 | https://www.theguru.co.kr/news/article.html?no=110216 | sw
-2026-11-26 09:24 | amenews.kr | 코레일, 고속철도 통합 이후 미래 성장전략 모색 | http://amenews.kr/news/view.php?idx=68858 | c20
-2026-11-26 09:23 | 뉴스1 | 현대글로비스, 자동차해체재활용업협회와 '자원순환' 협력 | https://www.news1.kr/industry/general-industry/6366549 | c5,c6
-2026-11-26 09:22 | ddaily.co.kr | KT알파, 동작구 취약계층 200가구에 겨울나기 지원 | https://www.ddaily.co.kr/page/view/2026112609153910795 | c7
-2026-11-26 09:22 | 브레이크뉴스 | 도선국사는 무엇을 보았을까? 천년을 앞서 내다본 우리 조상들의 지혜 | http://www.breaknews.com/1254056 | c15
-2026-11-26 09:22 | 메트로신문 | 자사주 매입 한도 풀린 사이 기업들 움직일까 | http://www.metroseoul.co.kr/article/20261126500069 | c41
-2026-11-26 09:22 | 브레이크뉴스 | 장동혁 국민의힘 대표 “이재명 정권 헌법 파괴 맞서 싸울 것” 총력전 | http://www.breaknews.com/1254050 | c44
-2026-11-26 09:22 | 노컷뉴스 | 엔비디아, 신용등급 강등되나…S&P와 무디스 평가 엇갈려 | https://www.nocutnews.co.kr/news/6612768?utm_source=naver&utm_medium=article&utm_campaign=20261126092123 | c44
-2026-11-26 09:21 | thetracker.co.kr | 롯데지주, 바이오 사업에 8830억원 투자…송도공장 준공으로 성장 기반 확보 | https://thetracker.co.kr/View.aspx?No=4330250 | c25
-2026-11-26 09:20 | 더구루 | 풀무원, 베트남서 '포카치아 미니피자' 출격…HMR 시장 정조준 | https://www.theguru.co.kr/news/article.html?no=110226 | sw
-2026-11-26 09:20 | 국제뉴스 | 윤철상 천안시의원 "도시공사 괴롭힘 근본 원인 찾아야 청년 정착 지원도 내실화" | https://www.gukjenews.com/news/articleView.html?idxno=3763570 | c18
-2026-11-26 09:20 | bizwnews.com | 캠코, 통영에 잘피 2000주 이식…해양숲 관리에 1000만원 지원 | http://www.bizwnews.com/news/articleView.html?idxno=153156 | c7
-2026-11-26 09:20 | livebiz.today | 글로벌 신평사들, 엔비디아 지배구조 리스크 지적...S&P "신용등급 강등 검토" | https://www.livebiz.today/news/articleView.html?idxno=206908 | c44
-2026-11-26 09:19 | 뉴시스 | [광명소식]박승원 시장, '사회연대경제 성장기' 특강 등 | https://www.newsis.com/view/NISX20261126_0003883681 | c5,sw
-2026-11-26 09:18 | SR타임스 | 롯데지주, 롯데바이오로직스 IR 개최…신성장 동력 육성 '박차' | http://www.srtimes.kr/news/articleView.html?idxno=218670 | c25
-2026-11-26 09:17 | 노컷뉴스 | 현대글로비스, 폐자동차 재활용 협력…자원 선순환 체계 구축 | https://www.nocutnews.co.kr/news/6612765?utm_source=naver&utm_medium=article&utm_campaign=20261126091623 | c6
-2026-11-26 09:17 | mydaily.co.kr | 롯데지주, 바이오 사업 성과 자신감…송도 공장서 기관투자자 IR | https://www.mydaily.co.kr/page/view/2026112609160930143 | c25
-2026-11-26 09:17 | 경향신문 | 미, 한국 3대 메가프로젝트 겨냥 “불합리한 관행”···관세 15% 방어는 했지만 통상 갈등 예고 | https://www.khan.co.kr/article/202611260917001 | c26
-2026-11-26 09:16 | 머니투데이 | 현대글로비스, 폐차 배터리·알루미늄 재활용 공급망 구축 나선다 | https://www.mt.co.kr/industry/2026/11/26/2026112609081166081 | c6
-2026-11-26 09:16 | cnbizm.com | 서울시의회 김정환 의원, 수도계량기의 재질 개선과 친환경 스테인리스 계량기 도입 확대를 주문 | https://www.cnbizm.com/news/articleView.html?idxno=322751 | c15
-2026-11-26 09:16 | wsobi.com | 농협중앙회·산림조합중앙회, 모바일 조합원증 서비스 출시...‘2026년 산림경영지도 우수사례’ 심사 진행 | http://www.wsobi.com/news/articleView.html?idxno=322603 | c2
-2026-11-26 09:16 | ikld.kr | 환경공단, 중남미 페루에 자원순환 정책 수출 확대 도모 | http://www.ikld.kr/news/articleView.html?idxno=344897 | c5
-2026-11-26 09:16 | megaeconomy.co.kr | KT알파, 지역 취약계층 겨울나기 지원…임직원 봉사활동 전개 | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065572046252541 | c7
-2026-11-26 09:16 | 파이낸셜포스트 | 동아제약, 녹색경영 우수기업 선정…기후부 장관상 수상 | https://www.financialpost.co.kr/news/articleView.html?idxno=303268 | c46
-2026-11-26 09:14 | 핀포인트뉴스 | 현대글로비스, 한국자동차해체재활용업협회와 자동차 자원순환 활성화 MOU 체결 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=508243 | c5
-2026-11-26 09:13 | 파이낸셜뉴스 | '맨홀을 한 손으로?'…대구공공시설관리공단 적극행정 대상 수상 | https://www.fnnews.com/news/202611260902579132 | c34
-2026-11-26 09:12 | megaeconomy.co.kr | 최정은 서울시의원 “기후예산 3조원대, 온실가스 감축 효과 검증해야” | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065571490144189 | c3
-2026-11-26 09:12 | ESG경제 | [정책브리핑] 금융위, 전환금융 모범규준 발표…기업 저탄소 전환 지원 | https://www.esgeconomy.com/news/articleView.html?idxno=17551 | c3,sw
-2026-11-26 09:12 | ESG경제 | [해외브리핑] 일본, 데이터센터 투자 급증 속 주민 반발 확산 | https://www.esgeconomy.com/news/articleView.html?idxno=17552 | c3?,sw
-2026-11-26 09:12 | 한스경제 | [사이렌] 삼부토건, 또 사망사고…경영정상화 속 악재 | http://www.hansbiz.co.kr/news/articleView.html?idxno=887424 | c20,c33
-2026-11-26 09:12 | sciencetimes.co.kr | [COP31] ‘화석연료’ 네 글자 지우다 17년 만에 무너진 기후총회, 안탈리아의 침묵이 남긴 과학적 경고 | https://www.sciencetimes.co.kr/news/sn/262719 | c12
-2026-11-26 09:12 | it.chosun.com | 롯데지주, 바이오 사업에 8830억원 투자… “그룹 기업가치 제고 핵심 동력” | https://it.chosun.com/news/articleView.html?idxno=3000000001858 | c25
-2026-11-26 09:12 | 중앙이코노미뉴스 | 美 과잉생산 관세 15% 상한 방어…호남 반도체 클러스터 지목하며 25% 인상 여지 | https://www.joongangenews.com/news/articleView.html?idxno=566698 | c26
-2026-11-26 09:11 | 더구루 | 현대차·아마존, '디지털 판매 동맹' 유럽으로 확대…美 이어 내년 英 출격 | https://www.theguru.co.kr/news/article.html?no=110228 | sw
-2026-11-26 09:10 | imwood.co.kr | 박은식 산림청장 / 목재산업을 밝히는 동반자, 나무신문의 20주년을 축하하며 | https://www.imwood.co.kr/news/articleView.html?idxno=42371 | c15
-2026-11-26 09:09 | ddaily.co.kr | 바이오에 8830억원 투자한 롯데지주…기업가치 제고 동력으로 | https://www.ddaily.co.kr/page/view/2026112609051416180 | c25
-2026-11-26 09:09 | kado.net | ‘젠슨황 복귀’ 엔비디아 신용등급 엇갈린 평가…S&P 강등 검토·무디스 유지 < 국제 < 국내외 < 기사본문 | https://www.kado.net/news/articleView.html?idxno=2087422 | c44
-2026-11-26 09:08 | 연합뉴스 | 상생협력재단, ESG 규제 대응 위한 공급망 협력 방안 모색 | https://www.yna.co.kr/view/AKR20261126031700030?input=1195m | c25
-2026-11-26 09:08 | 매일일보 | KT알파, 취약계층 200가구에 겨울나기 지원…주거환경 개선도 | https://www.m-i.kr/news/articleView.html?idxno=2023617 | c7
-2026-11-26 09:08 | globalepic.co.kr | 평택도시공사노조 제7대 위원장에 강면구 당선…찬성률 96.15% | https://www.globalepic.co.kr/view.php?ud=2026112515503742885f69d33b22_29 | c18
-2026-11-26 09:08 | 매일일보 | 롯데지주, 송도 바이오 캠퍼스서 IR 개최…신성장 동력 육성 속도 | https://www.m-i.kr/news/articleView.html?idxno=2023626 | c25
-2026-11-26 09:08 | 데일리한국 | 롯데지주, 송도 바이오캠퍼스서 IR 개최…8830억 투자 성과 공유 | https://daily.hankooki.com/news/articleView.html?idxno=1429203 | c25
-2026-11-26 09:08 | 서울경제TV | 자사주 1일 매수 한도 풀렸지만…‘단기 반짝’ 넘어 증시 버팀목 될까 | https://www.sentv.co.kr/article/view/sentv202611260025 | c41
-2026-11-26 09:07 | 헤럴드경제 | 자원 회수·재생원료 재사용…현대글로비스, 車 자원 선순환 생태계 조성 팔 걷는다 | https://biz.heraldcorp.com/article/10949757?ref=naver | c5
-2026-11-26 09:06 | 아주경제 | LG전자, 인도법인 3700억 추가 지분 매각…미래 투자·주주환원 '실탄' 확보 | https://www.ajunews.com/view/20261126084601133 | c38
-2026-11-26 09:06 | 국제뉴스 | 울산시설공단, 시민 중심 서비스로 '국가품질혁신상 수상'...2년 연속 | https://www.gukjenews.com/news/articleView.html?idxno=3763542 | c20
-2026-11-26 09:06 | 이로운넷 | 롯데지주, 바이오 사업 성장성 강조…롯데바이오로직스 기업가치 제고 기대 | https://www.eroun.net/news/articleView.html?idxno=96573 | c25
-2026-11-26 09:06 | press9.kr | 롯데지주, 롯데바이오로직스 송도 제1공장서 IR 개최 | http://www.press9.kr/news/articleView.html?idxno=87049 | c25
-2026-11-26 09:06 | 이코노믹리뷰 | 美, 韓 과잉생산 관세 근거로 정부 지원·인프라 계획 지목 | https://www.econovill.com/news/articleView.html?idxno=758563 | c26
-2026-11-26 09:06 | news.dealsitetv.com | [뉴욕 브리핑] AI 투자 불안에 널뛰기…나스닥 0.6% 하락 | https://news.dealsitetv.com/articles/179188 | c44
-2026-11-26 09:04 | 아시아경제 | 현대글로비스, 폐차 자원 재활용 확대…자동차 순환경제 구축 | https://view.asiae.co.kr/article/2026112609042386441 | c5,c6
-2026-11-26 09:04 | 뉴스클레임 | 호텔롯데 대한민국 지속가능성보고서상 수상 | https://www.newsclaim.co.kr/news/articleView.html?idxno=3084278 | c46,sw
-2026-11-26 09:04 | newsdream.kr | 파라다이스, 美 스포트라이트 어워드 ESG 부문 '금상' | http://www.newsdream.kr/news/articleView.html?idxno=123038 | c48
-2026-11-26 09:03 | 더구루 | 하나은행 인니법인, 3분기 누적 순익 454억원…전년比 13%↑ | https://www.theguru.co.kr/news/article.html?no=110227 | sw
-2026-11-26 09:03 | ddaily.co.kr | 美 추가 관세 리스크 해소…현대차·기아 한숨 돌렸다 | https://www.ddaily.co.kr/page/view/2026112522005144990 | c26
-2026-11-26 09:02 | 이데일리 | 다비오, 포스코인터내셔널 인니 팜농장에 AI 모니터링 솔루션 공급 | https://www.edaily.co.kr/News/Read?newsId=01889286645649656&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c10,c9
-2026-11-26 09:02 | globalepic.co.kr | 성남시, 英 그린 애플 어워즈 최고상…영국 외 기관 첫 수상 | https://www.globalepic.co.kr/view.php?ud=2026112513194342405f69d33b22_29 | c7
-2026-11-26 09:01 | 전자신문 | 에니트, 'AI·광센서'로 컨베이어 중대재해 잡는다 | https://www.etnews.com/20261125000611 | c20
-2026-11-26 09:01 | 전자신문 | 다비오, 포스코인터내셔널 인니 팜 자회사에 'AI 농장 모니터링' 솔루션... | https://www.etnews.com/20261125000517 | c10,c9
-2026-11-26 09:00 | 조선비즈 | 다비오, 포스코인터내셔널 인니 PT BIA에 AI 기반 팜농장 모니터링 솔루션 공급 | https://biz.chosun.com/industry/business_info/2026/11/26/DS4AXHLCUVFAXB2BCJLJSOTJRA/?utm_source=naver&utm_medium=original&utm_campaign=biz | c10,c9
-2026-11-26 09:00 | 국제뉴스 | 월드비전, 기후변화대응 포럼 개최…지역사회 역량 강화 논의 | https://www.gukjenews.com/news/articleView.html?idxno=3763498 | c13
-2026-11-26 09:00 | seoultimes.news | [뉴스 앤 데이터] HDC그룹 상장 4사, 1년 새 이사회 재편…사내이사 줄고 독립이사 유지 | https://www.seoultimes.news/news/article.html?no=2000102225 | c36
-2026-11-26 09:00 | 국제뉴스 | 도봉구, ESD 국제포럼 개최…5개국 150여 명 참여 | https://www.gukjenews.com/news/articleView.html?idxno=3763477 | c5
-2026-11-26 09:00 | 국제뉴스 | 광명시, 사회연대경제기업 76개서 216개로…마주센터 개관 | https://www.gukjenews.com/news/articleView.html?idxno=3763442 | c5
-2026-11-26 09:00 | 아시아경제 | 다비오, 포스코인터내셔널 인니 팜 자회사 PT BIA에 'AI 농장 모니터링' 솔루션 공급 | https://view.asiae.co.kr/article/2026112510311846277 | c10,c9
-2026-11-26 09:00 | magazine.hankyung.com | 젠슨 황 복귀했는데...엔비디아 또 '날벼락'? | https://magazine.hankyung.com/business/article/202611261174b | c44
-2026-11-26 08:59 | 데일리안 | [11월 26일(목) 오늘, 서울시] 농가에 새로운 유통망 확보 지원…구매상담회 개최 | https://www.dailian.co.kr/news/view/1719860/?sc=Naver | c7
-2026-11-26 08:59 | magazine.hankyung.com | 대미 흑자 두 배로 불었는데…한국, 美 관세 15% 방어 | https://magazine.hankyung.com/business/article/202611261175b | c26
-2026-11-26 08:58 | 더구루 | 美코어위브, 메타 GPU 담보 45억 달러 대출채권 매각 추진…모건스탠리·MUFG 주관 | https://www.theguru.co.kr/news/article.html?no=110207 | sw
-2026-11-26 08:58 | jejusori.net | [기고] 제주 곶자왈서 시작하는 새로운 도약...자연의 변화를 읽는다 | https://www.jejusori.net/news/articleView.html?idxno=508681 | c7
-2026-11-26 08:58 | financialreview.co.kr | [역사속 오늘리뷰] 11월 26일 락희산업 탄생, LX인터내셔널 73년의 변신 | http://www.financialreview.co.kr/news/articleView.html?idxno=46610 | c10
-2026-11-26 08:58 | 뉴시스 | 전교조 경북지부 새 지부장에 진광우…사무처장 박은주 | https://www.newsis.com/view/NISX20261126_0003883650 | c19
-2026-11-26 08:58 | m-economynews.com | 美 AI 칩 수출 규제 여파...글로벌 금융사, 아시아 데이터센터 대출 제동 | https://www.m-economynews.com/news/article.html?no=73595 | c25
-2026-11-26 08:58 | 이코노미스트 | ‘최악은 피했다’ 美, 과잉생산관세 한국 15% 유지...코스피 상승 출발 | https://economist.co.kr/article/view/ecn202611260003 | c26
-2026-11-26 08:57 | 데일리브리프 | [금융그룹/현대차②] 현대차와 정태영-정명이 부부의 "완벽한 지배" | https://www.dailybrief.co.kr/news/articleView.html?idxno=7418 | c42,c44
-2026-11-26 08:56 | 핀포인트뉴스 | 미국 AI 칩 규제에 66억 달러 대출도 지연…SK하이닉스·한미반도체 영향은? | https://www.pinpointnews.co.kr/news/articleView.html?idxno=508230 | c25
-2026-11-26 08:56 | ziksir.com | 과잉생산 관세 15%선에 한숨 돌린 韓…美, 반도체·車 육성책에 ‘25% 카드’ 만지작 | https://www.ziksir.com/news/articleView.html?idxno=154732 | c26
-2026-11-26 08:52 | 더구루 | 한화에어로 美법인 함정사업 개발 총괄 사임…영입 1년 9개월만 | https://www.theguru.co.kr/news/article.html?no=110222 | sw
-2026-11-26 08:51 | 더구루 | 뉴럴링크 BCI 기술, '피보탈 임상' 美FDA 승인 획득…상용화 속도 | https://www.theguru.co.kr/news/article.html?no=110211 | sw
-2026-11-26 08:50 | news.lghellovision.net | 무안 KTX 공사장서 60대 작업자 추락해 숨져 | http://news.lghellovision.net/news/articleView.html?idxno=563783 | c20
-2026-11-26 08:50 | catchnews.kr | 11월 25일 주식시장 주요공시 | https://www.catchnews.kr/news/articleView.html?idxno=130998 | c20
-2026-11-26 08:50 | 더구루 | 美, 과잉생산 이유로 韓·中·日·EU 등 14개 경제권에 신규 관세 추진 | https://www.theguru.co.kr/news/article.html?no=110209 | c26,sw
-2026-11-26 08:50 | livebiz.today | 美 과잉생산 관세 발표...韓 '15% 상한' 지켰지만 반도체·車 지원정책 표적 | https://www.livebiz.today/news/articleView.html?idxno=206907 | c26
-2026-11-26 08:49 | 조선비즈 | 현대모비스, 돈 들여 램프사업 파는 이유는…키움證 “피지컬 AI 전환 가속” | https://biz.chosun.com/stock/stock_general/2026/11/26/UGXSVSBU6NEYRNPKEARH2SE4ZU/?utm_source=naver&utm_medium=original&utm_campaign=biz | c40
-2026-11-26 08:48 | 뉴스1 | KT알파, 취약계층 200가구 겨울나기 지원…온열담요·보양식 전달 | https://www.news1.kr/industry/distribution/6366462 | c7
-2026-11-26 08:48 | 파이낸셜뉴스 | 日 "관세 15%는 합의대로" 美, 투자 부진 땐 20% 압박 | https://www.fnnews.com/news/202611260841382534 | c26
-2026-11-26 08:48 | 이데일리 | 피스피스스튜디오, 100억원 규모 자사주 소각 완료…발행주식 12.95% 감소 | https://www.edaily.co.kr/News/Read?newsId=01846646645649656&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c41
-2026-11-26 08:46 | jasm.co.kr | NH證 "SJG세종, 하이브리드·신차 사이클·주주환원 3박자" | https://www.jasm.co.kr/news/view/326528/?sc=Naver | c38
-2026-11-26 08:46 | ikunkang.com | [건강핫라인]최신 건강 습관 총정리 | https://www.ikunkang.com/news/articleView.html?idxno=51755 | c9
-2026-11-26 08:46 | 아시아투데이 | 트럼프, 선거 참패에도 관세 공세…한델스블라트 “자해적 광기”·블룸버그 “물가·성장 악영향” | https://www.asiatoday.co.kr/kn/view.php?key=20261126010010152 | c26
-2026-11-26 08:46 | 서울경제TV | ‘1000억 달러 대미 흑자’ 관세 부메랑 피했다…美 관세 상한 15% 사수 | https://www.sentv.co.kr/article/view/sentv202611260013 | c26
-2026-11-26 08:46 | 연합인포맥스 | "현대모비스 램프 매각, 최대 4조 주식매수청구권 변수…유동성 확보목적 아냐" < 자동차 < 증권 < 기사본문 | https://news.einfomax.co.kr/news/articleView.html?idxno=4446596 | c40
-2026-11-26 08:46 | 딜사이트 | 이찬진의 PEF 현미경 점검 마무리…대형20 중소10 | https://dealsite.co.kr/articles/172221 | c42
-2026-11-26 08:44 | 더구루 | LG엔솔, 폴란드 공장 AI 에이전트 도입…2028년 제조 효율 50%↑ 목표 | https://www.theguru.co.kr/news/article.html?no=110205 | sw
-2026-11-26 08:44 | 한겨레 | 미 무역대표 ‘과잉생산 관세’ 근거로 “한국 정부 지원·인프라 계획... | https://www.hani.co.kr/arti/international/international_general/1289164.html | c26
-2026-11-26 08:42 | 이투데이 | 현대글로비스, 폐차 자원순환 공급망 구축…사용 후 배터리 재활용 확대 | https://www.etoday.co.kr/news/view/2653111 | c5,c6
-2026-11-26 08:42 | tournews21.com | 파주FC, 창단 첫해부터 임금체불 ‘구단 존립 위기’… 고준호 “누가 책임질 것인가” | https://www.tournews21.com/news/articleView.html?idxno=149332 | c17
-2026-11-26 08:42 | 딜사이트 | 박종복 빠지면 보수위 요건 미달…신한금융 이사회 재편 급해졌다 | https://dealsite.co.kr/articles/173405 | c36
-2026-11-26 08:42 | 대한경제 | [부산ㆍ경남 대학 브리핑 모음(11월26일)] 동아대 자유전공 신입생, 멘토... | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611251930346020668 | c15
-2026-11-26 08:42 | 매일일보 | 충남도, 공무직 전 직종 정년연장… 2030년 65세 적용 | https://www.m-i.kr/news/articleView.html?idxno=2023517 | c19
-2026-11-26 08:42 | newsmap.co.kr | 파라다이스 ESG 보고서, 국제 어워드 금상 수상 | https://www.newsmap.co.kr/news/articleView.html?idxno=5798 | c48
-2026-11-26 08:38 | jasm.co.kr | 삼부토건, 호남고속철도 공사 현장서 중대재해…1명 사망 | https://www.jasm.co.kr/news/view/326525/?sc=Naver | c20
-2026-11-26 08:38 | 매일일보 | 안성시, 공무원노조와 '2026년 단체협약' 맺고 29개 안건 합의 | https://www.m-i.kr/news/articleView.html?idxno=2023528 | c19
-2026-11-26 08:38 | 서울경제TV | 삼성전기, 시가 1조 7319억원 규모 자사주 전량 소각 | https://www.sentv.co.kr/article/view/sentv202611260008 | c41
-2026-11-26 08:38 | 핀포인트뉴스 | 엔비디아 등급 강등 현실화할까… HBM·AI 전력 인프라 수혜주 다시 따져보니 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=508218 | c44
-2026-11-26 08:37 | 한국경제 | 10조원대 증안펀드 확대 논의…"코스피200·코스닥150 투입 유력" | https://www.hankyung.com/article/2026112609676 | c38
-2026-11-26 08:36 | 아시아타임즈 | 美, 한국산 ‘과잉생산 관세’ 최대 15%…반도체·車 압박 지속 | https://www.asiatime.co.kr/article/20261126500025 | c26
-2026-11-26 08:34 | beyondpost.co.kr | 월드비전, 국무조정실과 ‘2026 기후변화대응 포럼’ 개최 | http://www.beyondpost.co.kr/view.php?ud=20261126083112388246a9e4dd7f_30 | c13
-2026-11-26 08:34 | 문화일보 | ‘젠슨황이 리스크?’…S&P, 엔비디아 신용등급 강등 경고 | https://www.munhwa.com/article/11634217?ref=naver | c44
-2026-11-26 08:32 | jejusori.net | 청년 다섯이 말하는 제주살이의 빈칸 | https://www.jejusori.net/news/articleView.html?idxno=508667 | c5
-2026-11-26 08:32 | 이데일리 | KT알파, 동작구 취약계층 200가구에 온열담요·보양식 전달 | https://www.edaily.co.kr/News/Read?newsId=01804006645649656&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c7
-2026-11-26 08:32 | 신아일보 | "청렴은 규정이 아닌 문화"…충남도립대, 반부패 교육으로 조직 신뢰 높인다 | https://www.shinailbo.co.kr/news/articleView.html?idxno=5087924 | c18
-2026-11-26 08:32 | 매일일보 | 인천시, SK인천석유화학 사업장에 협력사 상생협력 안전행복관 개관 | https://www.m-i.kr/news/articleView.html?idxno=2023398 | c20
-2026-11-26 08:32 | slist.kr | 호텔롯데, 지속가능성보고서상→파라다이스, ESG 보고서 금상 수상 | https://www.slist.kr/news/articleView.html?idxno=784928 | c48
-2026-11-26 08:30 | 한스경제 | 美 '과잉생산 관세' 예고…韓 15% 유지에도 25% 인상 여지 | http://www.hansbiz.co.kr/news/articleView.html?idxno=887404 | c26
-2026-11-26 08:24 | 파이낸셜뉴스 | 월드비전, 기후변화대응 포럼 개최…지역 기후적응 사업 확대 논의 | https://www.fnnews.com/news/202611260809256220 | c13
-2026-11-26 08:24 | press9.kr | SK하이닉스, 주주환원 100조 추진…현금배당 30조·자사주 소각 60조 규모 | http://www.press9.kr/news/articleView.html?idxno=87031 | c41
-2026-11-26 08:22 | 글로벌이코노믹 | [개장 전 주요 공시] SK하이닉스·삼성전기·한국전력공사·아시아나항공 등 | https://www.g-enews.com/view.php?ud=202611260804082933923c501012_1 | c20,c21,c38
-2026-11-26 08:22 | 중앙이코노미뉴스 | 美 과잉생산 관세에도 韓 15% 상한 유지...산업계 '안도' | https://www.joongangenews.com/news/articleView.html?idxno=566662 | c26
-2026-11-26 08:21 | 국민일보 | 美, 호남 반도체 정책 거론하며 “과도한 정부지원” 관세율 25% 인상 거론 | https://www.kmib.co.kr/article/20261126500049 | c26
-2026-11-26 08:20 | 이뉴스투데이 | 박승원 광명시장, '월간 광명사경'서 사회연대경제 발전 방향 제시 | http://www.enewstoday.co.kr/news/articleView.html?idxno=2497326 | c5
-2026-11-26 08:20 | 대한경제 | [단독] “사고사망만인율 통보 취소”… 첫 판결 나왔다 | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611260819505800686 | c20,c21?,c23?
-2026-11-26 08:18 | 더벨 | [더벨][thebell interview] "AI 기술·사업 위험 함께 검토…이사회 노하... | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611231345411720104851 | c36
-2026-11-26 08:18 | 더벨 | [더벨][이슈 & 보드] iM금융, 독립이사 5명→9명…회장 승계도 이사회가... | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611231019439760107616 | c36,c44,c45
-2026-11-26 08:18 | newsroad.co.kr | [로드픽] 美, 韓 등 14개국에 과잉생산 관세 추진…한미 합의에도 25% 인상 압박 | http://www.newsroad.co.kr/news/articleView.html?idxno=68472 | c19,c26
-2026-11-26 08:18 | tfmedia.co.kr | [전문가 칼럼] 2026년 12월 지방노동감독 확대와 사업주 대응사항 | https://www.tfmedia.co.kr/news/article.html?no=209104 | c20,c21,c32
-2026-11-26 08:18 | tjb.co.kr | [T나는 경제] '과잉생산 관세' 韓 15% 상한 방어…25% 상향여지 으름장 | https://www.tjb.co.kr/news05/bodo/view/id/106534 | c26
-2026-11-26 08:18 | 글로벌이코노믹 | [김대호 인물] 젠슨황 복귀 역풍?... 엔비디아 신용등급 전망 강등 | https://www.g-enews.com/view.php?ud=202611260813378462906806b77b_1 | c44
-2026-11-26 08:17 | 더구루 | 아누아, 日 도쿄·오사카·나고야서 팝업…열도 오프라인 접점 확대 | https://www.theguru.co.kr/news/article.html?no=110224 | sw
-2026-11-26 08:16 | 더구루 | 더본코리아, 태국 CP그룹과 손잡고 동남아 공략…TBK 소스 양념육 4종 론칭 | https://www.theguru.co.kr/news/article.html?no=110223 | sw
-2026-11-26 08:16 | 아시아투데이 | 미, 한국 관세 12.5%→15% 인상 추진…약속 이행 미흡 땐 최대 25% | https://www.asiatoday.co.kr/kn/view.php?key=20261126010010127 | c26
-2026-11-26 08:14 | 파이낸셜포스트 | 삼성생명, '실적 한파' 속 성장세...홍원학 '내년 M&A·밸류업' 기대감 | https://www.financialpost.co.kr/news/articleView.html?idxno=286108 | c38
-2026-11-26 08:14 | amnews.co.kr | 대동, '2026 ESG 평가' 2년 연속 통합 A등급 | http://www.amnews.co.kr/news/articleView.html?idxno=75852 | c48,c49
-2026-11-26 08:10 | beyondpost.co.kr | 우성, ‘2026 대한민국 지속가능성보고서상’ 수상 | http://www.beyondpost.co.kr/view.php?ud=20261126080808911346a9e4dd7f_30 | c48,c49
-2026-11-26 08:08 | amnews.co.kr | 산림청, '제3회 산림 ESG 우수사례 공모전' 열어 | http://www.amnews.co.kr/news/articleView.html?idxno=75851 | c7
-2026-11-26 08:08 | cstimes.com | [소비자의 선택] 진에어, ESG 4년 연속 A…소비자 혜택·노선 확대 | https://www.cstimes.com/news/articleView.html?idxno=729401 | c18,c48
-2026-11-26 08:08 | EBN | 美 USTR, 한국 '과잉생산 관세' 반도체·자동차 지원 정조준…15% 상한 유지 | https://www.ebn.co.kr/news/articleView.html?idxno=1733022 | c19
-2026-11-26 08:07 | 뉴스1 | EU, 美 새 관세에 반발…"유럽은 과잉생산 원천 아냐…15% 상한 지켜야" | https://www.news1.kr/world/europe/6366338 | c26
-2026-11-26 08:06 | 더구루 | "해외서 현금 대신 갤럭시"…삼성전자·비자, 아태 QR 결제 개시 | https://www.theguru.co.kr/news/article.html?no=110213 | sw
-2026-11-26 08:06 | 이데일리 | 中 "과잉생산은 허구"…美 14개국 관세 인상안에 '반발' | https://www.edaily.co.kr/News/Read?newsId=01758086645649656&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c26
-2026-11-26 08:03 | 서울경제 | 대미 관세 15% 상한 사수…김정관 “선방 이상의 선방” | https://www.sedaily.com/article/20119101?ref=naver | c26
-2026-11-26 08:03 | YTN | 선거 참패에도 못 놓는 관세 집착...대중 협상 지렛대? | https://www.ytn.co.kr/_ln/0104_202611260803363124 | c26
-2026-11-26 08:02 | taxtimes.co.kr | 미국 무역법 제301조, 새로운 관세 전략의 중심에 서다(상) | https://www.taxtimes.co.kr/news/article.html?no=277930 | c26
-2026-11-26 08:02 | 파이낸셜포스트 | 15% 막았지만 반도체 정조준…미국, 한국에 25% 인상 여지·301조 '압박' | https://www.financialpost.co.kr/news/articleView.html?idxno=303246 | c26
-2026-11-26 08:00 | 이뉴스투데이 | 인천시설공단, 2년 연속 대통령상 쾌거 | http://www.enewstoday.co.kr/news/articleView.html?idxno=2497289 | c16
-2026-11-26 08:00 | 서울파이낸스 | [김범수 사법리스크 ①] 카카오, 金 항소심 무죄에 신규 투자 '긍정기류' - 서울파이낸스 | https://www.seoulfn.com/news/articleView.html?idxno=643897 | c30
-2026-11-26 08:00 | thebigdata.co.kr | 신한금융, 4대 금융지주중 10월 소비자 관심도 상승률 83.1%로 1위 | https://www.thebigdata.co.kr/view.php?ud=202611252217516295d0a8833aad_23 | c38
-2026-11-26 08:00 | smartbizn.com | [기업 DNA 대해부] BGF리테일 ②3세 형제 경영과 현장의 그늘···'지배구조'와 '상생'의 두 숙제 | https://www.smartbizn.com/news/articleView.html?idxno=160047 | c44
-2026-11-26 08:00 | banronbodo.com | [주간 미디어동향] 한국일보 대표이사 사장에 손용석 선임 外 | https://www.banronbodo.com/news/articleView.html?idxno=33432 | c44
-2026-11-26 07:58 | 글로벌경제신문 | 美, 中ㆍEU 등 14개 경제주체에 과잉생산 관세…韓 15% 상한 유지 | https://www.getnews.co.kr/news/articleView.html?idxno=888503 | c26
-2026-11-26 07:57 | JTBC | '15% 상한' 유지한 미국…이번엔 '과잉생산 관세' 예고 | https://news.jtbc.co.kr/article/NB12329866?influxDiv=NAVER | c26
-2026-11-26 07:55 | 매일노동뉴스 | 민주노총 위원장 선거 양경수·엄길용 후보 결선 | https://www.labortoday.co.kr/news/articleView.html?idxno=237950 | sw
-2026-11-26 07:54 | 연합뉴스 | '사람 중심 도시' 해법…세계스마트시티기구 상파울루 총회 개막 | https://www.yna.co.kr/view/AKR20261126014900371?input=1195m | c5
-2026-11-26 07:54 | 이데일리 | "韓 관세 보고서에 웬 태국?"…美, 문장 '복붙' 정황 | https://www.edaily.co.kr/News/Read?newsId=01735126645649656&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c26
-2026-11-26 07:54 | 한겨레 | S＆P, 엔비디아 신용등급 강등 검토…젠슨 황 복귀로 지배구조 우려 | https://www.hani.co.kr/arti/international/globaleconomy/1289162.html | c44
-2026-11-26 07:54 | jasm.co.kr | "경영·지배구조 악화"...S&P, 엔비디아 신용등급 강등 검토 | https://www.jasm.co.kr/news/view/326519/?sc=Naver | c44
-2026-11-26 07:53 | 서울경제 | 기업 넘어 업종 묶는 교섭, 양극화 해법 될까 [양종곤의 노동 톺아보기] / 서울경제 | https://www.sedaily.com/article/20119097?ref=naver | c19
-2026-11-26 07:52 | 아시아경제 | 파라다이스, 국제 ESG 보고서 평가 금상… 글로벌 톱100 진입 | https://view.asiae.co.kr/article/2026112606141598120 | c48
-2026-11-26 07:50 | delighti.co.kr | 미국, '과잉생산 관세' 부과방안 발표...한국 15% 상한 유지 | https://www.delighti.co.kr/news/articleView.html?idxno=125650 | c26
-2026-11-26 07:50 | 더팩트 | 美, 한국 포함 14개국 '과잉생산 관세'…韓 15% 상한 유지 | https://news.tf.co.kr/read/world/2393498.htm | c26
-2026-11-26 07:50 | fntoday.co.kr | 美, 산업 생산과잉 조사 완료…한국·중국·EU 등 14개 경제권 추가 관세 추진 | https://www.fntoday.co.kr/news/articleView.html?idxno=400353 | c26
-2026-11-26 07:48 | 에너지데일리 | 자원안보기금 신설·고압가스 시공자격 강화…에너지 공급망 안전망 확충 추진 | https://www.energydaily.co.kr/news/articleView.html?idxno=205492 | c16
-2026-11-26 07:48 | bizwnews.com | 교보증권, 지속가능성보고서상 5년 연속 수상…국제 공시기준 반영 | http://www.bizwnews.com/news/articleView.html?idxno=153161 | c46
-2026-11-26 07:48 | 아시아경제 | 부산 남구시설관리공단, 국제 안전보건경영 인증 첫 취득 | https://view.asiae.co.kr/article/2026112606100180750 | c20
-2026-11-26 07:48 | slownews.kr | 만점자 급증, 의사냥이-간호냥이도 있었나: 슬로우레터 11월26일. | https://slownews.kr/170219 | c26
-2026-11-26 07:48 | 이투데이 | 키움證 "현대모비스 램프 매각, 현금 확보 아닌 신사업 재편…순현금유출 감내해도 완주" | https://www.etoday.co.kr/news/view/2653067 | c40
-2026-11-26 07:45 | 서울경제 | 부산시 신임 감사위원장에 이정민 변호사 | google:서울경제#7f0bacc4 | sw
-2026-11-26 07:44 | 한국일보 | S&P, 엔비디아 신용등급 강등 경고… "이사회 독립성 훼손됐을 수도" | https://www.hankookilbo.com/news/article/A2026112607370000188?did=NA | c36,c44
-2026-11-26 07:44 | knnews.co.kr | 밀양 정착 돕는 ‘다문화 매니저’ | https://www.knnews.co.kr/news/articleView.php?idxno=1555987 | c34
-2026-11-26 07:42 | jejunews.com | 레미콘부터 아스콘까지 '친환경으로'…제주에 부는 '녹색바람' | http://www.jejunews.com/news/articleView.html?idxno=2229074 | c5
-2026-11-26 07:40 | 아주경제 | [아주증시포커스] [이슈&분석] 널뛰는 엔비디아 주가, 진짜 바닥은 어딜까 外 | https://www.ajunews.com/view/20261126073706905 | c20
-2026-11-26 07:00 | 서울파이낸스 | 11월 26일 개장 전 주요 공시 | https://www.seoulfn.com/news/articleView.html?idxno=643947 | c20,c21,c38
-2026-11-26 06:54 | newdaily.co.kr | S&P, 엔비디아 신용등급 강등 검토 … 젠슨 황 복귀에도 지배구조 논란 | https://www.newdaily.co.kr/site/data/html/2026/11/26/2026112650013.html | c44
-2026-11-26 06:00 | 경향신문 | [단독]프랑스 성소수자 인권대사 “한국 같은 민주국가에 차별금지법 없다니 의아” | google:경향신문#bdeed74b | sw
-2026-11-26 01:03 | marketscreener.com | EU Commission clears French sustainable wine pricing deal | google:marketscreener.com#f86ff2f2 | cgb1
-2026-11-26 01:03 | YTN | '황당한 근로감독관' , 사업주에게 부당해고 노동자 고소권유? [사건X파일] | https://www.ytn.co.kr/_ln/0103_202611260103431983 | c18
+2026-11-27 11:24 | ESG경제 | LIG D&A, 네덜란드 6·25 참전용사 찾아...“당신의 헌신 기억합니다” | https://www.esgeconomy.com/news/articleView.html?idxno=17576 | sw
+2026-11-27 11:24 | datanet.co.kr | 위세아이텍, 자사주 소각 추진 ··· 주주환원 정책 강화 | https://www.datanet.co.kr/news/articleView.html?idxno=300633 | c41
+2026-11-27 11:22 | 연합인포맥스 | [USTR 보고서 해부] "노동권 보장하라"…친노동 앞세운 美 | https://news.einfomax.co.kr/news/articleView.html?idxno=4446948 | c19,c26
+2026-11-27 11:21 | 블로터 | 황병우, 체질개선 '합격점'…iM금융 이사회가 그릴 다음 3년 | https://www.bloter.net/news/articleView.html?idxno=679853 | c36,c44
+2026-11-27 11:21 | 뉴스핌 | 김원기 의정부시장, 한·중·일 청년 저탄소 포럼서 녹색성장 의지 밝혀 | https://www.newspim.com/news/view/20261127000374 | c2
+2026-11-27 11:20 | ibabynews.com | [청소년뉴스] 청소년 돌봄부터 디지털 시민교육까지…청소년활동 우수사례 한자리에 外 | https://www.ibabynews.com/news/articleView.html?idxno=157388 | c7
+2026-11-27 11:18 | sisaweek.com | [조작기소 특검 후보] 민주당 이임성·혁신당 이정훈 추천… 국힘은 거부 | https://www.sisaweek.com/news/articleView.html?idxno=239220 | c19?
+2026-11-27 11:16 | koreaittimes.com | 에쓰오일, 정유 넘어 종합 에너지·화학기업으로…9.3조 ‘샤힌 프로젝트’가 여는 새로운 50년 | https://www.koreaittimes.com/news/articleView.html?idxno=159530 | c16
+2026-11-27 11:16 | 서울경제TV | 조명자 경기도의원, 건설현장 임금체불 막는다…경기도 감독 강화 | https://www.sentv.co.kr/article/view/sentv202611270081 | c17
+2026-11-27 11:14 | ikld.kr | 환경산업기술원-제주도, '탄소중립 및 녹색경제' 맞손 | http://www.ikld.kr/news/articleView.html?idxno=345029 | c1
+2026-11-27 11:14 | news.ifm.kr | 손끝 하나 대지 않아도 ‘상해죄’… 고(故) 강수빈 간호사 사건으로 본 ‘태움’ 처벌의 첫 선례와 법적 쟁점 [굿모닝 인천-이승기 변호사의 사건수첩] | https://news.ifm.kr/news/articleView.html?idxno=485704 | c18
+2026-11-27 11:12 | newswatch.kr | [초점] 포스코 장인화, 녹록지 않은 연임 가도…사업장 사망사고·노사 갈등 '걸림돌' | http://www.newswatch.kr/news/articleView.html?idxno=82101 | c20,c23
+2026-11-27 11:12 | 글로벌이코노믹 | LG전자 인도네시아, 4개 도시 순회 AI 세탁기 체험전 개최 | https://www.g-enews.com/view.php?ud=2026112622154443158c1ed9d56c_1 | c5
+2026-11-27 11:12 | 한겨레 | 14개월간 파충류 16만마리 국내에 들여왔다… 대다수 ‘개인사육용’ | https://www.hani.co.kr/arti/animalpeople/wild_animal/1289394.html | c7
+2026-11-27 11:12 | 기계설비신문 | 고용부, 전국 8개 권역서 건설기계･장비별 사고 예방 노하우 공유 | https://www.kmecnews.co.kr/news/articleView.html?idxno=53020 | c23
+2026-11-27 11:12 | mediaus.co.kr | '사추위 미구성' 방송법 위반·제재 법정으로 끌고가는 연합TV | https://www.mediaus.co.kr/news/articleView.html?idxno=319215 | c44
+2026-11-27 11:10 | 서울경제TV | 하락장에 꺼낸 자사주 카드…주주환원 효과 커질까 | https://www.sentv.co.kr/article/view/sentv202611270100 | c41
+2026-11-27 11:10 | autodaily.co.kr | 삼성SDI, 자사주 351만주 소각⋯주주가치 제고 속도 낸다 | https://www.autodaily.co.kr/news/articleView.html?idxno=602501 | c41
+2026-11-27 11:10 | 브레이크뉴스 | 의왕시, 포일습지 생태복원으로 자연환경대상 장관상 | http://www.breaknews.com/1254583 | c7
+2026-11-27 11:08 | 내일신문 | 지역 양극화 해소에 범정부 역량 결집 | https://www.naeil.com/news/read/610366?ref=naver | c5
+2026-11-27 11:08 | goodmorningcc.com | [세븐데이즈] AI 부정행위 못 막고 사학비리 못 잡고…교육부는 무엇을 했나 | https://www.goodmorningcc.com/news/articleView.html?idxno=456686 | c18
+2026-11-27 11:06 | ikld.kr | 동서발전, 청년농업인 친환경 영농 기반 지원 | http://www.ikld.kr/news/articleView.html?idxno=345026 | c2
+2026-11-27 11:06 | dailylog.co.kr | 현대글로비스, 폐차 자원 재활용 생태계 넓힌다 | http://www.dailylog.co.kr/news/articleView.html?idxno=26927 | c5
+2026-11-27 11:04 | 비즈니스코리아 | 산림청-지방정부, 2030 온실가스 감축 목표 머리맞대 | https://www.businesskorea.co.kr/news/articleView.html?idxno=282363 | c3
+2026-11-27 11:04 | koreaittimes.com | 삼성카드, 배당성향 50%로 높인다… 자사주 소각으로 주주환원 강화 | https://www.koreaittimes.com/news/articleView.html?idxno=159526 | c41
+2026-11-27 11:04 | yonhapnewstv.co.kr | '관세 방아쇠' 당긴 트럼프…"자해 행위" 비판 | http://www.yonhapnewstv.co.kr/news/MYH202611271103591Ri | c26
+2026-11-27 11:03 | 헤럴드경제 | 스틱인베스트먼트, ESG 평가 3년 연속 최상위 | https://biz.heraldcorp.com/article/10951505?ref=naver | c25
+2026-11-27 11:02 | discoverynews.kr | 인천대공원 습지원, 멸종위기종 보금자리로…생태 보전·나눔 실천 | https://www.discoverynews.kr/news/articleView.html?idxno=1108095 | c7
+2026-11-27 11:02 | 팝콘뉴스 | 오뚜기, 해외 매출 두 자릿수 성장에도 수익성·안전관리 과제 부각 | http://www.popcornnews.net/news/articleView.html?idxno=141831 | c20,c9
+2026-11-27 11:00 | 에너지데일리 | [분석] 국토 균형성장·탄소중립 통합 추진…정부, '5극 3특' 중심 국토·환경계획 연계 강화 | https://www.energydaily.co.kr/news/articleView.html?idxno=205547 | c1,c14,c15,c7
+2026-11-27 11:00 | newstnt.com | 충북도의회, '금강수계 주민지원사업비 감액 재검토 및 제도 개선 촉구 건의안' 채택 | https://www.newstnt.com/news/articleView.html?idxno=730919 | c16
+2026-11-27 10:58 | 이로운넷 | ［기획］ 정읍시, 직불금·농기계·공동출하 지원…농가 경영안정부터 판로 확대까지 | https://www.eroun.net/news/articleView.html?idxno=96733 | c15
+2026-11-27 10:56 | 한스경제 | 재계, 자사주 지운다…달라지는 경영권 공식 | http://www.hansbiz.co.kr/news/articleView.html?idxno=887941 | c41
+2026-11-27 10:56 | 이데일리 | 거버넌스포럼 “김용범 위원장 내정 환영…자본시장 개혁 적임자” | https://www.edaily.co.kr/News/Read?newsId=01964726645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c38
+2026-11-27 10:54 | weeklytoday.com | [위클리오늘] 의정부시, 겨울철 기습 강설 대비 강화 | http://www.weeklytoday.com/news/articleView.html?idxno=803779 | c2
+2026-11-27 10:54 | 뷰어스 | [ESG리포트] 한샘, ‘공간개선 1000호’ 영상 산업통상부장관상 수상 外 | https://theviewers.co.kr/View.aspx?No=4332299 | c7
+2026-11-27 10:52 | 임팩트온 | 골드스탠다드, 식품 기부·할인 판매도 탄소크레딧으로 인정 추진 | https://www.impacton.net/news/articleView.html?idxno=30870 | sw
+2026-11-27 10:52 | 에너지데일리 | [초점] ESS 중앙계약시장 1194MW 우선협상 대상 선정… 재생e 확대·전력망 안정화 속도 | https://www.energydaily.co.kr/news/articleView.html?idxno=205565 | c16
+2026-11-27 10:50 | 임팩트온 | 우버, 고유가에 전기차 운행 역대 최대…차값보다 충전 접근성이 걸림돌 | https://www.impacton.net/news/articleView.html?idxno=30871 | sw
+2026-11-27 10:49 | 지디넷코리아 | 락스타게임즈 영국 사업장, 노조 인정안 부결…참여 직원 75.3% 반대 | https://zdnet.co.kr/view/?no=20261127090617 | c19
+2026-11-27 10:48 | 조선비즈 | 사전할당량 줄고 가격은 뛰고… 철강업계, 늘어난 탄소배출권 비용 부담에 ‘시름’ | https://biz.chosun.com/industry/company/2026/11/27/ETGESKZQ6JDMRK57KR3YCMZL7U/?utm_source=naver&utm_medium=original&utm_campaign=biz | c14,c2
+2026-11-27 10:48 | 파이낸셜뉴스 | 맹꽁이·금개구리·남생이 사는 곳…인천대공원 습지원, 도심 속 생태 보고 | https://www.fnnews.com/news/202611271035576681 | c7
+2026-11-27 10:48 | aitimes.kr | 캐나다, 소버린 AI 경쟁력 강화에 7억 캐나다달러 추가 투입…AI 컴퓨팅 지원기금 10억 달러로 확대 | https://www.aitimes.kr/news/articleView.html?idxno=42917 | c16
+2026-11-27 10:47 | ESG경제 | 김용범號 ‘자본시장 대전환 위원회’…증시 체질개선 주도권 민간에 | https://www.esgeconomy.com/news/articleView.html?idxno=17574 | sw
+2026-11-27 10:46 | smedaily.co.kr | 삼성SDI 1.4조 자사주 전량 소각 발표에 주가 급등 | http://www.smedaily.co.kr/news/articleView.html?idxno=366711 | c41
+2026-11-27 10:46 | the-biz.co.kr | 제조 경쟁력 입증… 콜마그룹, 국가품질경영대회 8관왕 | http://www.the-biz.co.kr/news/articleView.html?idxno=732269 | c16
+2026-11-27 10:44 | ccreview.co.kr | 소나무가 죽어간다…베어내는 방제에서 지켜내는 방제로 | https://www.ccreview.co.kr/news/articleView.html?idxno=363863 | c7
+2026-11-27 10:44 | 한스경제 | 은행권 세대교체 본격화...70년대생 경영진 전진배치 | http://www.hansbiz.co.kr/news/articleView.html?idxno=887906 | c42
+2026-11-27 10:42 | discoverynews.kr | 서울시의회 노연수 의원, 창동 S-DBC 조성 대비 RE100 특구 및 재생에너지 공급 대책 수립 촉구 | https://www.discoverynews.kr/news/articleView.html?idxno=1108086 | c4
+2026-11-27 10:42 | 세계일보 | 아세즈와오·페루공학자협회, 판교서 국제환경세미나… 공동선언 채택 | https://www.segye.com/newsView/20261127505093?OutUrl=naver | c5
+2026-11-27 10:40 | 비즈니스포스트 | 기후총회 개최국 호주 '2035 온실가스 감축 목표' 달성 난망, 자국 내 불... | https://www.businesspost.co.kr/BP?command=article_view&num=453093 | c3
+2026-11-27 10:40 | 서울신문 | 노연수 서울시의원 “창동 S-DBC 성공하려면 RE100부터 준비해야”… 재생에너지 공급 전략 마련 촉구 | https://www.seoul.co.kr/news/publicnews/local_govern/smc_movement/2026/11/27/20261127500080?wlog_tag3=naver | c4
+2026-11-27 10:40 | news2day.co.kr | [공시 Pick] 대성창투, 10억 자사주 취득 소식에 6%대 강세 | https://www.news2day.co.kr/article/20261127500097 | c41
+2026-11-27 10:40 | gosiweek.com | 서울지방변호사회, 30일 국회서 법무 혁신 전략 세미나...′기업 법무, 비용 아닌 미래 성장 투자로′ | https://www.gosiweek.com/article/1065577032557283 | c20
+2026-11-27 10:39 | 뉴시스 | 고산 침엽수 3종 종자 4천립, 백두대간 시드볼트에 보존 | https://www.newsis.com/view/NISX20261127_0003885862 | c7
+2026-11-27 10:38 | paxetv.com | 미선나무 꽃 색깔 비밀 푼다···우수 품종 개발 기반 마련 | http://www.paxetv.com/news/articleView.html?idxno=288062 | c7
+2026-11-27 10:36 | 브릿지경제 | 국토·행안부, 지역 양극화 해소 속도…‘5극3특’ 성장거점 육성 논의 | https://www.viva100.com/article/20261127500212 | c5
+2026-11-27 10:35 | 노컷뉴스 | 노영희 "최민희, 당원권 정지 1년이 기본…경징계하면 오히려 분란"[뉴스락] | https://www.nocutnews.co.kr/news/6613552?utm_source=naver&utm_medium=article&utm_campaign=20261127103436 | c44
+2026-11-27 10:34 | newscham.net | AI 거품 붕괴의 서막: 주가 하락에서 경제 불황으로 | https://newscham.net/130232/ | c5?
+2026-11-27 10:33 | 데일리안 | 인구감소지역 기본서비스 보장·중소기업 자금공급…지역격차 완화 해법 모색 | https://www.dailian.co.kr/news/view/1720501/?sc=Naver | c5
+2026-11-27 10:32 | 데일리환경 | 사막의 밤앵무새부터 바닷속 해초밭까지, 호주 생태연구 성과 공개 | https://www.dailyt.co.kr/newsView/dlt202611270010 | c7
+2026-11-27 10:32 | tokenpost.kr | 디파이 TVL 682억 달러 전주比 1.9% 감소…스카이·에이브 증가세 | https://www.tokenpost.kr/news/insights/445208 | c51
+2026-11-27 10:30 | smartbizn.com | 한샘, 공간개선 1000호 성과로 CSR 대상···산업부장관상 수상 | https://www.smartbizn.com/news/articleView.html?idxno=160823 | c7
+2026-11-27 10:29 | 매일경제 | 정부, 지방 기업·인재 유치할 ‘지역 대표사업’ 발굴 | https://www.mk.co.kr/article/12219975 | c5
+2026-11-27 10:28 | 한스경제 | 남동발전, 평창에 150MW 대규모 태양광…RE100 공급 본격화 | http://www.hansbiz.co.kr/news/articleView.html?idxno=887923 | c4
+2026-11-27 10:28 | 국제뉴스 | 남원시의회 농업 기후변화 대응 연구 마무리…내년 연구용역 추진 | https://www.gukjenews.com/news/articleView.html?idxno=3764946 | c13
+2026-11-27 10:28 | widedaily.com | [특징주] 온코닉테라퓨틱스, 이사회 독립성 강화·자큐보 처방 성장 부각에 1만1700원대 돌파 | https://www.widedaily.com/news/articleView.html?idxno=304967 | c36,c44
+2026-11-27 10:28 | MTN | 강원랜드, AI 단속부터 재난 대응·산업유산 보존까지 | https://news.mtn.co.kr/article/2026112517191089638 | c20
+2026-11-27 10:26 | newsinside.kr | AI가 생산·재고관리 바꿨다…콜마그룹, 품질혁신 8개상 | https://www.newsinside.kr/news/articleView.html?idxno=5057932 | c16
+2026-11-27 10:24 | wsobi.com | 제약·뷰티업계, 임직원 대상 ‘제주 고향사랑기부제’ 홍보행사 성료·‘이뮨셀엘씨주’ 컨퍼런스 개최·국가품질경영대회서 8관왕 달성 | http://www.wsobi.com/news/articleView.html?idxno=322703 | c16
+2026-11-27 10:24 | 뉴데일리경제 | 美 '과잉생산 관세'에 K-푸드 불똥 … 관세 부담 '12.5→최대 25%' | https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750067.html | c26
+2026-11-27 10:24 | amenews.kr | 중기중앙회, 中企 공정거래 환경 조성 촉구 | http://amenews.kr/news/view.php?idx=68885 | c43
+2026-11-27 10:22 | 에너지데일리 | 학교환경교육, 기후위기 대응 실천교육으로 전환…관계부처·교육청 협력 강화 | https://www.energydaily.co.kr/news/articleView.html?idxno=205560 | c7
+2026-11-27 10:22 | 시사CAST | 호텔롯데, 지속가능성보고서 부문 최고 등급 ‘플래티넘’…전 세계 출품작 종합 순위 25위 | http://www.sisacast.kr/news/articleView.html?idxno=102447 | c16
+2026-11-27 10:20 | it.donga.com | “건설폐기물, 사람과 자연을 위한 친환경 자재로” 호반그룹과 에코리믹스·웝스·위플랜트의 오픈이노베이션 성과 | https://it.donga.com/110025/ | c15,c7
+2026-11-27 10:18 | 하이뉴스 | AI 산업은 왜 한 사람에게 흔들리나 | https://www.hinews.co.kr/view.php?ud=202611271013408077cd8b879b3c_48 | c44
+2026-11-27 10:16 | bizwork.co.kr | 국토부·행안부, 지역격차 완화 과제 구체화 논의 | https://www.bizwork.co.kr/news/articleView.html?idxno=421238 | c5
+2026-11-27 10:16 | 국민일보 | 美 새 관세율 시행 땐 평균 과세율 13.9%…대법 위헌 판결 전으로 | https://www.kmib.co.kr/article/20261127500102 | c26
+2026-11-27 10:16 | 피플워치 | [불편한 질문] 자본시장 개혁 맡은 김용범..그런데 메리츠 부회장은 적임자일까? | https://www.peoplewatch.co.kr/article/view/ppw202611270004 | c44
+2026-11-27 10:15 | 머니투데이 | "5극3특 키우고 지역금융 활성화"… 국토·행안부, 양극화대응 TF 2차회의 | https://www.mt.co.kr/estate/2026/11/27/2026112709284637388 | c5
+2026-11-27 10:12 | 더팩트 | 영주 홍교천 7.5㎞ 생태하천으로 되살린다…303억 원 투입 | https://news.tf.co.kr/read/national/2394153.htm | c7
+2026-11-27 10:12 | 중앙이코노미뉴스 | 美 트럼프, 젠슨 황 엔비디아 복귀 개입에 역풍…핵심 지지층 마가 진영도 반발 | https://www.joongangenews.com/news/articleView.html?idxno=567091 | c44
+2026-11-27 10:12 | nownews.seoul.co.kr | “여성들 피임 덕분에 회사 채용 쉬워져”…글로벌 기업인 충격 발언 [핫이슈] | https://nownews.seoul.co.kr/news/newsView.php?id=20261127601002&wlog_tag3=naver | c45
+2026-11-27 10:10 | 메트로신문 | ASEZ WAO, 페루공학자협회와 기후위기 대응 '국제환경세미나' 개최 | http://www.metroseoul.co.kr/article/20261126500693 | c5
+2026-11-27 10:10 | 중앙이코노미뉴스 | "美 투자는 지원, 해외 증설은 불공정"...301조 관세 이중잣대 지적 | https://www.joongangenews.com/news/articleView.html?idxno=567087 | c26
+2026-11-27 10:10 | taxtimes.co.kr | ''회계사들의 올림픽' WCOA 2026 성료…"한국의 회계개혁 경험 세계와 공유" | https://www.taxtimes.co.kr/news/article.html?no=277958 | c44
+2026-11-27 10:08 | ttlnews.com | 한샘, '2026 CSR 필름 페스티벌 어워드' 사회적 책임 부문 대상 수상 | http://www.ttlnews.com/news/articleView.html?idxno=3166979 | c7
+2026-11-27 10:07 | 아시아경제 | 경복대, '대한민국 미래 건축문화대상'서 학교 시설부문 대상 | https://view.asiae.co.kr/article/2026112710071267137 | c15
+2026-11-27 10:06 | news.tvchosun.com | 고용노동부, '건설기계·장비사고 예방' 릴레이 세미나…현장 노하우 공유 | https://news.tvchosun.com/site/data/html_dir/2026/11/27/2026112790100.html | c23
+2026-11-27 10:06 | 포쓰저널 | 상미당홀딩스, AI 접목해 그룹 준법경영 강화 | http://www.4th.kr/news/articleView.html?idxno=2122820 | c43
+2026-11-27 10:04 | newsway.co.kr | 이남우 거버넌스포럼 회장 "김용범 발탁 환영···메리츠식 밸류업 확산해야" | https://www.newsway.co.kr/news/view?ud=2026112709564967808 | c38
+2026-11-27 10:04 | kmaeil.com | 경기도, 에너지 절약 정책 성과 입증···전국 광역자치단체 1위 | https://www.kmaeil.com/news/articleView.html?idxno=660030 | c15
+2026-11-27 10:02 | 아주경제 | 정부, 지역격차 완화 위한 산업·주거·교통 연계방안 논의 | https://www.ajunews.com/view/20261126163651278 | c5
+2026-11-27 10:02 | livesnews.com | 광릉숲 찾은 붉은빛 겨울철새들 | https://www.livesnews.com/news/article.html?no=66444 | c7
+2026-11-27 10:02 | 국제뉴스 | 국립수목원, 광릉숲 겨울철새 3종 소개…양진이·멋쟁이새 등 | https://www.gukjenews.com/news/articleView.html?idxno=3764941 | c7
+2026-11-27 10:02 | joongboo.com | [금주의 군포시] 주선 만남에 277명 몰려…미혼남녀 17쌍 커플 탄생 外 | https://www.joongboo.com/news/articleView.html?idxno=363743568 | c18
+2026-11-27 10:02 | sejungilbo.com | '회계사들의 올림픽' WCOA 2026 성료...122년 역사상 첫 한국 개최 | https://www.sejungilbo.com/news/articleView.html?idxno=61317 | c44
+2026-11-27 10:01 | 헤럴드경제 | 건설현장 사망사고 4건 중 1건은 기계·장비 탓…노동부, 사고예방 교육 강화 | https://biz.heraldcorp.com/article/10951341?ref=naver | c23
+2026-11-27 10:01 | 더팩트 | 李정부, 수도권·지방 격차 줄인다…성장거점 육성 구체화 | https://news.tf.co.kr/read/economy/2393817.htm | c5
+2026-11-27 10:01 | 헤럴드경제 | 정부, 지역격차 완화 대책 구체화…5극3특 거점·지역 금융 논의 [부동산360] | https://biz.heraldcorp.com/article/10950458?ref=naver | c5
+2026-11-27 10:01 | 노컷뉴스 | "대표 브랜드과제를 찾아라"…지역간 격차 완화 방안 발굴 | https://www.nocutnews.co.kr/news/6613485?utm_source=naver&utm_medium=article&utm_campaign=20261127100036 | c5
+2026-11-27 10:00 | 비건뉴스 | 탄소중립포인트, 인천e음과 연계할까…인천연구원 제안 | https://www.vegannews.co.kr/news/article.html?no=412027 | c1
+2026-11-27 10:00 | 이뉴스투데이 | 경복대학교, '2027 대한민국 미래 건축문화대상' 학교시설 부문 대상 | http://www.enewstoday.co.kr/news/articleView.html?idxno=2498025 | c15
+2026-11-27 10:00 | 임팩트온 | 【기획②】 55개 산업 중 37곳이 인권 중시…기업들은 어떻게 대응하고 있나 | https://www.impacton.net/news/articleView.html?idxno=30866 | c19,c24,c34,sw
+2026-11-27 10:00 | itdaily.kr | 위세아이텍, 배당 46.7% 확대 추진…내년 상반기 자사주 소각 계획 | https://www.itdaily.kr/news/articleView.html?idxno=243250 | c41
+2026-11-27 10:00 | imaeil.com | 국토부·행안부, 지역 격차 완화 '대표 브랜드 과제' 발굴 나선다 | https://www.imaeil.com/page/view/2026112621053413672 | c5
+2026-11-27 10:00 | 뉴시스 | 지역 격차 완화 어떻게…정부, 국책연구기관·전문가 의견 듣는다 | https://www.newsis.com/view/NISX20261126_0003885202 | c5
+2026-11-27 10:00 | 파이낸셜뉴스 | 국토부·행안부, 지역격차 해소 '대표 브랜드과제' 발굴 착수 | https://www.fnnews.com/news/202611261417373788 | c5
+2026-11-27 10:00 | 뉴스1 | 인구 줄어드는 지역에 AI 생활서비스…정부, 지역격차 해소책 검토 | https://www.news1.kr/local/moi/6367879 | c5
+2026-11-27 10:00 | 연합뉴스 | 정부, 지역격차 완화방안 모색…성장거점 육성·지역금융 활성화 | https://www.yna.co.kr/view/AKR20261126152000003?input=1195m | c5
+2026-11-27 10:00 | 이투데이 | 지역격차 줄인다…정부, 성장거점 육성·중기 금융지원 논의 | https://www.etoday.co.kr/news/view/2653762 | c5
+2026-11-27 10:00 | 아시아경제 | "리조트 같은 정원"… 더샵 조경 경쟁력, '더샵 천안라크원'에서 이어간다 | https://view.asiae.co.kr/article/2026112709552173813 | c15
+2026-11-27 10:00 | newsfreezone.co.kr | 2000억 수혈에도 '셧다운'···홈플러스, 회생계획은 왜 흔들렸나 | https://www.newsfreezone.co.kr/news/articleView.html?idxno=721660 | c25
+2026-11-27 10:00 | 시사저널 | ‘전국구 도약’ 이끈 황병우 iM금융 회장…연임 가도에 드리운 두 가지 암초 | https://www.sisajournal.com/news/articleView.html?idxno=395273 | c38,c44
+2026-11-27 10:00 | 이투데이 | 기정원, 공공기관 혁신 우수사례 공모전 대상…ESG 경영 성과 인정 | https://www.etoday.co.kr/news/view/2653819 | c46?
+2026-11-27 09:59 | 헤럴드경제 | 법무법인 태평양 “내년 주총 법률 검토, 주주 표심 분석 병행해야” | https://biz.heraldcorp.com/article/10951337?ref=naver | c37,c40,c48
+2026-11-27 09:58 | thepowernews.co.kr | 노연수 서울시의원, 창동 S-DBC 재생에너지 대책 촉구…"RE100 준비해야" | https://www.thepowernews.co.kr/view.php?ud=20261127095621717de3f0aa1be_7 | c4
+2026-11-27 09:54 | widedaily.com | 건설기계 사망사고 비중 18.6%→26.0% 급증…노동부, 전국 8개 권역 예방 세미나 마쳐 | https://www.widedaily.com/news/articleView.html?idxno=304935 | c20,c23
+2026-11-27 09:54 | 파이낸셜뉴스 | SK스퀘어, 하이닉스 자사주 소각의 숨은 수혜주…DS증권 "목표가 120만원" | https://www.fnnews.com/news/202611270903440088 | c41
+2026-11-27 09:52 | ESG경제 | 금융투자업계, 자립준비청년 자산 형성 지원…3년간 15억원 후원 | https://www.esgeconomy.com/news/articleView.html?idxno=17573 | sw
+2026-11-27 09:52 | 뉴시스 | 삼성카드, 배당성향 50% 추진…내년 1분기 자사주 소각 | https://www.newsis.com/view/NISX20261127_0003885703 | c41
+2026-11-27 09:52 | 브릿지경제 | 금개구리·맹꽁이·남생이 한곳에… 인천대공원 습지원, 도심 생태계의 ‘최후 보루’ | https://www.viva100.com/article/20261127500115 | c7
+2026-11-27 09:52 | 파이낸셜포스트 | [상생경영] 한국가스공사, 올해의 상생기업대상 '국무총리 표창' | https://www.financialpost.co.kr/news/articleView.html?idxno=303591 | c7
+2026-11-27 09:52 | widedaily.com | 자살 예방 캠페인부터 8년 만의 무분규 노사 합의까지…문체부, 우수 직원 12명에 1600만원 포상 | https://www.widedaily.com/news/articleView.html?idxno=304931 | c19
+2026-11-27 09:51 | 아시아경제 | 콜마그룹, 국가품질경영대회 8관왕…AI·친환경 제조 혁신 성과 | https://view.asiae.co.kr/article/2026112709154004193 | c16
+2026-11-27 09:51 | 데일리브리프 | 농협중앙회 지방이전 반발 확산...노조 대규모 집회, 조합장도 가세 | https://www.dailybrief.co.kr/news/articleView.html?idxno=7434 | c26?
+2026-11-27 09:50 | ktv.go.kr | 이 대통령이 말한 '역사적 이정표'는? | https://www.ktv.go.kr/content/view?content_id=764710 | c26
+2026-11-27 09:48 | kor.theasian.asia | [책산책] 이연 선문대 명예교수 '기술유출과 국가위기관리'…기술패권 시대, 인재와 국부 어떻게 지킬 것인가 | http://kor.theasian.asia/archives/423398 | c20
+2026-11-27 09:44 | 한국금융신문 | 동양생명, ESG 경영 내실 강화…우리금융과 지속가능경영 시너지 [보험사 지속가능경영 전략] | https://www.fntimes.com/html/view.php?ud=2026112618041682009efc5ce4ae_18 | c45,c48,c49
+2026-11-27 09:42 | womennews.co.kr | [ ‘2026 양성평등기업지수’ ] 기회·지위·보상 공정한 ‘3E’ 기업 10대 기업 발표 | https://www.womennews.co.kr/news/articleView.html?idxno=284721 | c31,c45
+2026-11-27 09:42 | EBN | 거버넌스포럼, 김용범 위원장 내정 환영…"대통령, 끝까지 힘 실어줘야" - 이비엔(EBN)뉴스센터 | https://www.ebn.co.kr/news/articleView.html?idxno=1733190 | c38
+2026-11-27 09:40 | ikld.kr | [현장] 장윤영 EIA 회장, "사회적 수용 및 통합 중심 관리 진화" 강조 | http://www.ikld.kr/news/articleView.html?idxno=345009 | c7
+2026-11-27 09:40 | 대한경제 | [경북 브리핑 모음(11월 27일)] 경북도의회 예결특위, 2027년도 예산안 ... | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611270750509390895 | c16,c7
+2026-11-27 09:40 | safetynews.co.kr | 건설기계·장비 사고예방 전국 릴레이 세미나 마무리 | https://www.safetynews.co.kr/news/articleView.html?idxno=251831 | c23
+2026-11-27 09:40 | paxetv.com | [1분영상] 중소기업계, 공정위원장에 제도개선 14건 건의…"정당한 대가 보장해야" | http://www.paxetv.com/news/articleView.html?idxno=288040 | c43
+2026-11-27 09:38 | mdilbo.com | 꺼져가던 들녘이 꿈틀··· 농어촌이 되살아난다 | http://www.mdilbo.com/detail/c3QycN/760937 | c5
+2026-11-27 09:38 | 브릿지경제 | 노동부, ‘건설사고 예방’ 세미나 개최⋯ 대형사 노하우 공유 | https://www.viva100.com/article/20261127500078 | c23
+2026-11-27 09:34 | handmk.com | 동부건설, 전국 현장 안전점검 강화…연말 중대재해 예방 총력 | https://www.handmk.com/news/articleView.html?idxno=45510 | c20
+2026-11-27 09:33 | 헤럴드경제 | 미쉐린, 전 세계 천연고무 조달에 EU 산림전용방지 기준 적용 | https://biz.heraldcorp.com/article/10951258?ref=naver | c7
+2026-11-27 09:33 | 뉴스1 | 한화오션 하청노조 "정규직 80% 수준 임금·차별없는 성과금 달라" | https://www.news1.kr/local/busan-gyeongnam/6367992 | c19
+2026-11-27 09:31 | 블로터 | [한국의 CISO-권력지도] 삼성물산 강현구 상무, CISO·CPO '1인 2역' 총괄…권력지수는 7점 | https://www.bloter.net/news/articleView.html?idxno=679797 | c44
+2026-11-27 09:30 | dhnews.co.kr | 사이버한국외대, 코스타리카 교육·문화 교류 확대 | https://dhnews.co.kr/news/view/1065572805520909 | c7
+2026-11-27 09:26 | 포쓰저널 | ECB 차기 총재에 '올빼미파' 데 코스…내년 2월 취임 | http://www.4th.kr/news/articleView.html?idxno=2122810 | c44
+2026-11-27 09:24 | incheontoday.com | 인천대공원사업소, 맹꽁이·금개구리 등 습지원 생물종다양성 보전 활동 | https://www.incheontoday.com/news/articleView.html?idxno=326989 | c7
+2026-11-27 09:24 | 아시아투데이 | 양산 아파트 공사장 사망사고 작업중지 해제…원·하청 안전관리 수사 계속 | https://www.asiatoday.co.kr/kn/view.php?key=20261127010010622 | c20,c21,c23?
+2026-11-27 09:22 | 더구루 | KT&G, 우즈벡 산림복원 사업에 35만 달러 쏜다…글로벌 ESG 경영 박차 | https://www.theguru.co.kr/news/article.html?no=110285 | c7
+2026-11-27 09:20 | ESG경제 | [해외브리핑] 일본, 말레이시아산 바이오-LNG 첫 도입 | https://www.esgeconomy.com/news/articleView.html?idxno=17571 | sw
+2026-11-27 09:20 | 뷰어스 | [유통갤러리] 콜마그룹, 국가품질경영대회 ‘8관왕’…국무총리·장관표창 등 수상 外 | https://theviewers.co.kr/View.aspx?No=4332137 | c16
+2026-11-27 09:19 | 뉴스핌 | 민주당 '언론 4법' 문체위 소위 처리…국힘 "언론 비판 기능 옥좨" | https://www.newspim.com/news/view/20261127000141 | c44
+2026-11-27 09:18 | 한국금융신문 | 온코닉테라퓨틱스, 독립이사 비중 50%로 확대…지배구조 투명성 제고 | https://www.fntimes.com/html/view.php?ud=2026112707235075657fd637f543_18 | c35,c44
+2026-11-27 09:18 | 매일일보 | 시민이 지켜온 순천만…순천시, 30년 보전 역사 세계에 알린다 | https://www.m-i.kr/news/articleView.html?idxno=2024182 | c7
+2026-11-27 09:18 | 아주경제 | 호텔롯데, 지속가능성보고서로 美 LACP 어워즈 최고 등급 '플래티넘' 수상 | https://www.ajunews.com/view/20261127091505553 | c16
+2026-11-27 09:18 | 기계설비신문 | 김위상 의원, 산재예방 우수기업 행정·재정적 지원 법제화 추진 | https://www.kmecnews.co.kr/news/articleView.html?idxno=53017 | c20,c21
+2026-11-27 09:18 | 이뉴스투데이 | TS, 'AI 활용 철도안전관리 우수사례 발표회' 개최 | http://www.enewstoday.co.kr/news/articleView.html?idxno=2497940 | c20
+2026-11-27 09:18 | idjnews.kr | 수능 마친 고3 900여명, 당진문예의전당서 수능 후 문화사업 Starteen 즐겨 | https://www.idjnews.kr/news/articleView.html?idxno=304264 | c27
+2026-11-27 09:16 | 아시아경제 | [무면허 셜록]⑨흥신소 벗는 'K탐정' 미래…기업비리 잡고 스토킹 신고 돕는다 | https://view.asiae.co.kr/article/2026112609403989659 | c25
+2026-11-27 09:16 | geconomy.co.kr | 이정희 구리시의원, 지방의정대상 ‘의정혁신 부문’ 수상 | https://www.geconomy.co.kr/news/article.html?no=326178 | c34
+2026-11-27 09:14 | 에너지경제 | 올림픽 유산에 살고 있는 생물, 자연을 늘리는 스포츠 | https://www.ekn.kr/web/view.php?key=20261127028385583 | c7
+2026-11-27 09:13 | 아시아경제 | 거버넌스포럼 "김용범, 韓 최고 자본시장 전문가…李 용단에 경의 표해... | https://view.asiae.co.kr/article/2026112709134072187 | c38
+2026-11-27 09:12 | 임팩트온 | 【데일리 ESG 정책 브리핑】자연자본공시 지원·포용금융 규제 개편 | https://www.impacton.net/news/articleView.html?idxno=30863 | sw
+2026-11-27 09:12 | ESG경제 | [정책브리핑] 제주, '30년 신차 100% 전기차 전환…'35년 RE100 달성 | https://www.esgeconomy.com/news/articleView.html?idxno=17570 | c3,c4,c46,sw
+2026-11-27 09:12 | 국제뉴스 | 인천대공원 습지원, 멸종위기 생물 서식지로 보전 | https://www.gukjenews.com/news/articleView.html?idxno=3764842 | c7
+2026-11-27 09:10 | newsroad.co.kr | 호텔롯데, 글로벌 보고서 경연서 '플래티넘'…지속가능경영 경쟁력 입증 | http://www.newsroad.co.kr/news/articleView.html?idxno=68557 | c16
+2026-11-27 09:08 | 비건뉴스 | 제조·통신업 자연자본 공시 어떻게 준비하나…시범 사례 공유 | https://www.vegannews.co.kr/news/article.html?no=412025 | c7
+2026-11-27 09:08 | pharmnews.com | 콜마그룹, '제52회 국가품질경영대회'서 총 8개상 수상 | https://www.pharmnews.com/news/articleView.html?idxno=308374 | c16
+2026-11-27 09:06 | press9.kr | 삼성SDI, 1조4000억원 규모 주주환원…자사주 350만주 소각 | http://www.press9.kr/news/articleView.html?idxno=87127 | c41
+2026-11-27 09:06 | 더구루 | [대한민국 건설 리더십 해부] (9) 호반건설, 내실경영 DNA에 미래 투자…김대헌·송종민·변부섭 새 진용 구축 | https://www.theguru.co.kr/news/article.html?no=110200 | c15,c20
+2026-11-27 09:05 | 파이낸셜뉴스 | 제주 임금체불 183억… 12월 8일부터 지방정부 직접 노동감독 | https://www.fnnews.com/news/202611270855222609 | c17,c20,c32
+2026-11-27 09:05 | 뉴스1 | 건설기계 사망 비중 다시 늘었다…노동부, 예방 세미나 마무리 | https://www.news1.kr/economy/employment-labor/6367852 | c23
+2026-11-27 09:04 | insidevina.com | ‘美관세 35%’ 베트남 외교부 “무역협정 사실상 마무리 단계…기술적 사안만 남아” | https://www.insidevina.com/news/articleView.html?idxno=44606 | c26
+2026-11-27 09:03 | 뉴스핌 | "도저히 설명 안 되는 가격"…中 저가 공세에 두 손 든 韓 기업 | https://www.newspim.com/news/view/20261127000154 | c26
+2026-11-27 09:02 | 세계일보 | CTR에너지, 가파도 RE100마을 공용시설 3곳 준공…올겨울 히트펌프 가동 | https://www.segye.com/newsView/20261126512038?OutUrl=naver | c4
+2026-11-27 09:02 | 이데일리 | CTR에너지, 가파도 RE100마을 공용시설 3곳 준공 | https://www.edaily.co.kr/News/Read?newsId=01456326645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c4
+2026-11-27 09:02 | 아주경제 | 건설현장 사망자 줄었지만 기계·장비사고 비중 확대…노동부 예방 강화 | https://www.ajunews.com/view/20261126200355930 | c23
+2026-11-27 09:02 | 대한경제 | [경남 브리핑 모음(11월27일)] 함안군, 산사태 주민대피체계로 전국 최우... | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611262041274040882 | c15,c20
+2026-11-27 09:02 | 이투데이 | 교통약자 이동지원센터...여수시민협 특별감사 촉구 | https://www.etoday.co.kr/news/view/2653753 | c18
+2026-11-27 09:02 | 대한경제 | [부산 브리핑 모음(11월27일)] 부산항만공사, 로테르담항 협력으로 유럽... | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611261900112070880 | c20
+2026-11-27 09:02 | 서울신문 | [기고] 돌봄의 부담을 나누고 가족의 회복력을 높이는 정책으로 | https://www.seoul.co.kr/news/society/2026/11/24/20261124500150?wlog_tag3=naver | c34
+2026-11-27 09:01 | 뉴스1 | 한샘, 공간개선 1000호 성과로 산업부 장관상 | https://www.news1.kr/industry/general-industry/6367938 | c7
+2026-11-27 09:01 | 아이뉴스24 | 금감원 '저인망식 검사' 제동⋯금융위 견제·통제 강화 | http://www.inews24.com/view/2030956 | c44
+2026-11-27 09:00 | 뉴시스 | 건설기계 사고 사망 19→26%…노동부 예방 세미나 진행 | https://www.newsis.com/view/NISX20261127_0003885494 | c23
+2026-11-27 09:00 | seoultimes.news | [뉴스 앤 데이터] <3> 인터넷은행 이사회에 금감원장·은행 부행장 출신... | https://www.seoultimes.news/news/article.html?no=2000102194 | c36
+2026-11-27 08:58 | 국제뉴스 | 에코마일리지 첫 '최우수구'... 성북구, 탄소중립 1번지 우뚝 | https://www.gukjenews.com/news/articleView.html?idxno=3764699 | c1
+2026-11-27 08:58 | 아시아경제 | 순천만 보전 30년 성과, 세계 습지도시에 알린다 | https://view.asiae.co.kr/article/2026112706210094048 | c7
+2026-11-27 08:56 | 핀포인트뉴스 | 키움증권 "성장주 대신 배당주 시대 오나…삼성생명·삼성화재 주주환원 주목" | https://www.pinpointnews.co.kr/news/articleView.html?idxno=508706 | c38
+2026-11-27 08:56 | obsnews.co.kr | SH, 기후에너지환경부장관상 수상…'녹색경영 우수기업' 선정 | https://www.obsnews.co.kr/news/articleView.html?idxno=1545167 | c7
+2026-11-27 08:55 | 경향신문 | CTR에너지, 가파도 RE100마을 공용시설 3곳 준공식 개최…히트펌프 활용 난방 도입 | https://www.khan.co.kr/article/202611270855018 | c4
+2026-11-27 08:54 | newsfreezone.co.kr | KCC '가격 자충수'···노루페인트에 날개 다나 | https://www.newsfreezone.co.kr/news/articleView.html?idxno=721640 | c15
+2026-11-27 08:50 | 내일신문 | 경기도, 정부 에너지 절약·효율 평가 전국 1위 | https://www.naeil.com/news/read/610255?ref=naver | c15
+2026-11-27 08:50 | 한국정경신문 | 콜마그룹, 화장품·건기식 품질관리 성과..국가품질경영대회 8개 부문 수상 | https://kpenews.com/View.aspx?No=4332114 | c16
+2026-11-27 08:50 | 뉴시스 | 자살 예방·암표 근절 성과…문체부, 직원에 1600만원 포상 | https://www.newsis.com/view/NISX20261127_0003885490 | c19
+2026-11-27 08:49 | catchnews.kr | 11월 26일 주식시장 주요공시 | https://www.catchnews.kr/news/articleView.html?idxno=131058 | c20,c38
+2026-11-27 08:44 | medipana.com | 울산엘리야병원, 기후변화 대응 질병청장 표창 | https://www.medipana.com/news/articleView.html?idxno=422797 | c13
+2026-11-27 08:40 | tfmedia.co.kr | '35% 관세 표적' 베트남 "美우려 해소·무역협상 마무리 노력" | https://www.tfmedia.co.kr/news/article.html?no=209281 | c26
+2026-11-27 08:37 | 아시아경제 | 기정원, '지방정부·공공기관 혁신 우수사례 공모전'서 ESG 부문 대상 | https://view.asiae.co.kr/article/2026112708375227343 | c46?
+2026-11-27 08:36 | 중앙이코노미뉴스 | 경기도,'에너지이용합리화 평가' 전국 1위…'탄소중립 선도 지자체' 우뚝 | https://www.joongangenews.com/news/articleView.html?idxno=567040 | c1
+2026-11-27 08:36 | 에너지경제 | [패트롤] 원주시-원주시시설관리공단- | https://www.ekn.kr/web/view.php?key=20261127021585461 | c3
+2026-11-27 08:34 | 전기신문 | (RE100 컨퍼런스)기존 RPS 태양광도 CPPA 합류...“전환 물량 따라 조달 기회 주목" | https://www.electimes.com/news/articleView.html?idxno=375354 | c4
+2026-11-27 08:32 | 더벨 | [더벨][이슈 & 보드] 엔비디아 이사회, 주주보다 강한 인사권 행사 | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611241648463120102925 | c36
+2026-11-27 08:32 | 서울경제TV | 온코닉테라퓨틱스, 이사회 절반 독립이사로…경영 견제 기능 강화 | https://www.sentv.co.kr/article/view/sentv202611270013 | c36
+2026-11-27 08:32 | 매일일보 | 삼성카드, 배당성향 50%로 상향·자사주 소각…기업가치 제고 계획 공시 | https://www.m-i.kr/news/articleView.html?idxno=2024141 | c41
+2026-11-27 08:32 | 더벨 | [더벨][이슈 & 보드] 외부 입김에 흔들린 엔비디아 이사회…한국도 반복된 이슈 | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611241300455360103654 | c44
+2026-11-27 08:32 | 핀포인트뉴스 | 광양시, 상품권 구매 릴레이 누적 10억7000만 원 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=508574 | c19
+2026-11-27 08:32 | tokenpost.kr | [국제금융 브리핑] 미 과잉생산 관세에 중국·EU 반발…브렌트유 96.57달... | https://www.tokenpost.kr/news/economy/445161 | c26
+2026-11-27 08:30 | 더벨 | [thebell note] 젠슨 황, 최태원…그리고 이사회 | google:더벨#a951c390 | sw
+2026-11-27 08:30 | 블로터 | [데스크시각] 잠을 사는 한국인 | https://www.bloter.net/news/articleView.html?idxno=679666 | c18
+2026-11-27 08:30 | 아시아경제 | 문체부, 암표 근절·자살 예방 캠페인 등 우수성과 직원 12명 포상 | https://view.asiae.co.kr/article/2026112708305177806 | c19
+2026-11-27 08:28 | 경향신문 | 미 의회, ‘중국 자동차 판매 금지법’ 연내 처리 추진…긴장 커지나 | https://www.khan.co.kr/article/202611270828001 | c14
+2026-11-27 08:28 | news.dealsitetv.com | [핀포인트] [셀리드] 30억 소액공모도 차질, 투자자는 발 묶여 | https://news.dealsitetv.com/articles/178925 | c30
+2026-11-27 08:28 | 글로벌이코노믹 | [개장 전 주요 공시] 에이피알·두산·골프존홀딩스·롯데렌탈 등 | https://www.g-enews.com/view.php?ud=202611270811168704923c501012_1 | c30,c38
+2026-11-27 08:24 | 머니투데이 | 이사회부터 고객 접점까지… 정태영 현대카드 부회장의 소비자 보호 | https://www.mt.co.kr/finance/2026/11/27/2026112617574346747 | c36
+2026-11-27 08:22 | 더벨 | [더벨][이슈 & 보드] 조원태 회장, 최대주주 복귀하면 한진칼 의결권 급... | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611241431496840108330 | c37,c40
+2026-11-27 08:22 | autotimes.co.kr | "타이어도 원산지 증명 시대", 미쉐린이 10년을 준비한 이유 | http://autotimes.co.kr/detail.php?number=690139&thread=27 | c9
+2026-11-27 08:21 | 뉴스1 | 美 새 관세안 시행 땐 평균 관세율 13.9%…대법 판결 전 수준 회복 | https://www.news1.kr/world/usa-canada/6367807 | c26
+2026-11-27 08:20 | 대한경제 | [오늘의 국회]2026년 11월 27일 | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611270804196130896 | c5
+2026-11-27 08:20 | 이뉴스투데이 | [구리시의회 소식] 양경애 의장, ‘2026년 국가사회산업 공헌 대상’ 수상 외 | http://www.enewstoday.co.kr/news/articleView.html?idxno=2497531 | c34
+2026-11-27 08:16 | 뉴스핌 | [오늘의 국회일정] 상임위·세미나·기자회견·주요 정당 - 11월 27일 | https://www.newspim.com/news/view/20261126001333 | c5
+2026-11-27 08:15 | Kalkine | Lotus Resources Releases FY2026 Sustainability Report Covering Kayelekera and Letlhakane Projects | google:Kalkine#e311e8a1 | cgb2
+2026-11-27 08:10 | megaeconomy.co.kr | 화재보험협회 여의도 신사옥 26일 착공…2030년 준공 목표·용적률 1000% 첫 사업 | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065567812992535 | c15
+2026-11-27 08:10 | 이뉴스투데이 | 경남 시장·군수들, 창원서 공동 발전 해법 모색 위해 머리 맞대 | http://www.enewstoday.co.kr/news/articleView.html?idxno=2497837 | c20
+2026-11-27 08:10 | cstimes.com | KB발 세대교체…신한·하나·우리 연말 인사 주목 | https://www.cstimes.com/news/articleView.html?idxno=729630 | c44
+2026-11-27 08:08 | 더벨 | [더벨][thebell note] 젠슨황과 김범수, 원맨 기업의 한계 | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611241544527800107471 | c44
+2026-11-27 08:04 | sisaon.co.kr | 미쉐린, '친환경 고무'에 2210억 투자…EU 산림규제 뚫는다 | https://www.sisaon.co.kr/news/articleView.html?idxno=206456 | c9
+2026-11-27 08:03 | 이데일리 | 트럼프 과잉생산 관세, 위협 약해졌다…변수는 민주당 의회 | https://www.edaily.co.kr/News/Read?newsId=01315286645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c26
+2026-11-27 08:02 | ziksir.com | [경제 직썰] 불난 인플레에 기름 붓기…미국 '관세의 덫'에 갇혔다 | https://www.ziksir.com/news/articleView.html?idxno=154894 | c26
+2026-11-27 08:02 | opinionnews.co.kr | 美 과잉생산 관세에 中 강력 반발...미중 무역갈등 재점화 우려 | http://www.opinionnews.co.kr/news/articleView.html?idxno=147549 | c26
+2026-11-27 08:02 | 더벨 | [더벨][크리오스 IPO] 김대성 대표 겸직 해소…지배구조 재정비 | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611261324551320101946 | c44
+2026-11-27 08:02 | news.dealsitetv.com | [핀포인트] [원] 장현국, M&A 후폭풍…과천 이전 한달 만에 부산행 | https://news.dealsitetv.com/articles/179110 | c46
+2026-11-27 08:02 | 뉴데일리경제 | [Weekly New호텔] ESG 경영 성과 빛났다 … 롯데·한화·파라다이스 잇단 수상 | https://biz.newdaily.co.kr/site/data/html/2026/11/26/2026112650037.html | c48
+2026-11-27 08:01 | 파이낸셜뉴스 | 문체부, 정책 홍보·노사 협력 이끈 직원 등 12명 특별포상 | https://www.fnnews.com/news/202611270512452641 | c19
+2026-11-27 08:00 | techm.kr | [탄소중립과 혁신V] (12)지역 제조업을 위한 디지털 MRV | https://www.techm.kr/news/articleView.html?idxno=157848 | c1
+2026-11-27 08:00 | 데일리환경 | "제주의 바람과 햇빛이 소득 된다"…2035 탄소중립 비전, 10년 전 실패 되풀이 않으려면 | https://www.dailyt.co.kr/newsView/dlt202611270005 | c1
+2026-11-27 08:00 | newsfreezone.co.kr | 의왕 포일습지 생태복원사업, 민관협력으로 생물다양성 높였다 | https://www.newsfreezone.co.kr/news/articleView.html?idxno=721543 | c7
+2026-11-27 08:00 | 이데일리 | 디젤 7000톤 실은 유조선, 스페인 이비사 앞바다서 전복…1명 사망 | https://www.edaily.co.kr/News/Read?newsId=01292326645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c7
+2026-11-27 08:00 | autodaily.co.kr | [칼럼] 포스코, 외풍 끊고 철강 위기 넘을 적임자는 | https://www.autodaily.co.kr/news/articleView.html?idxno=602488 | c20,c23
+2026-11-27 08:00 | koscaj.com | [새책] 건설현장의 안전, 이대로 둘 것인가? | https://www.koscaj.com/news/articleView.html?idxno=327652 | c20
+2026-11-27 08:00 | 연합뉴스 | [이집트 미라전] 죽음 너머 길 열다…고대 이집트인 '사자의 서' | https://www.yna.co.kr/view/AKR20261122024700371?input=1195m | c26
+2026-11-27 08:00 | 프레시안 | 대구공공시설관리공단, ‘2026년 적극행정 우수사례 경진대회’서 첫 대통령상 수상 | https://www.pressian.com/pages/articles/2026112707555794692?utm_source=naver&utm_medium=search | c34
+2026-11-27 08:00 | koscaj.com | '수·위탁 분쟁조정제'가 피해 전문건설 해결사 | https://www.koscaj.com/news/articleView.html?idxno=327667 | c43
+2026-11-27 07:52 | sports.donga.com | 이상일 용인시장 “반도체 초격차·150만 자족도시 .. 2027년 집중” | https://sports.donga.com/region/article/all/20261127/135100837/1 | c20
+2026-11-27 07:46 | 이투데이 | NH투자증권 “베트남 증시 관세 우려 과도…무역협상 진전 시 반등 기대” - 이투데이 | https://www.etoday.co.kr/news/view/2653688 | c26
+2026-11-27 07:42 | ibulgyo.com | 기획/천년고찰 숲을 지켜라 ①자연·문화유산 고사 위기 | http://www.ibulgyo.com/news/articleView.html?idxno=444571 | c7
+2026-11-27 07:42 | 딜사이트 | ETF 다음은 대체투자…김우석의 선택은 이시완 | https://dealsite.co.kr/articles/173586 | c25
+2026-11-27 07:40 | slownews.kr | 가난할수록 더 가난해진다, 낙수효과는 언제 오나: 슬로우레터 11월27일. - 슬로우뉴스. | https://slownews.kr/170293 | c12
+2026-11-27 07:36 | newsroad.co.kr | 美 새 관세 시행 땐 평균 13.9%…“대법원이 막은 상호관세, 301조로 부활” < 국제/무역 < 경제/경영 < 기사본문 | http://www.newsroad.co.kr/news/articleView.html?idxno=68554 | c26
+2026-11-27 07:00 | thebell Free | [Company Inside] 강재구 우진비앤지 대표, 대주주 지위 반납 '조달 방점' | google:thebell Free#7b8d2292 | sw
+2026-11-27 06:49 | FS Sustainability | Climate reporting draining sustainability teams: Koda Capital | google:FS Sustainability#1223c686 | cgb2
+2026-11-27 06:32 | scanx.trade | Everest Industries files BRSR for FY26, details ESG performance | google:scanx.trade#890b91a5 | cgb2
+2026-11-27 01:35 | KBS Corporate | Market insight – The environmental services industry | google:KBS Corporate#50ffa04d | cgb2
+2026-11-27 00:24 | Valor International | Shipping groups back in court over Port of Santos ballast fee | google:Valor International#33cfb025 | cgb2

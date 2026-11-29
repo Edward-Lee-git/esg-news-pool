@@ -1,16 +1,16 @@
 # 임팩트온 유료(구독자 전용) 기사 제외 결과 — 수집기가 자동으로 만든다(루틴은 읽지 않고 /check 가 읽는다)
-collected: 2026-11-27 07:30 KST
+collected: 2026-11-30 07:30 KST
 mode: on
 status: ok
-checked: 21 (유료 7 · 무료 14 · 판정불가 0)
+checked: 18 (유료 7 · 무료 11 · 판정불가 0)
 excluded: 7건 (세트별 a 0 · b 7 · c 7 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
-reasons: free 14, paid 7
+reasons: free 11, paid 7
 
 # 제외한 기사(매체 | 제목 | 주소 | 세트)
-임팩트온 | 기후전환계획도 디지털 공시로…ISSB·ESRS 데이터 대조부터 감축실적 추적까지 | https://www.impacton.net/news/articleView.html?idxno=30855 | bc
-임팩트온 | 맥킨지, 유럽 제조업 절반이 경영난…독일 자동차업계, 40년 노동자 보호체계도 흔들 | https://www.impacton.net/news/articleView.html?idxno=30848 | bc
-임팩트온 | ESS 수주 사상 최대에도 순손실 4배…플루언스, 공급망 관리 실패의 대가 | https://www.impacton.net/news/articleView.html?idxno=30849 | bc
-임팩트온 | 재생전력 100% 확보한 레고, 왜 신공장에 태양광·ESS 또 투자하나 | https://www.impacton.net/news/articleView.html?idxno=30847 | bc
-임팩트온 | 세계 최대 의결권 자문사 ISS, 美 SEC에 고객사별 주총 투표 내역 제출해야 | https://www.impacton.net/news/articleView.html?idxno=30843 | bc
-임팩트온 | EU 재생원료 200만톤 부족 전망…PPWR 대응, 함량 기준보다 조달이 관건 | https://www.impacton.net/news/articleView.html?idxno=30842 | bc
-임팩트온 | 【ESG Deal】센스넷, 산불 감지 기술 자금 조달·메카데미, 발전설비 AI 기술 투자 유치·DSV, 아시아산 SAF 구매계약 | https://www.impacton.net/news/articleView.html?idxno=30834 | bc
+임팩트온 | AI 데이터센터 대출 위험분산 나선 글로벌 은행들..SRT가 뭐길래 | https://www.impacton.net/news/articleView.html?idxno=30876 | bc
+임팩트온 | 트럼프 정부의 인텔 지분 취득 과정, 주주들 소송서 드러나 | https://www.impacton.net/news/articleView.html?idxno=30872 | bc
+임팩트온 | 유니레버 원가 공개 요구에 향료 3사 담합…공급망 투명성의 역설 | https://www.impacton.net/news/articleView.html?idxno=30881 | bc
+임팩트온 | EU ESG 펀드 명칭 규제 1년…화석연료 투자 46% 줄고 펀드 30%는 ESG 간판 내려 | https://www.impacton.net/news/articleView.html?idxno=30879 | bc
+임팩트온 | 엔비디아 지원받는 美 스타트업, 냉동기 없는 냉각기술 개발 | https://www.impacton.net/news/articleView.html?idxno=30869 | bc
+임팩트온 | EU 녹색분류체계 200개 경제활동 기준 개정…기업 증빙 부담 대폭 완화 | https://www.impacton.net/news/articleView.html?idxno=30867 | bc
+임팩트온 | 【ESG Deal】아크, 전기식 탄소포집 투자유치·워터센스, 수질 모니터링 기술 자금 확보·스타포지, 핵융합 투자 유치 | https://www.impacton.net/news/articleView.html?idxno=30864 | bc

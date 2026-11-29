@@ -1,127 +1,215 @@
-# collected: 2026-11-27 07:30 KST
-# window: 2026-11-26 00:00 ~ 2026-11-27 07:30 KST
-# part 1 of 1, lines: 121
+# collected: 2026-11-30 07:30 KST
+# window: 2026-11-27 00:00 ~ 2026-11-30 07:30 KST
+# part 1 of 1, lines: 209
 # format: date | media | title | url | tags
 # note: 직전 날짜 정기 수집본에 이미 실린 기사는 이 목록에서 제외되어 있음
 
-2026-11-27 07:00 | ceoscoredaily.com | 10대 건설사 이익잉여금, 삼성물산 10조 넘겨 최다…대우건설은 5000억원 아래 | https://www.ceoscoredaily.com/page/view/2026112616141022785 | a1
-2026-11-27 07:00 | ezyeconomy.com | 아파트도 플랫폼 경쟁 시대…삼성물산, 홈닉 외부 수주 확대 | https://www.ezyeconomy.com/news/articleView.html?idxno=242255 | a1
-2026-11-27 01:44 | 잡포스트 | CJ프레시웨이, 기부금 제공 의혹…공정위 조사·심의 대상 상정 '리스크 부각' | https://www.job-post.co.kr/news/articleView.html?idxno=241360 | a12,ax6
-2026-11-27 00:52 | 뉴스웍스 | In weather where you keep putting on and taking off your winter clothes...Samsung C&T Fashion, 83% off outerwear by temperature | google:뉴스웍스#08ab6578 | aen1
-2026-11-27 00:09 | kado.net | 지형근 삼성물산 부사장 연임 | https://www.kado.net/news/articleView.html?idxno=2087690 | a1
-2026-11-26 23:31 | New Civil Engineer | Samsung C&T | google:New Civil Engineer#28469e80 | aen1
-2026-11-26 22:40 | megaeconomy.co.kr | 삼성물산 패션, 변덕스러운 겨울 날씨에 아우터 전략 바꿨다…다운부터 레이어링까지 | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065620166885505 | a1
-2026-11-26 22:06 | 뉴스웍스 | 겨울옷 입었다 벗었다 하는 날씨에…삼성물산 패션, 기온별 아우터 83%↑ | https://www.newsworks.co.kr/news/articleView.html?idxno=904632 | a1
-2026-11-26 22:02 | 로이슈 | 삼성물산 패션, 기온별 아우터 수요에 브랜드별 상품 구성 확대 | https://www.lawissue.co.kr/view.php?ud=202611262158157022204ead0791_12 | a1
-2026-11-26 21:52 | KLSE Screener | Kerjaya Prospek eyes up to RM4 bil new jobs after record RM3.6 bil wins | google:KLSE Screener#3b46d12a | aen1
-2026-11-26 21:43 | KuCoin | Samsung C&T Moves $180M via Citi's Tokenized Deposits | google:KuCoin#90d990c3 | aen1
-2026-11-26 21:39 | MediaKompeten | RAPP Kaji Pencabutan Izin Konsesi Hutan di Riau | google:MediaKompeten#90b86911 | aid9
-2026-11-26 21:38 | Bloomberg Technoz | RAPP Tanoto Akui Terima SK Pencabutan Izin, Klaim Tak Langgar UU - Energi | google:Bloomberg Technoz#5142614b | aid9
-2026-11-26 21:09 | ad-hoc-news.de | KOSPI Closes 0.29% Higher as Rate Hike Caps Rebound | google:ad-hoc-news.de#0f4aa182 | aen3
-2026-11-26 19:41 | New Civil Engineer | UK industry briefed on proposed £35bn small nuclear reactor programme | google:New Civil Engineer#2ecc416b | aen1
-2026-11-26 18:44 | 서울경제TV | "기부금 주고 식자재값 올려"…공정위, CJ프레시웨이 제재 착수 | https://www.sentv.co.kr/article/view/sentv202611260126 | a12,ax6
-2026-11-26 18:26 | kdfnews.com | 삼성물산 SSF샵, 아우터 주문액 83% 증가…겨울 의류 수요 확대 | http://www.kdfnews.com/news/articleView.html?idxno=191509 | a1
-2026-11-26 18:11 | SuaraGarut.ID | Danantara Kelola Sementara Aset Eks Konsesi RAPP di Riau | google:SuaraGarut.ID#79ab2763 | aid6
-2026-11-26 18:10 | infotoday.id | Danantara Tunjuk Garuda Adidaya Kelola Sementara Aset RAPP | google:infotoday.id#a2f75cbe | aid6
-2026-11-26 18:09 | BeritaJejaring.co.id | Danantara Tunjuk Garuda Adidaya Kelola Aset Eks RAPP | google:BeritaJejaring.co.id#d96ba888 | aid6
-2026-11-26 17:56 | DongA Science | [Science Bulletin] Korea Aerospace Administration completes pre-checks for Nuri rocket land and sea transport procedures | google:DongA Science#94cffc6a | aen1
-2026-11-26 17:52 | dailysmart.co.kr | “문턱 낮춘 층간소음 연구, 업계 상생 발판 된다”… 삼성물산 건설부문, 기술 공유·시설 개방 확대 | http://www.dailysmart.co.kr/news/articleView.html?idxno=133235 | a1,a3
-2026-11-26 17:31 | bsinews.id | RMA Indonesia Analisis Dampak Biodiesel B50 pada Ford | google:bsinews.id#98b0ad91 | aid12
-2026-11-26 17:25 | SBS | KOSPI Closes 0.29% Higher in Weak Second-Half Finish Following Previous Day's Plunge | google:news.sbs.co.kr#f4cb33ff | aen1,aen3
-2026-11-26 17:10 | klikmx.com | Tim Satgas PKH Eksekusi 60 Hektare Lahan TNTN, Kades Desak Relokasi Warga Dipercepat | google:klikmx.com#654611ec | aid5
-2026-11-26 17:06 | polinews.co.kr | 삼성물산·SK에코플랜트, 숙련인력 확보전···반도체·주택현장 인력난 대응 | https://www.polinews.co.kr/news/articleView.html?idxno=749279 | a1
-2026-11-26 17:05 | BigGo Finance | South Korea's KOSPI Closes Marginally Higher at 4,711 as Retail Investors' $744 Million Selloff Erases 4,800 Level | google:BigGo Finance#ff37104a | aen3
-2026-11-26 17:00 | Crypto News | Samsung C&T moves $180M through Citi’s blockchain-based deposit token service in six months | google:Crypto News#0f3b7070 | aen1
-2026-11-26 17:00 | TradingView | Key facts: Citi Weighs Venezuela Return; Samsung C&T Uses Citi Tokens | google:TradingView#2bd0c837 | aen1
-2026-11-26 16:36 | 헤럴드경제 | Korea District Heating, Hanwha Energy sign MOU for district energy cooperation | google:헤럴드경제#ea3b45ee | aen4
-2026-11-26 16:34 | KLSE Screener | Kerjaya Prospek's Q3 net profit rises 21.7pct to RM70mil | google:KLSE Screener#135707c8 | aen1
-2026-11-26 16:26 | BigGo Finance | South Korea's KOSPI Ekes Out Close at 4,711 as Foreigners Turn Sellers in Afternoon, Giving Back Gains | google:BigGo Finance#2351c6c5 | aen3
-2026-11-26 16:24 | 아시아경제 | KOSPI Gives Back Early Gains, Closes Around 4,710 mark | google:아시아경제#edc22ece | aen3
-2026-11-26 16:24 | 데일리한국 | IPARK현대산업개발, 강변강서 재건축 수주 추진…삼성물산과 조경 협업 | https://daily.hankooki.com/news/articleView.html?idxno=1429512 | a1
-2026-11-26 16:14 | 머니투데이 | Shares trade at 780,000 won, but target price hits 2.3 million won. Why the huge gap? | google:머니투데이#67d12fef | aen1
-2026-11-26 16:09 | 머니투데이 | KOSPI gains fade after rate hike as 3.75 percent top-end forecast fuels caution over peak rates | google:머니투데이#212052f4 | aen3
-2026-11-26 16:03 | Seoul Economic Daily | Land Minister Orders Timely Power, Water Supply for Yongin Chip Complex | google:Seoul Economic Daily#cca06d1a | aen13
-2026-11-26 16:03 | CAKAPLAH.com | Tak Setorkan PPN, Pengusaha Sawit Didakwa Rugikan Negara Rp23 Miliar | google:CAKAPLAH.com#ecfc564b | aid6
-2026-11-26 16:01 | Chosunbiz | KOSPI posts modest rebound after steep sell-off | google:Chosunbiz#4b704ab0 | aen3
-2026-11-26 16:00 | LiputanOke.Com | Didakwa Rugikan Negara Rp23 Miliar, Pengusaha Pemasok TBS Sawit Diadili di PN Pekanbaru | google:LiputanOke.Com#16bd0ecf | aid6
-2026-11-26 15:54 | TradingView | Citigroup Says Samsung C&T's Trading & Investment In South Korea Leveraging Citi Token Services | google:TradingView#f53940d3 | aen1
-2026-11-26 15:47 | 머니투데이 | KOSPI narrows gains following BOK's rate hike… closes up 0.29% at 4,711.21 | google:머니투데이#d384532e | aen3
-2026-11-26 15:47 | 헤럴드경제 | Assembly defense panel approves Cheonghae unit deployment extension with expanded mission zone | google:헤럴드경제#50feb625 | aen4
-2026-11-26 15:40 | fashionn.com | 삼성물산, 기온별 아우터 전략으로 겨울 공략! 경량 다운부터 무스탕까지 상품 세분화 가동 | http://www.fashionn.com/board/read_new.php?table=1006&number=63301 | a1
-2026-11-26 15:32 | 임팩트온 | 【기획①】 삼성전자·유한양행·오뚜기…이해관계자 조사로 본 지속가능성 우수기업은? | https://www.impacton.net/news/articleView.html?idxno=30854 | a7,ax2
-2026-11-26 15:32 | SR타임스 | '기부금 리베이트' 논란…식자재업계 긴장 고조 | http://www.srtimes.kr/news/articleView.html?idxno=218731 | a12,ax6
-2026-11-26 15:24 | ziksir.com | 삼성물산 패션, 기온 변화에 맞춘 아우터 강화···레이어링·다기능 제품 확대 | https://www.ziksir.com/news/articleView.html?idxno=154845 | a1
-2026-11-26 15:21 | 뉴스핌 | 영업보다 기술통이 CEO로 부상…제약바이오, 인사판도 바뀐다 | https://www.newspim.com/news/view/20261126000609 | a10,a7,ax2,ax3?,ax5
-2026-11-26 15:14 | BBC | Dari konglomerat ke negara – Apa dampak pengalihan 300.000 hektare lahan Sukanto Tanoto ke Danantara? | google:BBC#4292d474 | aid9
-2026-11-26 15:12 | businessplus.kr | 삼성물산 패션, 빈폴·에잇세컨즈·구호·로가디스 겨울 아우터 제안 | https://www.businessplus.kr/news/articleView.html?idxno=120553 | a1
-2026-11-26 15:09 | 데일리안 | 강변강서에 에버랜드 조경을…IPARK현대산업개발, 삼성물산과 협력 | https://www.dailian.co.kr/news/view/1720130/?sc=Naver | a1
-2026-11-26 15:06 | EBN | SSF샵 아우터 주문액 83% '껑충'…삼성물산 패션, 상품군 다변화 | https://www.ebn.co.kr/news/articleView.html?idxno=1733125 | a1
-2026-11-26 15:00 | topdaily.kr | '2.7조 유증' 삼성바이오로직스, 추가 조달 불가피 | https://www.topdaily.kr/articles/113137 | a7,ax2
-2026-11-26 14:46 | weekly.hankooki.com | 삼성물산 패션, 겨울 아우터 다변화…SSF샵 주문액 83%↑ | https://weekly.hankooki.com/news/articleView.html?idxno=7195869 | a1
-2026-11-26 14:46 | 잡포스트 | 삼성바이오로직스 134만6000원…유상증자 자금 조달 마무리 | https://www.job-post.co.kr/news/articleView.html?idxno=241266 | a7,ax2
-2026-11-26 14:45 | 파이낸셜뉴스 | Minister Hong Ji-seon: “Provide Infrastructure for Yongin Semiconductor Complex on Time to Meet First Fab Schedule” | google:파이낸셜뉴스#bcf07420 | aen13
-2026-11-26 14:40 | samdailbo.com | 제주도노사민정협의회, 안전문화실천추진단 우수사례 발표대회 '최우수상' | http://www.samdailbo.com/news/articleView.html?idxno=273219 | a7,ax2
-2026-11-26 14:35 | 매일경제 | Samsung C&T joins project to build Korea’s next-gen fusion reactor | https://www.mk.co.kr/article/12219332 | a2,aen1,aen13
-2026-11-26 14:16 | swtvnews.com | 공정위, 아워홈·삼성웰스토리에 이어 현대그린푸드 현장조사 | https://swtvnews.com/news/newsview.php?ncode=1065587925797290 | a12,ax6
-2026-11-26 14:10 | s-journal.co.kr | 삼성물산 패션부문, 맞춤형 아우터로 추위 잡고 ‘비이커’ 음악으로 연말 달군다 | https://www.s-journal.co.kr/news/articleView.html?idxno=45676 | a1,a5
-2026-11-26 14:06 | 아시아투데이 | “두꺼운 패딩만으론 부족하다”…삼성물산 패션 SSF샵, 아우터 주문액 83% 껑충 뛴 배경 | https://www.asiatoday.co.kr/kn/view.php?key=20261126010010232 | a1
-2026-11-26 13:38 | sejungilbo.com | ‘기부금 리베이트’ 빅4 식자재 유통업체 ‘긴장’...CJ프레시웨이 제재 수위는? | https://www.sejungilbo.com/news/articleView.html?idxno=61300 | a12,ax6
-2026-11-26 13:18 | 한국경제TV | 반도체 조정에 제약株 부상…연말 '빅딜 시즌' 기대 | http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611260073&t=NN | ax2?
-2026-11-26 13:09 | cwibc.co.id | Garuda Adidaya Ambil Alih Lahan Sitaan RAPP di Riau | google:cwibc.co.id#464062aa | aid11
-2026-11-26 13:06 | 내일신문 | CJ프레시웨이 ‘기부금 영업’ 제재 착수 | https://www.naeil.com/news/read/610207?ref=naver | a12?,ax6?
-2026-11-26 13:04 | 내일신문 | 삼성물산 패션, 겨울외투시장 공략 잰걸음 | https://www.naeil.com/news/read/610182?ref=naver | a1
-2026-11-26 12:52 | Aju Press | KOSPI Recovers Above 4750 After Sharp Drop, Driven by Foreign and Institutional Buying | google:Aju Press#a036ec22 | aen3
-2026-11-26 12:20 | 논객 | 공정위, 식자재업계 '기부금 리베이트' 조사 확대 | http://www.nongaek.com/news/articleView.html?idxno=97638 | a12,ax6
-2026-11-26 11:43 | SBS | Kospi Rises Around 1%; Momentum Slows Following BOK Rate Hike | google:news.sbs.co.kr#edcbb571 | aen1,aen3
-2026-11-26 11:34 | safetynews.co.kr | KT, 협력사 안전격차 해소 노력으로 안실단 우수사례 대상 | https://www.safetynews.co.kr/news/articleView.html?idxno=251806 | a7,ax2
-2026-11-26 11:17 | 머니투데이 | KOSPI rebounds over 1% despite rate hike, but caution persists as rate outlook tops out at 3.75% | google:머니투데이#b47c4358 | aen3
-2026-11-26 11:15 | Tech Times | Amgen Opdivo Biosimilar Deal Sets October 2028 US Launch; Medicare Delay Requests Due Next Month | google:Tech Times#c8d9dacf | aen4
-2026-11-26 11:08 | 파이낸셜포스트 | 삼성물산 패션, 기온 변화에 맞춘 겨울 아우터 라인업 확대 | https://www.financialpost.co.kr/news/articleView.html?idxno=303349 | a1
-2026-11-26 10:57 | 아시아경제 | [Exclusive] Samsung Tightens Information Security Discipline... Companies Replace CISOs After Series of Data Breaches | google:아시아경제#8a55f595 | aen1
-2026-11-26 10:55 | BigGo Finance | IPARK Hyundai Industrial Development Teams Up with Samsung C&T Resort Division for Landscape Specialization in Yongsan Riverside and Gangseo Reconstruction | google:BigGo Finance#a76605e3 | aen1
-2026-11-26 10:46 | arunews.com | 오금현대아파트, 시공자 입찰에 삼성물산 단독 참여 | https://www.arunews.com/news/articleView.html?idxno=70022 | a1
-2026-11-26 10:45 | Seoul Economic Daily | KOSPI Rebounds 2% as Samsung, SK hynix Lead Recovery | google:Seoul Economic Daily#21b8edf3 | aen3
-2026-11-26 10:38 | 쿠키뉴스 | “두꺼운 패딩만으론 부족해”…삼성물산 패션, 기온별 아우터 확대 | https://www.kukinews.com/article/view/kuk202611260040 | a1
-2026-11-26 10:32 | 팝콘뉴스 | 삼성물산 패션, 겨울 아우터 판매 확대…SSF샵 주문액 83% 증가 | http://www.popcornnews.net/news/articleView.html?idxno=141638 | a1
-2026-11-26 10:30 | 내일신문 | 현대산업개발, 재건축 수주전서 삼성물산과 조경 협업 | https://www.naeil.com/news/read/610149?ref=naver | a1
-2026-11-26 10:29 | 매일경제 | It was found that the top 1% of stock investment returns bought the most PSK Holdings and sold the m.. | google:매일경제#4f8d5a28 | aen3
-2026-11-26 10:29 | Sawitku | Baru Seumur Jagung, Garuda Adidaya Nusantara Dipercaya Kelola Rp27 Triliun - Sawitku Id | google:Sawitku#bfc55328 | aid10
-2026-11-26 10:22 | ktnews.com | 삼성물산 패션, 겨울 아우터 수요 급증…기온별 상품 전략 강화 | http://www.ktnews.com/news/articleView.html?idxno=150465 | a1
-2026-11-26 10:22 | 이데일리 | 다운부터 분리형 코트까지…삼성물산 패션, 겨울 겉옷 강화 | https://www.edaily.co.kr/News/Read?newsId=02282886645649656&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | a1
-2026-11-26 10:14 | 아시아경제 | Samsung C&T Fashion Group Targets Market with "Versatile Outerwear" for Unpredictable Winter Weather | google:아시아경제#2333273a | aen1
-2026-11-26 10:14 | 아시아경제 | 삼성물산 패션, 변덕스러운 겨울 날씨에 맞춘 '멀티 아우터'로 시장 공략 | https://view.asiae.co.kr/article/2026112609501580570 | a1
-2026-11-26 10:07 | Betahita | Deforestasi Indonesia Melonjak Akibat Bubur Kayu: Jurnal Science | google:Betahita#0ab1072c | aid10
-2026-11-26 10:06 | 매일경제 | Competition in artificial intelligence (AI) technology in the construction industry is shifting to a.. | google:매일경제#fdb4d899 | aen1
-2026-11-26 10:06 | press9.kr | 삼성바이오, 폴리펩타이드 인수 '혜안'…실적전망 또 ↑ | http://www.press9.kr/news/articleView.html?idxno=87030 | ax2
-2026-11-26 10:03 | 헤럴드경제 | IPARK현대산업개발, 용산 강변강서 재건축에서 삼성물산과 조경 협업 [부동산360] | https://biz.heraldcorp.com/article/10949927?ref=naver | a1
-2026-11-26 10:02 | 딜사이트 | 삼성물산 건설, 하이테크 라인 전면 배치…AX 수장도 승진 | https://dealsite.co.kr/articles/173506 | a1
-2026-11-26 09:55 | 뉴스핌 | 노사정, 초광역특구·정년연장 '메가 이슈'에 셈법 복잡…노동계 반발 | https://www.newspim.com/news/view/20261126000249 | a1
-2026-11-26 09:52 | 매일경제 | IPARK Hyundai Industrial Development will expand its landscaping collaboration with Samsung C&T'.. | google:매일경제#7808ee0a | aen1
-2026-11-26 09:52 | smartbizn.com | 삼성물산 패션, 아우터 장바구니 155% 늘었다···기온별 상품 다변화 | https://www.smartbizn.com/news/articleView.html?idxno=160666 | a1
-2026-11-26 09:43 | SBS | KOSPI Opens Higher by Over 2% in Attempt to Reclaim 4,800 Mark | google:news.sbs.co.kr#fc2a034c | aen3
-2026-11-26 09:40 | megaeconomy.co.kr | 4공장부터 美생산기지까지…삼성바이오 '성장 설계자' 노균 퇴임 | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065573281194576 | ax2
-2026-11-26 09:38 | patrolipost | Konsesi 338.536 Ha Lahan PT RAPP Milik Sukanto Tanoto di Riau Diambilalih Negara | google:patrolipost#4f3b5fa9 | aid6
-2026-11-26 09:38 | fashionbiz.co.kr | 아우터 주문 83%↑… 삼성물산패션부문, 방한 라인업 승부수 | https://www.fashionbiz.co.kr/article/231365 | a1,a5
-2026-11-26 09:35 | 조선비즈 | IPARK현대산업개발, 삼성물산 리조트 부문과 이촌 강변강서 재건축 조경 협업 | https://biz.chosun.com/real_estate/real_estate_general/2026/11/26/UJMSO2PJIBD63C2XX6JCCN5QJQ/?utm_source=naver&utm_medium=original&utm_campaign=biz | a1,a6
-2026-11-26 09:34 | Chosunbiz | Hyundai Development and Samsung C&T team up on Seoul redevelopment bid | google:Chosunbiz#90a73308 | aen1
-2026-11-26 09:33 | 아시아경제 | KOSPI Up More Than 2% on Foreign Buying... KOSDAQ Gains Over 3% | google:아시아경제#ed4ea9c9 | aen1,aen3
-2026-11-26 09:27 | 뉴스1 | 삼성물산 패션, 기온별 맞춤형 아우터 상품 다변화 | https://www.news1.kr/industry/distribution/6366576 | a1
-2026-11-26 09:24 | 머니투데이 | KOSPI rises in early trading on retail investor buying… foreign investors and institutional investors sell | google:머니투데이#608152b7 | aen3
-2026-11-26 09:21 | bloomingbit | Kospi Reclaims 4,700 on Retail, Institutional Buying; Foreigners Net Sellers | google:bloomingbit#af04c56f | aen1,aen3
-2026-11-26 09:15 | Chosunbiz | KOSPI rebounds after sharp drop as investors watch for stabilization measures | google:Chosunbiz#efc3f3a4 | aen3
-2026-11-26 09:11 | 매일경제 | The KOSPI recovered to the 4,750 level in early trading on the 26th. Samsung Electronics and SK Hyni.. | google:매일경제#b303f13f | aen3
-2026-11-26 09:08 | 매일일보 | 삼성물산 패션, 겨울 아우터 주문액 83% 증가…기온별 상품 다변화 | https://www.m-i.kr/news/articleView.html?idxno=2023635 | a1
-2026-11-26 09:07 | 아시아경제 | Bluepoint to Hold Fusion Commercialization Seminar; Samsung C&T, Seoul National University Among Participants | google:아시아경제#ac5be032 | aen1
-2026-11-26 09:07 | 아시아경제 | 블루포인트, 핵융합 산업화 세미나 개최…삼성물산·서울대 등 참여 | https://view.asiae.co.kr/article/2026112609074878542 | a1
-2026-11-26 08:53 | 연합뉴스 | 삼성물산 패션, 겨울 외투 수요 증가에 기온별 상품 다변화 | https://www.yna.co.kr/view/AKR20261126027100030?input=1195m | a1
-2026-11-26 08:50 | 헤럴드경제 | Samsung Display recruits semiconductor glass substrate talent, signaling push into new business | google:헤럴드경제#ee305846 | aen4
-2026-11-26 08:30 | newsroad.co.kr | 삼성물산 패션, '기온별 아우터'로 겨울 장악 노린다 | http://www.newsroad.co.kr/news/articleView.html?idxno=68469 | a1
-2026-11-26 08:26 | 메디컬투데이 | 기부금으로 납품권 확보했나…공정위, 현대그린푸드 현장조사 | https://www.mdtoday.co.kr/news/articleView.html?idxno=627721 | a12,ax6
-2026-11-26 08:25 | 블로터 | [삼성바이오 인사]④ 에피스, 임상·허가 라인 부상…개발비 관리 관건 | https://www.bloter.net/news/articleView.html?idxno=679699 | ax2
-2026-11-26 08:24 | 블로터 | [삼성바이오 인사]③ 부사장 2인 승진 키워드…'건설·생산·품질' 역량 | https://www.bloter.net/news/articleView.html?idxno=679716 | ax2
-2026-11-26 08:02 | 청년일보 | 융합형 전문가 최영재號 '출항'...삼성물산 건설부문, 실적회복 국면 속 세대교체 '승부수' | https://www.youthdaily.co.kr/news/article.html?no=230310 | a1,a3
-2026-11-26 08:00 | 핀포인트뉴스 | 아침엔 패딩, 낮엔 재킷…삼성물산 패션 아우터 주문액 83%↑ | https://www.pinpointnews.co.kr/news/articleView.html?idxno=508193 | a1
-2026-11-26 08:00 | medicopharma.co.kr | 삼성바이오에피스 '바이우비즈', 美 당뇨망막 치료시장까지 확장 | https://www.medicopharma.co.kr/news/articleView.html?idxno=70649 | a10,ax2,ax5
-2026-11-26 08:00 | 헤럴드경제 | Samsung Electronics Service holds 31st Service Technology and Safety Innovation Competition | google:헤럴드경제#3643d5fa | aen4
-2026-11-26 07:16 | scanx.trade | Samsung stock surges 147.5% in 2026, chairman doubles net worth | google:scanx.trade#50944559 | aen1
-2026-11-26 06:17 | 헤럴드경제 | Railway union begins work-to-rule action Thursday morning, raising fears of train delays | google:헤럴드경제#9f3e9fa8 | aen4
+2026-11-30 07:02 | investchosun.com | [Invest]중대재해와 노란봉투가 바꾼 CEO…재무통 대신 현장전문가 전진... | https://www.investchosun.com/site/data/html_dir/2026/11/27/2026112780131.html | a1
+2026-11-30 07:02 | 더벨 | [더벨][삼성에피스홀딩스 신약 전략] 중국 첫 혁신 파트너 '이노타', TPD... | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611270953030720109560 | a9,ax3,ax4
+2026-11-30 06:10 | 소비자가만드는신문 | 중대재해 과징금 1000억→100억 '뚝'…영업익 기준 변경으로 현대·대우건설 등 재무부담 덜까 | http://www.consumernews.co.kr/news/articleView.html?idxno=769280 | a1,a3
+2026-11-30 05:40 | 재경일보 | Number of "Emperor Stocks" Plummets from 14 to 4... SK Hynix 1 Million Won Threshold Threatened | google:재경일보#524ce824 | aen3
+2026-11-30 05:00 | 신아일보 | [매치업] 이제는 경험…콘텐츠 확장하는 삼성물산 패션·LF | https://www.shinailbo.co.kr/news/articleView.html?idxno=5088927 | a1
+2026-11-30 05:00 | 이투데이 | 공정위 처분 4건 중 1건 법원서 ‘불인정’ [공정위, 권한과 책임 사이] - 이투데이 | https://www.etoday.co.kr/news/view/2654106 | a12,ax6
+2026-11-30 05:00 | 파이낸셜뉴스 | Retail Investors in Emperor Stocks Sigh as SK hynix Nears 1 Million Won | google:파이낸셜뉴스#25afa16a | aen3
+2026-11-30 01:04 | BeritaOne.id | Peringati Hari Menanam Pohon Indonesia, PT Inecda Bersama Masyarakat Titian Resak Wujudkan Aksi Nyata Peduli Lingkungan | google:BeritaOne.id#06b2e7d1 | aid2
+2026-11-30 00:46 | CAKAPLAH.com | CAKAP RAKYAT: Lahan Eks RAPP: Jangan Sampai Riau Kembali Menjadi Penonton | google:CAKAPLAH.com#09ec854c | aid9
+2026-11-30 00:28 | 더파마뉴스 | Samsung Bioepis selects China’s InnoTar for open innovation program | google:더파마뉴스#6a1bae0c | aen4,aen5
+2026-11-29 20:11 | Kompasiana.com | Kasus Surya Darmadi: Saat Estimasi Kerugian Rp78 Triliun Berakhir pada Uang Halaman 1 | google:Kompasiana.com#78df4abb | aid8
+2026-11-29 20:07 | Halloriau.com | Fredi, Kebun Nanas, dan Harapan di Tengah Ketidakpastian Perusahaan | google:Halloriau.com#f364e724 | aid6
+2026-11-29 17:59 | Seoul Economic Daily | Samsung Uses Galaxy Fold Hinge Tech to Build Robot Hands | google:Seoul Economic Daily#08cb0993 | aen3
+2026-11-29 17:48 | DetakIndonesia.co.id | Palang Larangan Melintas Dirusak, Truk ODOL Cangkang Sawit, Batubara, CPO, TBS Sawit Kembali Terobos Jalan Sungai Beringin Rengat, Riau ! | google:DetakIndonesia.co.id#fa8233d6 | aid8
+2026-11-29 17:11 | Indovizka.com | Izin Kawasan HTI PT RAPP Seluas 338.536 Hektare Dicabut, Satgas PKH Turun ke Pelalawan Pasang Plang | google:Indovizka.com#0a50669f | aid6
+2026-11-29 16:42 | 매일경제 | 삼성바이오, 유증 2.7조 조달… 펩타이드 CDMO 본격 진출 | https://www.mk.co.kr/article/12221048 | ax2
+2026-11-29 16:40 | 매일경제 | Samsung Biologics completed a paid-in capital increase worth 2.7 trillion won and raised funds to ac.. | google:매일경제#1fce5fff | aen3
+2026-11-29 16:25 | BigGo Finance | South Korea's Stock Slump Leaves Just Four 'Emperor Stocks' Above 1 Million Won; SK Hynix's Grip on 1 Million Won Line Slips | google:BigGo Finance#afff3876 | aen3
+2026-11-29 16:22 | 아시아투데이 | 체코 원전, ‘삼성물산’ 참여 의향 확인…낙찰방식은 ‘현대건설’에 강점 | https://www.asiatoday.co.kr/kn/view.php?key=20261129010011214 | a1
+2026-11-29 16:10 | 핀포인트뉴스 | 삼성전자 60조 충청권 투자까지…삼성E&A·삼성물산 수혜 커지나 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=509319 | a1
+2026-11-29 16:02 | 매일경제 | On September 27, 3,000 domestic and foreign businessmen visited Songdo Convensia, Incheon. This is t.. | google:매일경제#ca3dad90 | aen3
+2026-11-29 16:02 | UA.NEWS | South Korea’s KHNP considers Hyundai and Samsung for Czech nuclear plant — Radio Prague International | google:UA.NEWS#53993465 | aen13
+2026-11-29 16:02 | 매일경제 | The Incheon Free Economic Zone, which leads the global bio industry, will be reborn as a center for | google:매일경제#2cf81f03 | aen3
+2026-11-29 16:02 | 매일경제 | Incheon City's core economic pledge for the 9th popular election is the realization of an average an.. | google:매일경제#942f3515 | aen3
+2026-11-29 15:33 | jurnas.com | Danantara Kelola Sementara Aset Eks RAPP Usai Izin Dicabut | google:jurnas.com#da2abd9d | aid6
+2026-11-29 15:10 | Seoul Economic Daily | Samsung Lions to Donate 2 Billion Won After Ninth Title | google:Seoul Economic Daily#5b6bbaaa | aen3
+2026-11-29 13:42 | 조선일보 | Emperor Stocks Plunge to 4 Amid Market Downturn | google:조선일보#e7663a4a | aen3
+2026-11-29 13:22 | 머니투데이 | Korean biopharma firms tap China's fast drug development to expand pipelines | google:머니투데이#7761c883 | aen4,aen5
+2026-11-29 13:14 | kihoilbo.co.kr | 삼성바이오에피스, 이노타 테라퓨틱스사 개방형 혁신 대상 기업으로 선정 | https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042470 | a10,ax2,ax5
+2026-11-29 13:03 | Ceylon Daily News | Samsung turns to floating data centres as AI demand grows | google:Ceylon Daily News#1b2cbb6f | aen13
+2026-11-29 12:30 | GoodStats | Daftar UMK & UMSK Provinsi Riau 2027, UMSK Tembus Rp4,96 Juta | google:GoodStats#30c6dbff | aid6,aid8
+2026-11-29 11:28 | 조선일보 | Major Construction Firms Expand Remodeling, Boosting Seoul Housing by 12% | google:조선일보#296569cd | aen1
+2026-11-29 11:00 | Chosunbiz | Korea selects 126 construction supervisors, expands bidding incentives | google:Chosunbiz#67eaab9a | aen13
+2026-11-29 10:44 | 메트로신문 | 삼성바이오에피스, 中 오픈이노베이션 본격화..바이오 벤처와 연구 협력 | http://www.metroseoul.co.kr/article/20261129500042 | a10,ax2,ax5
+2026-11-29 10:08 | Sumbarsatu | Pencabutan Izin RAPP Dipertanyakan, NGO Desak Pemerintah Pulihkan Hutan dan Hak Rakyat | google:Sumbarsatu#acea0c48 | aid9
+2026-11-29 09:45 | Seoul Economic Daily | From LG to Samsung: Korea's Biotech Talent Pipeline Shifts | google:Seoul Economic Daily#50019466 | aen3
+2026-11-29 09:44 | medipana.com | 삼성바이오로직스, 6공장보다 중요한 것은 수주…성장 공식 바뀌나 | https://www.medipana.com/news/articleView.html?idxno=422876 | a7,ax2
+2026-11-29 09:43 | Chosunbiz | Korean stocks above 1 million won fall from 14 to 4 amid market downturn | google:Chosunbiz#b6e1c67a | aen3
+2026-11-29 09:00 | 매일일보 | [정비사업탐방] 올림픽선수기자촌 재건축 ‘9218가구’…상가 통합에 제동 걸려 | https://www.m-i.kr/news/articleView.html?idxno=2024367 | a1
+2026-11-29 08:30 | Chosunbiz | Korean biotech firms tighten security amid AI glasses spying concerns | google:Chosunbiz#2998d5e1 | aen3,aen4
+2026-11-29 07:32 | 더 투데이 | [투데이온] 한수원 "현대건설·삼성물산이 가장 강력한 두 후보"…두코바니 시공 재입찰 | https://www.the-today.com/news/articleView.html?idxno=94238 | a1
+2026-11-29 07:25 | BUALBUAL.com | Baru Satu Semester Lagi Wisuda, Mahasiswa Unri Ini Cemas Beasiswa RAPP Tak Berlanjut | google:BUALBUAL.com#ee87f843 | aid6
+2026-11-29 06:41 | LiputanOke.Com | Kawal Gugatan PT SRL, Masyarakat Rangsang dan Rupat Minta Pencabutan Izin Dipertahankan | google:LiputanOke.Com#1bd6f432 | aid9
+2026-11-29 06:30 | 연합뉴스 | 삼전닉스 주춤하자 중소형주 '선전'…헬스케어·소비재 수익률↑ | https://www.yna.co.kr/view/AKR20261128021300008?input=1195m | a7,ax2
+2026-11-29 04:03 | oEnergetice.cz | Dukovany in Czechia in new hands? KHNP considers Hyundai and Samsung to build the units | google:oEnergetice.cz#3a2e44c7 | aen1
+2026-11-28 20:24 | CatatanRiau.com | WALHI Riau Desak Pemerintah Tuntaskan Konflik PT SRL, Lindungi Rangsang dan Rupat | google:CatatanRiau.com#a7666d75 | aid9
+2026-11-28 18:33 | 매일경제 | The fur jacket, once regarded as the exclusive property of the middle-aged and the symbol of wealth | google:매일경제#84aadc1c | aen1
+2026-11-28 16:14 | housingherald.co.kr | IPARK현대산업개발, 광주 사고 이후, 산수2구역 수주 확정… 지역 사회 신뢰 굳힌다 | https://www.housingherald.co.kr/news/articleView.html?idxno=63598 | a1
+2026-11-28 15:44 | 아시아타임즈 | [AT 현장] 1기 신도시 최대어 양지마을 재건축 본격화…삼성물산·대우 '눈독' | https://www.asiatime.co.kr/article/20261128500004 | a1
+2026-11-28 14:39 | Wisevoter | Samsung Bioepis Picks InnoTar in Innovation Prize | google:Wisevoter#148a06aa | aen4
+2026-11-28 13:06 | Beritakita.id | Pemerintah Cabut Izin RAPP Seluas 338.536 Hektare, Perusahaan Soroti Nasib 41 Ribu Pekerja | google:Beritakita.id#b97ba823 | aid6
+2026-11-28 12:15 | Vietnam.vn | Ca Mau Fertilizer and Samsung C&T sign strategic cooperation agreement to expand market. | google:Vietnam.vn#0e810ab7 | aen1
+2026-11-28 11:45 | Inforiau | Sengketa Lahan Doral Berlangsung Puluhan Tahun, Petani Siak Desak PT Arara Abadi Transparan | google:Inforiau#65173dcd | aid9
+2026-11-28 11:43 | Inforiau | Konflik Lahan PT Arara Abadi dan Warga Dosan Siak Berujung Kemitraan Perhutanan Sosial 1.132,6 Hektare | google:Inforiau#e87df2f7 | aid9
+2026-11-28 11:42 | Haluan Riau | Koperasi TKBM Siak Mahasakti Karya Tertibkan Praktik Jual Beli Lahan Sitaan Negara - Haluan Riau | google:Haluan Riau#35a2da4e | aid8
+2026-11-28 09:24 | 미디어펜 | "조용한 아파트가 경쟁력"…층간소음 잡는 건설사들, 기술 차별화 속도 | https://www.mediapen.com/news/view/1140641 | a1
+2026-11-28 08:51 | Seoul Economic Daily | Samsung Electronics Could Fall to 40,000 Won, Analyst Warns | google:Seoul Economic Daily#c5a7b45b | aen3
+2026-11-28 08:25 | InfoSAWIT | Problem Sosial Ekologis dan Kepastian Hukum Investasi | google:InfoSAWIT#7abd4240 | aid9
+2026-11-28 08:06 | RanahRiau.com | Izin PT SRL Dicabut, Konflik Rangsang-Rupat Belum Usai: Masyarakat Minta Pemerintah Tak Mundur | google:RanahRiau.com#ccf191d8 | aid9
+2026-11-28 07:40 | 더 투데이 | [투데이온] 삼성물산·PVCFC, 2년 만에 서울서 또 서명…요소·NPK 수출 협력 재확인 | https://www.the-today.com/news/articleView.html?idxno=94215 | a1
+2026-11-28 07:11 | KED Global | Korean law firms move into the driver's seat on global M&A deals | google:KED Global#aacc7b00 | aen3
+2026-11-28 07:00 | it.chosun.com | 나란히 5조 시대… 삼성바이오·셀트리온, K바이오 새 이정표 세운다 | https://it.chosun.com/news/articleView.html?idxno=3000000001972 | ax2
+2026-11-28 06:16 | 핀포인트뉴스 | [주간 거래소 외국인] 두산에너빌리티·LS ELECTRIC 사고 반도체 대형주 던졌다 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=509065 | a7,ax2
+2026-11-28 06:02 | 땅집고 | 삼성·현대·롯데까지 몰렸는데…광명 하안주공 주민들은 반발, 왜? [르포] | https://realty.chosun.com/site/data/html_dir/2026/11/27/2026112700717.html | a1,a3
+2026-11-28 05:17 | Yahoo Finance Australia | Sartorius AG (SRTD.XD) stock price, news, quote and history | google:Yahoo Finance Australia#5e14d50a | aen3
+2026-11-28 04:36 | Oncodaily | Samsung Bioepis Backs Chinese Biotech to Develop New Treatments for Hard-to-Treat Cancers | google:Oncodaily#c0eeb11d | aen4
+2026-11-27 23:28 | IDN Times Sumut | Sejarah PT RAPP di Riau Vs PT Garuda Adidaya Nusantara | google:IDN Times Sumut#1d8cf9d3 | aid6,aid8
+2026-11-27 22:59 | GeneOnline | InnoCare Expands Pediatric Cancer Treatment, Samsung Bioepis Taps Protein Degradation, and Taiwan Advances Parkinson's Drug Development | google:GeneOnline#cb9920ef | aen4
+2026-11-27 22:30 | GoRiau.com | Petani Doral Siak Desak Kepastian Lahan, Sengketa dengan PT Arara Abadi Berlangsung Puluhan Tahun | google:GoRiau.com#c16dcd9d | aid9
+2026-11-27 22:24 | Inforiau | Perhutanan Sosial Dosan, Jalan Warga Siak Akhiri Konflik Lahan dengan PT Arara Abadi | google:Inforiau#a8b65f17 | aid9
+2026-11-27 20:44 | 비건뉴스 | 삼성물산, 가오슝 개발 계약액 1조1195억원으로 변경 | https://www.vegannews.co.kr/news/article.html?no=412296 | a1
+2026-11-27 19:36 | The Korea Herald | Samsung SDS lets employees take up to half of bonuses in shares | google:The Korea Herald#2646ca0a | aen1
+2026-11-27 19:26 | megaeconomy.co.kr | 韓·中 바이오텍서 찾는 미래 먹거리…삼성바이오에피스 'TPD 승부수' | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065608660431619 | a10,ax2,ax5
+2026-11-27 19:06 | biztribune.co.kr | 삼성바이오에피스, 중국서 오픈이노베이션 본격 추진 | http://www.biztribune.co.kr/news/articleView.html?idxno=363366 | a10,ax2,ax5
+2026-11-27 19:04 | 로이슈 | 삼성바이오에피스, 중국 오픈이노베이션 대상 기업 선정 | https://www.lawissue.co.kr/view.php?ud=202611271902196897f4ab64559d_12 | a10,ax2,ax5
+2026-11-27 18:41 | SabangMeraukeNEWS | Satgas PKH Pasang Plang Penguasaan PT Arvena Sepakat dan PT Swakarsa Sawit Raya di Indragiri Hulu | google:SabangMeraukeNEWS#d1dc2251 | aid8
+2026-11-27 18:05 | 재경일보 | Samsung Bioepis to Collaborate on New Drug Development with Chinese TPD Firm : Business/Industry : JKN | google:재경일보#06ad8917 | aen4
+2026-11-27 18:05 | Seoul Economic Daily | KOSDAQ Jumps 8% Past 700 on Samsung Humanoid, Biotech Hopes | google:Seoul Economic Daily#a27b4e2d | aen3
+2026-11-27 17:56 | Businesskorea | [Closing Market] KOSPI Surges 4.34% Along With KOSDAQ Rising 8.13% | google:Businesskorea#0376a4e1 | aen3
+2026-11-27 17:47 | 더팩트 | 삼성바이오에피스, 중국 바이오 벤처와 연구개발 협력 | https://news.tf.co.kr/read/economy/2394487.htm | a10,ax2,ax5
+2026-11-27 17:38 | bizwnews.com | 삼성바이오에피스, 中 오픈이노베이션 본격화...'이노타 테라퓨틱스' 지원한다 | http://www.bizwnews.com/news/articleView.html?idxno=153509 | a10,ax2,ax5
+2026-11-27 17:26 | 뉴데일리경제 | 삼성바이오 노조, 성과 없이 2차 파업 마무리 … '쟁의 실효성' 시험대 | https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750293.html | a7,ax2
+2026-11-27 17:25 | BigGo Finance | South Korea's Samsung SDS to Convert Up to 50% of Bonuses Into Treasury Shares, Discloses approximately $28.2 Million Buyback | google:BigGo Finance#6240292c | aen1
+2026-11-27 17:14 | 매일경제 | '바이오 강자' 中 손잡는 삼성바이오에피스 | https://www.mk.co.kr/article/12220355 | a10,ax2,ax5
+2026-11-27 17:13 | 매일경제 | Samsung Bioepis is diversifying cooperation in developing new drugs with Chinese bio companies. Afte.. | google:매일경제#2472b4ac | aen4
+2026-11-27 17:05 | Sawit Indonesia | Sumbang Devisa US,9 Miliar dan 41 Persen Kebun Dikelola Petani, GAPKI Tekankan Pentingnya Satu Data, Penyederhanaan Regulasi, dan Narasi Positif Sawit | google:Sawit Indonesia#542c3297 | aid6
+2026-11-27 16:56 | Japan Wire by Kyodo News | ATLATL Names InnoTar Therapeutics Grand Prize Winner of Samsung Bioepis Innovation Prize C-Lab Outside | google:Japan Wire by Kyodo News#b91d6fb3 | aen4
+2026-11-27 16:36 | 신아일보 | 화재보험협회, 여의도 신사옥 착공…2030년 준공 목표 | https://www.shinailbo.co.kr/news/articleView.html?idxno=5088738 | ax7
+2026-11-27 16:15 | NewsworldKorea | Samsung C&T to Promote AX for Buildings and Expand Its Smart Building Ecosystem | google:NewsworldKorea#ab860471 | aen1
+2026-11-27 16:05 | 헤럴드경제 | Foreign investors return with trillion-won buying spree, snapping 'morning-strength, afternoon-fade' pattern | google:헤럴드경제#ec557d63 | aen3
+2026-11-27 16:04 | shattered.io | Samsung Bioepis InnoTar: First China Pick in 2 Deals | google:shattered.io#cb7083bd | aen4
+2026-11-27 15:54 | 디지털투데이 | KOSPI back above 4,900 on market stabilisation fund hopes; Kosdaq surges 8.13 percent | google:디지털투데이#6f7aa9db | aen3
+2026-11-27 15:38 | 블로터 | 6년 넘긴 삼성물산 합병 손배소, 소액주주 항소로 2심행 | https://www.bloter.net/news/articleView.html?idxno=679881 | a1
+2026-11-27 15:34 | 현대경제신문 | [공시]세보엠이씨, 삼성물산과 724억원 규모 기계설비 공사계약 | http://www.finomy.com/news/articleView.html?idxno=268181 | a1
+2026-11-27 15:18 | koreabiomed.com | Samsung Bioepis taps Chinese biotech for next-generation protein degradation technology | https://www.koreabiomed.com/news/articleView.html?idxno=34012 | a11,aen4
+2026-11-27 15:15 | Wisevoter | Samsung Bioepis Selects InnoTar for Open Innovation | google:Wisevoter#216caa6a | aen4
+2026-11-27 15:04 | topdaily.kr | [TOP's Pick] [제약] 삼성바이오에피스, 중국서 오픈이노베이션 추진 外 | https://www.topdaily.kr/articles/113168 | a10,ax2,ax5
+2026-11-27 15:02 | 이코노미사이언스 | 삼성바이오에피스, 중국 바이오텍과 오픈이노베이션…TPD 기술 발굴 확대 | https://www.e-science.co.kr/news/articleView.html?idxno=140939 | a10,ax2,ax5
+2026-11-27 14:47 | 파이낸셜뉴스 | Foreign Investors Are Buying Today... KOSPI at 4,900, KOSDAQ Tries to Settle Above 700 [fn Afternoon Market Update] | google:파이낸셜뉴스#3007235e | aen3
+2026-11-27 14:46 | Kontan TV | RAPP Buka Suara soal Pencabutan Izin Konsesi Hutan di Riau, 41.000 Pekerja Terancam Terdampak? | google:Kontan TV#5d7121be | aid10
+2026-11-27 14:38 | ziksir.com | 삼성바이오에피스, 中 오픈이노베이션 대상 기업에 '이노타' 선정 | https://www.ziksir.com/news/articleView.html?idxno=154956 | a10,ax2,ax5
+2026-11-27 14:34 | 한국경제 | 삼성에피스, 中 바이오텍 기술 개발 지원한다 | https://www.hankyung.com/article/202611274755i | ax3
+2026-11-27 14:24 | 아시아투데이 | 삼성바이오에피스, 中 오픈이노베이션 시동…차세대 신약 기술 'TPD' 주목 | https://www.asiatoday.co.kr/kn/view.php?key=20261127010010755 | a10,ax2,ax5
+2026-11-27 14:14 | Headline.co.id | Bisnis Sukanto Tanoto Disorot, Izin 338.536 Hektare Lahan RAPP Dicabut dan Danantara Disiapkan Jadi Pengelola | google:Headline.co.id#e5ef8f1f | aid9
+2026-11-27 14:10 | 전자신문 | 삼성바이오에피스, 中 바이오텍과 신약 개발 기술 협력…표적단백질 분해 기술 발굴 | https://www.etnews.com/20261127000254 | a10,ax2,ax5
+2026-11-27 13:43 | mydaily.co.kr | 바이오시밀러 경쟁 심화에…셀트리온·삼성에피스, 새 성장축은 ‘비만약’ | https://www.mydaily.co.kr/page/view/2026112621444338777 | ax3
+2026-11-27 13:40 | RiauPagi.com | PT TPP Luncurkan Program Gerakan Kurangi Sampah Plastik yang Tersebar di 14 Desa | google:RiauPagi.com#aa6ebf75 | aid8
+2026-11-27 13:35 | Seoul Economic Daily | Foreign Buyers Return as KOSPI Jumps 3%, KOSDAQ Surges 6% | google:Seoul Economic Daily#1f938fa7 | aen3
+2026-11-27 13:22 | mediafine.co.kr | 삼성바이오에피스, 중국 이노타테라퓨틱스와 차세대 바이오 기술 협력 | https://www.mediafine.co.kr/news/articleView.html?idxno=96075 | a10,ax2,ax5
+2026-11-27 13:04 | 내일신문 | 건설기계 사망사고 예방 릴레이 마무리 | https://www.naeil.com/news/read/610309?ref=naver | a1?
+2026-11-27 12:31 | 아이뉴스24 | 2차 부분파업도 평행선⋯한국노총 손잡은 삼성바이오 노조, 다음 수는? | http://www.inews24.com/view/2031228 | a7,ax2
+2026-11-27 12:30 | 포쓰저널 | 삼성바이오에피스, 中 바이오벤처와 차세대 신약 개발 협력 | http://www.4th.kr/news/articleView.html?idxno=2122842 | a10,ax2,ax5
+2026-11-27 12:26 | medisobizanews.com | 제약ㆍ바이오가 현금 호황?…삼성바이오 '나홀로 효과'의 착시 | http://www.medisobizanews.com/news/articleView.html?idxno=144663 | ax2
+2026-11-27 12:16 | Asian Banking & Finance | Samsung C&T move $180m using Citi Token Services | google:Asian Banking & Finance#7d707fd0 | aen1
+2026-11-27 12:05 | Businesskorea | [Opening Market] KOSPI, KOSDAQ Rebound on Foreign Buying | google:Businesskorea#5071bc0d | aen3
+2026-11-27 12:04 | 톱스타뉴스 | 은마아파트, 삼성물산·GS건설에 공사비 절감 요청 | https://www.topstarnews.net/news/articleView.html?idxno=16287757 | a1
+2026-11-27 11:55 | Medialokal.co | Cegah Konflik Pekerja dan Perusahaan, Pemkab Siak Beri Penghargaan kepada Lima Perusahaan Sawit | google:Medialokal.co#b569fab1 | aid6
+2026-11-27 11:53 | koreaherald.com | Samsung Bioepis taps Chinese biotech startup to expand global R&D network | https://www.koreaherald.com/article/10951731?ref=naver | a11,aen4,aen5
+2026-11-27 11:47 | 부산일보 | 삼성바이오에피스, 중국 TPD 기업과 오픈이노베이션 추진 | https://www.busan.com/view/busan/view.php?code=2026112711463364353 | a10,ax2,ax5
+2026-11-27 11:40 | 바이오타임즈 | 삼성바이오에피스-아틀라틀 이노베이션 센터, 오픈 이노베이션 기업에 中 이노타 테라퓨틱스 선정 | https://www.biotimes.co.kr/news/articleView.html?idxno=36546 | a10,ax2,ax5
+2026-11-27 11:28 | 히트뉴스 | 삼성바이오에피스, 中 이노타와 오픈이노베이션 본격화 | https://www.hitnews.co.kr/news/articleView.html?idxno=81164 | a10,ax2,ax5
+2026-11-27 11:26 | huffingtonpost.kr | 삼성물산 건설부문 '하이테크 비중' 50%, 새 CEO도 '하이테크 사업' 전문가 : 최영재 '삼성전자 물량' 넘어 에너지 신사업 키운다 | https://www.huffingtonpost.kr/article/262445 | a1,a3
+2026-11-27 11:26 | livebiz.today | 삼성바이오에피스, 오픈이노베이션 대상 '中 이노타테라퓨틱스' 선정 | https://www.livebiz.today/news/articleView.html?idxno=206967 | a10,ax2,ax5
+2026-11-27 11:26 | BigGo Finance | Czech Dukovany Nuclear Plant Rebid: Will Korea Hydro & Nuclear Power Be Hobbled by Its 'Construction Cost Dilemma'? | google:BigGo Finance#afda4156 | aen1
+2026-11-27 11:24 | Monitor Indonesia | Dugaan Dosa RAPP Sukanto Tanoto: Karhutla Berulang, Tambang Ilegal hingga Perampasan Lahan | google:Monitor Indonesia#6aafb55d | aid9
+2026-11-27 11:24 | 헤럴드경제 | Beanpole launches holiday knitwear collection with Harley of Scotland | google:헤럴드경제#1ed716f1 | aen1
+2026-11-27 11:24 | dailymedi.com | 삼성바이오에피스, 중국 바이오사와 신약 개발 추진 | https://dailymedi.com/news/news_view.php?wr_id=943057 | a10,ax2,ax5
+2026-11-27 11:23 | 강원일보 | ‘나눔 실천’ 동곡상 수상자 지형근 삼성물산 부사장 연임 | https://www.kwnews.co.kr/article/20261127500110 | a1
+2026-11-27 11:20 | 뉴스락 | 삼성바이오에피스, 이노타와 악성 종양 치료제 공동개발 추진 | http://www.newslock.co.kr/news/articleView.html?idxno=141154 | a10,ax2,ax5
+2026-11-27 11:18 | 노컷뉴스 | 삼성바이오에피스, 中 오픈이노베이션 첫 대상기업 선정…"유망 바이오텍과 협력" | https://www.nocutnews.co.kr/news/6613624?utm_source=naver&utm_medium=article&utm_campaign=20261127111736 | a10,ax2,ax5
+2026-11-27 11:16 | huffingtonpost.kr | 삼성바이오에피스 '글로벌 오픈 이노베이션 전략' 힘준다 : 차세대 바이오 기술 발굴해 조기 확보 | https://www.huffingtonpost.kr/article/262457 | a10,ax2,ax5
+2026-11-27 11:14 | newsprime.co.kr | 삼성바이오에피스, 글로벌 바이오텍 협력망 넓힌다 | http://www.newsprime.co.kr/news/article.html?no=756802 | a10,ax2,ax5
+2026-11-27 11:14 | goodkyung.com | [굿모닝! 27일 제약바이오 소식] 시지메드텍·셀트리온·삼성바이오에피스·유한양행·세라젬·지씨셀지씨셀 | https://www.goodkyung.com/news/articleView.html?idxno=293947 | ax2
+2026-11-27 11:14 | EBN | 中 바이오벤처에 손 내민 삼성에피스…차세대 신약 기술 선점 나선다 | https://www.ebn.co.kr/news/articleView.html?idxno=1733208 | ax3
+2026-11-27 11:12 | 기계설비신문 | 고용부, 전국 8개 권역서 건설기계･장비별 사고 예방 노하우 공유 | https://www.kmecnews.co.kr/news/articleView.html?idxno=53020 | a1
+2026-11-27 11:10 | SBS Biz | 삼성바이오에피스 中 바이오텍 협력…첫 오픈이노베이션 추진 | https://biz.sbs.co.kr/article_hub/20000349300?division=NAVER | a10,ax2,ax5
+2026-11-27 11:08 | newsian.co.kr | 삼성바이오에피스, 오픈이노베이션 中 '이노타' 낙점…차세대 기술 확보 | https://www.newsian.co.kr/news/articleView.html?idxno=102143 | a10,ax2,ax5
+2026-11-27 11:00 | 한스경제 | 삼성바이오에피스, 中 바이오텍과 맞손…신약 기술 발굴 무대 넓힌다 | http://www.hansbiz.co.kr/news/articleView.html?idxno=887899 | a10,ax2,ax5
+2026-11-27 10:58 | 헤럴드경제 | Kosdaq triggers buy-side sidecar as markets surge; Kospi advances more than 2% | google:헤럴드경제#8451b971 | aen3
+2026-11-27 10:57 | 한국경제 | 한양건설, 삼성물산과 주거서비스 플랫폼 '홈닉' 도입 업무협약 체결 | https://www.hankyung.com/article/202611274249O | a1
+2026-11-27 10:52 | 파이낸셜뉴스 | “Today, It’s KOSDAQ” ... KOSDAQ Reclaims the 690 Level on a 5% Rise [fn Morning Market Briefing] | google:파이낸셜뉴스#906959e2 | aen3
+2026-11-27 10:48 | 뉴데일리경제 | "또 TPD?" … 삼성바이오에피스, 中 오픈이노베이션 첫 대상 기업 보니 | https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750104.html | a10,ax2,ax5
+2026-11-27 10:46 | 이코노믹리뷰 | 삼성바이오에피스, 中서 존재감 높인다 | https://www.econovill.com/news/articleView.html?idxno=758730 | a10,ax2,ax5
+2026-11-27 10:45 | 조선비즈 | 체코 원전 재입찰, 현대건설·삼성물산에 쏠린 눈… 한수원은 ‘시공비 딜레마’ | https://biz.chosun.com/industry/company/2026/11/27/4UUH5BQ4LRG3PM6HDEIEF6YM4Y/?utm_source=naver&utm_medium=original&utm_campaign=biz | a1
+2026-11-27 10:44 | Chosunbiz | KHNP faces cost and competition dilemma in Czech nuclear rebid | google:Chosunbiz#df250ff9 | aen1
+2026-11-27 10:40 | press9.kr | 삼성바이오에피스, 中 바이오텍과 신약개발 협력…TPD 기술 주목 | http://www.press9.kr/news/articleView.html?idxno=87148 | a10,ax2,ax5
+2026-11-27 10:38 | weekly.hankooki.com | 삼성바이오에피스, 中 바이오텍 이노타와 오픈이노베이션 추진 | https://weekly.hankooki.com/news/articleView.html?idxno=7196054 | a10,ax2,ax5
+2026-11-27 10:35 | kormedi.com | 삼성바이오에피스, 중국 TPD 신약개발 기업 ‘이노타’ 선정 | https://kormedi.com/?p=2913929 | a10,ax2,ax5
+2026-11-27 10:20 | 서울경제TV | 삼성바이오에피스, 중국 바이오텍과 신약 개발 협력 | https://www.sentv.co.kr/article/view/sentv202611270076 | a10,ax2,ax5
+2026-11-27 10:14 | digitalchosun.dizzo.com | 삼성바이오에피스, 국내 이어 中 표적 단백질 분해 기술 기업 선정 | http://digitalchosun.dizzo.com/site/data/html_dir/2026/11/27/2026112780036.html | a10,ax2,ax5
+2026-11-27 10:12 | pharmnews.com | 삼성바이오에피스, 중국 오픈이노베이션 대상 기업에 '이노타 테라퓨틱스' 선정 | https://www.pharmnews.com/news/articleView.html?idxno=308382 | a10,ax2,ax5
+2026-11-27 10:08 | 서울경제 | 삼성바이오에피스, 中 오픈이노베이션 가동…‘이노타테라퓨틱스’와 협업 | https://www.sedaily.com/article/20119724?ref=naver | a10,ax2,ax5
+2026-11-27 10:08 | newsq.co.kr | 식자재업계 '기부금 리베이트' 조사 확대, 현대그린푸드까지 [뉴스Q] | https://www.newsq.co.kr/news/articleView.html?idxno=501078 | a12,ax6
+2026-11-27 10:07 | ddaily.co.kr | 삼성바이오에피스, 中 이노타 테라퓨틱스 선정…글로벌 오픈이노베이션... | https://www.ddaily.co.kr/page/view/2026112709121387496 | a10,ax2,ax5
+2026-11-27 10:05 | 데일리안 | 삼성에피스, 'TPD 플랫폼' 中 바이오텍과 오픈 이노 추진 | https://www.dailian.co.kr/news/view/1720462/?sc=Naver | ax3
+2026-11-27 10:05 | BigGo Finance | South Korea's KOSPI Battles Around 4,700 as Samsung Electronics' $22.3 Billion Dividend Payout Weighs on Chip Stocks | google:BigGo Finance#6ec7ce7e | aen3
+2026-11-27 10:05 | BigGo Finance | Samsung Bioepis Partners with China's InnoTar Therapeutics on Next-Gen Oncology Drug R&D | google:BigGo Finance#5641ab16 | aen4
+2026-11-27 10:01 | 헤럴드경제 | 건설현장 사망사고 4건 중 1건은 기계·장비 탓…노동부, 사고예방 교육 강화 | https://biz.heraldcorp.com/article/10951341?ref=naver | a1
+2026-11-27 10:00 | 임팩트온 | 【기획②】 55개 산업 중 37곳이 인권 중시…기업들은 어떻게 대응하고 있나 | https://www.impacton.net/news/articleView.html?idxno=30866 | a1,a3,a7,ax2
+2026-11-27 10:00 | 뉴시스 | 삼성에피스 "中 오픈이노베이션 대상 기업 선정" | https://www.newsis.com/view/NISX20261127_0003885739 | ax3
+2026-11-27 09:59 | 헤럴드경제 | One in 4 construction fatalities linked to machinery and equipment, labor ministry steps up safety training | google:헤럴드경제#78e5043a | aen13,aen2
+2026-11-27 09:58 | 연합인포맥스 | 삼성바이오에피스, 中 바이오텍과 개방형 혁신…차세대 기술 확보 | https://news.einfomax.co.kr/news/articleView.html?idxno=4446901 | a10,ax2,ax5
+2026-11-27 09:56 | 아주경제 | 삼성바이오에피스, 오픈이노베이션 본격화… 中 바이오텍 '이노타' 선정 | https://www.ajunews.com/view/20261127094928726 | a10,ax2,ax5
+2026-11-27 09:55 | 비즈워치 | 삼성바이오에피스, 중국 바이오텍과 공동연구 협력 | https://news.bizwatch.co.kr/article/healthcare/2026/11/27/0004 | a10,ax2,ax5
+2026-11-27 09:54 | widedaily.com | 건설기계 사망사고 비중 18.6%→26.0% 급증…노동부, 전국 8개 권역 예방 세미나 마쳐 | https://www.widedaily.com/news/articleView.html?idxno=304935 | a1
+2026-11-27 09:54 | news2day.co.kr | 삼성바이오에피스, 중국서 오픈이노베이션 확대...표적단백질 분해 기술 확보 나서 | https://www.news2day.co.kr/article/20261127500041 | a10,ax2,ax5
+2026-11-27 09:50 | smartbizn.com | 삼성바이오에피스, 중국 이노타와 오픈이노베이션 협력 | https://www.smartbizn.com/news/articleView.html?idxno=160810 | a10,ax2,ax5
+2026-11-27 09:46 | seoultimes.news | 삼성바이오에피스, 中 이노타 테라퓨틱스 선정…차세대 바이오 기술 확보 나서 | https://www.seoultimes.news/news/article.html?no=2000102779 | a10,ax2,ax5
+2026-11-27 09:46 | medicaltimes.com | 삼성에피스 중국서 기술 발굴…차세대 항암 협력 확대 | https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172194&ref=naverpc | ax3
+2026-11-27 09:44 | 데일리한국 | 삼성바이오에피스, 글로벌 오픈이노베이션 확대…中 TPD 기술 보유 기업 선정 | https://daily.hankooki.com/news/articleView.html?idxno=1429704 | a10,ax2,ax5
+2026-11-27 09:44 | medicopharma.co.kr | 삼성바이오에피스, 中 오픈이노베이션 본격화…차세대 바이오 기술 발굴 속도 | https://www.medicopharma.co.kr/news/articleView.html?idxno=70684 | a10,ax2,ax5
+2026-11-27 09:40 | safetynews.co.kr | 건설기계·장비 사고예방 전국 릴레이 세미나 마무리 | https://www.safetynews.co.kr/news/articleView.html?idxno=251831 | a1
+2026-11-27 09:38 | 브릿지경제 | 노동부, ‘건설사고 예방’ 세미나 개최⋯ 대형사 노하우 공유 | https://www.viva100.com/article/20261127500078 | a1
+2026-11-27 09:37 | 머니투데이 | Moon Geun-young, who collapsed due to orthostatic hypotension, sustains forehead injury... The story behind the "harsh criticism" of her Blue Dragon appearance | google:머니투데이#858940c5 | aen3
+2026-11-27 09:36 | new.dailypharm.com | 삼성에피스, 중국서 오픈이노베이션 본격화…TPD 기술 발굴 | https://new.dailypharm.com/user/news/345108?REFERER=NP | ax3
+2026-11-27 09:33 | 뉴스1 | 삼성바이오에피스, 中 이노타테라퓨틱스 오픈이노베이션 기업 선정 | https://www.news1.kr/bio/pharmaceutical-bio/6367999 | a10,ax2,ax5
+2026-11-27 09:31 | 블로터 | [한국의 CISO-권력지도] 삼성물산 강현구 상무, CISO·CPO '1인 2역' 총괄…권력지수는 7점 | https://www.bloter.net/news/articleView.html?idxno=679797 | a1
+2026-11-27 09:30 | biospectator.com | 삼성에피스, 中이노베이션 프로그램 TPD ‘이노타’ 선정 | https://www.biospectator.com/view/news_view.php?varAtcId=30558 | ax3
+2026-11-27 09:26 | 비즈니스코리아 | 삼성바이오에피스, 중국서 차세대 TPD 기술 확보 시동 | https://www.businesskorea.co.kr/news/articleView.html?idxno=282336 | a10,ax2,ax5
+2026-11-27 09:24 | 아시아경제 | Samsung Bioepis Selects China's 'Innota' as Promising Biotech | google:아시아경제#464799cb | aen4
+2026-11-27 09:24 | 아시아경제 | 삼성바이오에피스, 유망 바이오텍으로 中 '이노타' 선정 | https://view.asiae.co.kr/article/2026112709241199167 | a10,ax2,ax5
+2026-11-27 09:24 | mydaily.co.kr | 삼성바이오에피스, 중국서 오픈이노베이션 확대…“항암 신약 기술 발굴” - 마이데일리 | https://www.mydaily.co.kr/page/view/2026112709234679361 | a10,ax2,ax5
+2026-11-27 09:22 | thetracker.co.kr | 삼성바이오에피스, 중국 바이오텍과 오픈이노베이션 확대 | https://thetracker.co.kr/View.aspx?No=4332163 | a10,ax2,ax5
+2026-11-27 09:21 | 머니투데이 | Samsung Bioepis seeks open innovation in China, eyes partnerships with promising biotech firms | google:머니투데이#4802229b | aen4
+2026-11-27 09:21 | 머니투데이 | 삼성바이오에피스, 中서 오픈이노베이션 추진…"유망 바이오텍과 협력" - 머니투데이 | https://www.mt.co.kr/thebio/2026/11/27/2026112709190937116 | a10,ax2,ax5
+2026-11-27 09:20 | medipana.com | 삼성바이오에피스, 中 바이오텍과 협력…차세대 신약 기술 발굴 | https://www.medipana.com/news/articleView.html?idxno=422804 | a10,ax2,ax5
+2026-11-27 09:20 | 메디컬투데이 | 삼성바이오에피스, 中 이노타 테라퓨틱스와 협력…차세대 항암 기술 발굴 | https://www.mdtoday.co.kr/news/articleView.html?idxno=628092 | a10,ax2,ax5
+2026-11-27 09:16 | it.chosun.com | 삼성바이오에피스, 中 바이오벤처와 신약개발 협력… 오픈이노베이션 본격화 | https://it.chosun.com/news/articleView.html?idxno=3000000001968 | a10,ax2,ax5
+2026-11-27 09:13 | 헤럴드경제 | Samsung Bioepis picks InnoTar Therapeutics for China open-innovation program | google:헤럴드경제#167f7d35 | aen4
+2026-11-27 09:11 | 머니투데이 | Mythical creatures from urban legends appear in Seoul as 5minlab recruits testers for 'WPCA' | google:머니투데이#de6d3102 | aen3
+2026-11-27 09:05 | 뉴스1 | 건설기계 사망 비중 다시 늘었다…노동부, 예방 세미나 마무리 | https://www.news1.kr/economy/employment-labor/6367852 | a1?
+2026-11-27 09:02 | 아주경제 | 건설현장 사망자 줄었지만 기계·장비사고 비중 확대…노동부 예방 강화 | https://www.ajunews.com/view/20261126200355930 | a1
+2026-11-27 09:00 | 뉴시스 | 건설기계 사고 사망 19→26%…노동부 예방 세미나 진행 | https://www.newsis.com/view/NISX20261127_0003885494 | a1
+2026-11-27 08:56 | 머니투데이 | Cadillac Launches 6-Seater Large Electric SUV 'Vistiq' in Korea… Priced at 181.7 Million Won | google:머니투데이#9f2c7f28 | aen3
+2026-11-27 08:56 | 핀포인트뉴스 | 키움증권 "성장주 대신 배당주 시대 오나…삼성생명·삼성화재 주주환원 주목" | https://www.pinpointnews.co.kr/news/articleView.html?idxno=508706 | a1
+2026-11-27 08:54 | globalepic.co.kr | 화재보험협회, 여의도 신사옥 첫 삽…2030년 프라임급 오피스 준공 | https://www.globalepic.co.kr/view.php?ud=2026112708491262707cc35ccc5c_29 | ax7
+2026-11-27 08:50 | 연합인포맥스 | 수주 숨 고른 삼성바이오…관세 불확실성 완화에 반등할까 | https://news.einfomax.co.kr/news/articleView.html?idxno=4446872 | ax2
+2026-11-27 08:50 | lcnews.co.kr | 2030년 여의도에 새 터전…화재보험협회, 33층 신사옥 건립 착수 | https://www.lcnews.co.kr/news/articleView.html?idxno=212117 | ax7
+2026-11-27 08:42 | 에너지데일리 | 화재보험협회 여의도 신사옥 착공… 금융중심지 랜드마크 조성 본격화 | https://www.energydaily.co.kr/news/articleView.html?idxno=205550 | ax7
+2026-11-27 08:40 | KuCoin | Samsung C&T moves $180M via Citi tokenized deposits, signali | google:KuCoin#fbce4864 | aen1
+2026-11-27 08:30 | SabangMeraukeNEWS | Ini Alasan DSI Jadikan Pelabuhan Dumai Gerbang Ekspor Perdana Minyak Sawit | google:SabangMeraukeNEWS#c78075c9 | aid8
+2026-11-27 08:20 | 더구루 | 체코·스웨덴, 원전 공급망 협력 확대…삼성물산·현대건설 등 유럽 수주 청신호 | https://www.theguru.co.kr/news/article.html?no=110280 | a1
+2026-11-27 08:10 | megaeconomy.co.kr | 화재보험협회 여의도 신사옥 26일 착공…2030년 준공 목표·용적률 1000% 첫 사업 | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065567812992535 | ax7
+2026-11-27 08:05 | BigGo Finance | South Korea's Chip Bonuses Outpace Real Estate: Why 41% of Construction Workers Are Now Contractors | google:BigGo Finance#b7439a9d | aen1
+2026-11-27 08:02 | 이데일리 | 삼성바이오에피스, 美 바이오시밀러 처방 확대 기대에 급등[바이오맥짚기] | https://www.edaily.co.kr/News/Read?newsId=01302166645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | a10,ax2,ax5
+2026-11-27 08:02 | 이데일리 | Samsung Bioepis Surges on US Biosimilar Incentive Bill[K-Bio Pulse] | https://www.edaily.co.kr/News/Read?newsId=01312006645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | a11
+2026-11-27 07:46 | todayenergy.kr | 화재보험협회 서울 여의도 신사옥 '착공식' 개최 | https://www.todayenergy.kr/news/articleView.html?idxno=306146 | ax7
+2026-11-27 07:30 | 헤럴드경제 | Semiconductor bonuses reach construction sites as builders race to staff chip factories | google:헤럴드경제#01e4ba35 | aen1
+2026-11-27 01:29 | BUALBUAL.com | Jangan Cuma Cabut Izin RAPP! Aktivis Desak Prabowo Kembalikan 338 Ribu Hektare Lahan kepada Masyarakat Adat | google:BUALBUAL.com#192e7af6 | aid9
