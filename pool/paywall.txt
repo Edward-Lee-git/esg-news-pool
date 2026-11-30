@@ -1,16 +1,15 @@
 # 임팩트온 유료(구독자 전용) 기사 제외 결과 — 수집기가 자동으로 만든다(루틴은 읽지 않고 /check 가 읽는다)
-collected: 2026-11-30 07:30 KST
+collected: 2026-12-01 07:30 KST
 mode: on
 status: ok
-checked: 18 (유료 7 · 무료 11 · 판정불가 0)
-excluded: 7건 (세트별 a 0 · b 7 · c 7 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
-reasons: free 11, paid 7
+checked: 21 (유료 6 · 무료 15 · 판정불가 0)
+excluded: 6건 (세트별 a 0 · b 6 · c 6 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
+reasons: free 15, paid 6
 
 # 제외한 기사(매체 | 제목 | 주소 | 세트)
-임팩트온 | AI 데이터센터 대출 위험분산 나선 글로벌 은행들..SRT가 뭐길래 | https://www.impacton.net/news/articleView.html?idxno=30876 | bc
-임팩트온 | 트럼프 정부의 인텔 지분 취득 과정, 주주들 소송서 드러나 | https://www.impacton.net/news/articleView.html?idxno=30872 | bc
-임팩트온 | 유니레버 원가 공개 요구에 향료 3사 담합…공급망 투명성의 역설 | https://www.impacton.net/news/articleView.html?idxno=30881 | bc
-임팩트온 | EU ESG 펀드 명칭 규제 1년…화석연료 투자 46% 줄고 펀드 30%는 ESG 간판 내려 | https://www.impacton.net/news/articleView.html?idxno=30879 | bc
-임팩트온 | 엔비디아 지원받는 美 스타트업, 냉동기 없는 냉각기술 개발 | https://www.impacton.net/news/articleView.html?idxno=30869 | bc
-임팩트온 | EU 녹색분류체계 200개 경제활동 기준 개정…기업 증빙 부담 대폭 완화 | https://www.impacton.net/news/articleView.html?idxno=30867 | bc
-임팩트온 | 【ESG Deal】아크, 전기식 탄소포집 투자유치·워터센스, 수질 모니터링 기술 자금 확보·스타포지, 핵융합 투자 유치 | https://www.impacton.net/news/articleView.html?idxno=30864 | bc
+임팩트온 | COP31은 결렬됐지만 월가는 움직인다…석유경제에서 전기경제로 | https://www.impacton.net/news/articleView.html?idxno=30905 | bc
+임팩트온 | 생물다양성 채권 투자, 무엇을 검증해야 하나…중국 9300억원 발행 사례 분석 | https://www.impacton.net/news/articleView.html?idxno=30907 | bc
+임팩트온 | 연간 RE100 넘어 시간대별 청정전력 거래로…구글 참여 美 시장 437% 성장 | https://www.impacton.net/news/articleView.html?idxno=30889 | bc
+임팩트온 | 英·EU 포장재 재활용성별 비용 차등화…용기 색상·인쇄 방식도 원가 좌우 | https://www.impacton.net/news/articleView.html?idxno=30900 | bc
+임팩트온 | COP31 결렬 후폭풍…EU, 30년 된 유엔 기후협상 의사결정 방식 개편 추진 | https://www.impacton.net/news/articleView.html?idxno=30868 | bc
+임팩트온 | 【ESG Deal】시네이처, AI 생물다양성 모니터링 투자 유치·하빈저, 중형 전기차 생산자금 조달·아노리테크, 모듈형 BMS 상용화 | https://www.impacton.net/news/articleView.html?idxno=30888 | bc
