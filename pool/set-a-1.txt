@@ -1,100 +1,105 @@
-# collected: 2026-12-02 07:30 KST
-# window: 2026-12-01 00:00 ~ 2026-12-02 07:30 KST
-# part 1 of 1, lines: 94
+# collected: 2026-12-03 00:32 KST
+# window: 2026-12-02 00:00 ~ 2026-12-03 00:32 KST
+# part 1 of 1, lines: 99
 # format: date | media | title | url | tags
 # note: 직전 날짜 정기 수집본에 이미 실린 기사는 이 목록에서 제외되어 있음
 
-2026-12-02 07:01 | kormedi.com | 신약 개발 강국으로 부상한 중국⋯국내 바이오 대기업도 기술 확보 나서 | https://kormedi.com/?p=2916563 | a10,ax2,ax5
-2026-12-02 06:12 | Seoul Economic Daily | Korea to Tailor Youth Settlement Support by Region | google:Seoul Economic Daily#8c49dfd6 | aen13
-2026-12-02 06:00 | Seoul Economic Daily | Korea to Court U.S. Construction Market as Middle East Orders Slump | google:Seoul Economic Daily#43634f58 | aen1,aen13
-2026-12-02 02:18 | 비건뉴스 | [종목 브리핑] 삼성바이오로직스 기관 582억원 순매도 | https://www.vegannews.co.kr/news/article.html?no=414775 | a7,ax2
-2026-12-02 01:35 | RiauKarya.com | Satreskrim Polres Inhu Ungkap Tambang Emas Ilegal di Kelayang, Tiga Orang Diamankan dan Sejumlah Peralatan Disita | google:RiauKarya.com#b480c9d8 | aid8
-2026-12-02 00:17 | Yahoo Finance Singapore | Seawolf Therapeutics' Sanofi Partnership Highlights Promise of Next-Generation Therapies for Bleeding Disorders | google:Yahoo Finance Singapore#492da0a4 | aen4
-2026-12-01 22:51 | BeritaOne.id | Satreskrim Polres Inhu Bongkar Tambang Emas Ilegal di Kelayang, Tiga Orang Diamankan | google:BeritaOne.id#b8b64c1b | aid1
-2026-12-01 22:12 | Suarariau.id | Kebun Sawit PT GSL Kini Dikuasai Negara, Ternyata Pernah Disegel Suhardiman Amby | google:Suarariau.id#a8a8981d | aid12
-2026-12-01 22:12 | ANTARA News Riau | Ekosistem TN Tesso Nilo seluas 1.648 ha kembali dipulihkan, pohon sawit dirobohkan | google:ANTARA News Riau#830f4708 | aid6
-2026-12-01 22:00 | Yahoo Finance Singapore | bioAffinity Technologies Receives Notice of Allowance for Canadian Patent Expanding Global Protection of Method Under Development to Treat Multiple Cancer Types | google:Yahoo Finance Singapore#cded0ce3 | aen4
-2026-12-01 21:44 | RiauAktual.com | Kemenhut Targetkan Pulihkan 30 Ribu Hektare Tesso Nilo dalam Tiga Tahun | google:RiauAktual.com#7511a0fe | aid6
-2026-12-01 21:02 | openPR.com | Biopharmaceutical Development Support Service Market 2026: | google:openPR.com#8c60ce42 | aen3
-2026-12-01 19:30 | 삼성물산 뉴스룸 | BEANPOLE Opens “Hanok of Curiosity,” a Heritage Pop-Up in Seoul’s Historic Bukchon | google:삼성물산 뉴스룸#44e7de82 | aen1
-2026-12-01 19:08 | Yahoo Finance Australia | Samsung C&T Corp (02826K.KQ) risk | google:Yahoo Finance Australia#493fcf81 | aen1
-2026-12-01 18:53 | CatatanRiau.com | Jalan Taluk Kuantan–Air Molek Hancur, Truk Batu Bara dan Sawit Diduga ODOL Jadi Sorotan, Pemerintah Jangan Tutup Mata! | google:CatatanRiau.com#c0212f79 | aid8
-2026-12-01 18:42 | Seoul Economic Daily | Korea to Send Public-Private Team to U.S. in January for Nuclear, Plant Deals | google:Seoul Economic Daily#759df541 | aen1
-2026-12-01 18:22 | jndn.com | 전통 식문화·현대 조리법 활용 '전통 가치' 재해석 | http://www.jndn.com/article.php?aid=1796116784444148007 | a12?,ax6?
-2026-12-01 18:03 | 뉴스웍스 | Hyundai in three U.S. locations · Samsung in Europe …Construction Companies' SMR Alliance Map Expands | google:뉴스웍스#2b61be73 | aen1,aen2
-2026-12-01 18:00 | 문화일보 | 삼성바이오·셀트리온·SK바이오팜까지…대륙 향하는 국내 제약바이오 업계 | https://www.munhwa.com/article/11635490?ref=naver | ax2
-2026-12-01 17:35 | 중앙일보 | 삼성에피스 신약 연구에 中 인재…K바이오, 새 먹거리 찾아 ‘적과의 동침’ | https://www.joongang.co.kr/article/25483635 | ax3
-2026-12-01 17:22 | Wahana News Riau | Jalan Taluk Kuantan - Air Molek Hancur, Warga: Truk Batu Bara dan Sawit Overload Jadi Biang Kerusakan | google:Wahana News Riau#e8f2336a | aid8
-2026-12-01 17:17 | 뉴스웍스 | KOSPI rises for 4 consecutive trading days on foreign investors' buying…Closed at 5,200 | google:뉴스웍스#5a3467f1 | aen3
-2026-12-01 17:06 | 스트레이트뉴스 | 해외 건설 수주 가뭄…삼성물산 반토막, 대우건설 5분의1로 급감 | https://www.straightnews.co.kr/news/articleView.html?idxno=316701 | a1
-2026-12-01 16:52 | Korea IT Times | Floating AI Data Centers: A New Frontier for Korean Shipbuilders | google:Korea IT Times#fb158288 | aen1
-2026-12-01 16:48 | 파이낸셜뉴스 | South Korea's KOSPI Rebounds 12.5% in Four Sessions as Securities Lead Gains | google:파이낸셜뉴스#595a7628 | aen3
-2026-12-01 16:32 | 비즈니스포스트 | 삼성물산 상사부문 미국 일리노이주에 ESS 사업 신청, 2029년 4분기 상업... | https://www.businesspost.co.kr/BP?command=article_view&num=453404 | a1,a4
-2026-12-01 16:28 | koreabiomed.com | Samsung Bioepis’ Stelara biosimilar adds ulcerative colitis indication in Europe | https://www.koreabiomed.com/news/articleView.html?idxno=34050 | a11,aen4
-2026-12-01 16:23 | MAJALAH KEADILAN | Penuntutan Berulang Kepada Surya Darmadi Adalah Kezaliman | google:MAJALAH KEADILAN#11a0c696 | aid8
-2026-12-01 16:11 | 매일경제 | “How Long Has It Been?” KOSPI Rises for Fourth Straight Trading Session... Breaks Above 5,300 Intraday | google:매일경제#faca5cf3 | aen3
-2026-12-01 16:03 | 파이낸셜뉴스 | “Late-Session Slide”... KOSPI Fails to Settle Above 5,300; KOSDAQ Turns Lower [fn Closing Market Report] | google:파이낸셜뉴스#0f8e10fb | aen3
-2026-12-01 15:57 | 파이낸셜뉴스 | Samsung Marks 28th Year of Year-End Giving With 23 Affiliates | google:파이낸셜뉴스#203d9a2c | aen1
-2026-12-01 15:56 | 머니투데이 | KOSPI closes slightly higher, rising for fourth straight session | google:머니투데이#32e6a252 | aen3
-2026-12-01 15:54 | BioSpectrum Asia | 2026: A Defining Year for APAC Life Sciences | google:BioSpectrum Asia#3918ddb6 | aen3
-2026-12-01 15:54 | BioSpectrum Asia | APAC Biotech in 2026: Where Capital, Manufacturing and Partnerships Are Driving Growth | google:BioSpectrum Asia#20760f30 | aen3
-2026-12-01 15:54 | 아시아경제 | KOSPI Rises More Than 1%, Closes Above 5,200; Foreign Investors Net Buy 1 Trillion Won | google:아시아경제#e2df0388 | aen3
-2026-12-01 15:48 | 블로터 | [한국의 CISO-권력지도]삼성바이오, 보안 독립 속 '국가핵심기술' 보호 | https://www.bloter.net/news/articleView.html?idxno=680112 | ax2
-2026-12-01 15:47 | 매일경제 | Top Stock Investors Now: Buy SK Hynix Up 3%, Sell Samsung Electronics Up 1% | google:매일경제#7bb8566c | aen3
-2026-12-01 15:19 | bsinews.id | BPS Catat Ekspor Indonesia Tumbuh 6,56 Persen hingga Oktober 2026 | google:bsinews.id#48cfd148 | aid12
-2026-12-01 14:58 | 매일경제 | HS HWASUNG CO., LTD. Bids for Reconstruction Contract for Daegu Suseong-gu Landmark ‘Gungjeon Mansion’ | google:매일경제#be28d672 | aen1
-2026-12-01 14:36 | Wisevoter | ABL Bio to Unveil Grabody-B at Incheon CNS Summit | google:Wisevoter#c9344f5c | aen4
-2026-12-01 14:32 | Media Center Riau | Kembali Melemah, Harga TBS Sawit Swadaya Riau Dibayar Rp3.410,46 | google:Media Center Riau#c7be2768 | aid2
-2026-12-01 14:21 | NST Online | As Trump-linkedcrypto token plummets, investor losses hit USUS$1.8bil | google:NST Online#d9e346bb | aen3
-2026-12-01 14:20 | 파이낸셜뉴스 | KOSPI Holds Above 5,300 as Foreign Buying Continues ... KOSDAQ at 740 [FN Afternoon Market] | google:파이낸셜뉴스#edcb1b2c | aen3
-2026-12-01 14:07 | 세계일보 | 옷에 브랜드 역사·서울 감성 입혔다…패션업계, 겨울 마케팅 차별화 [트렌드] | https://www.segye.com/newsView/20261201511214?OutUrl=naver | a1,a5
-2026-12-01 14:05 | SBS | Samsung Donates Year-End Charity Funds for 28th Consecutive Year | google:news.sbs.co.kr#bbc7029b | aen1
-2026-12-01 13:58 | 잡포스트 | 삼성바이오로직스 130만원…3분기 매출 1조4903억원 | https://www.job-post.co.kr/news/articleView.html?idxno=242189 | a7,ax2
-2026-12-01 13:55 | Energy News Beat | Data Centers Done Right? Samsung Heavy Wants to Float 100 MW on a Texas River | google:Energy News Beat#c05c46c9 | aen1
-2026-12-01 13:55 | BigGo Finance | South Korea's HS Hwasung Joins Bidding for Daegu Gungjeon Mansion Redevelopment, Debuting High-End 'EHCRA' Brand with Floor-Area-Ratio Incentive Pitch | google:BigGo Finance#dbdadcc8 | aen1
-2026-12-01 13:47 | 아시아경제 | KOSPI Up More Than 2% to 5,300 on Foreign Buying | google:아시아경제#e4f46ea9 | aen1
-2026-12-01 13:39 | BukaMata.Co | Sawit Riau Luasnya 3,83 Juta Hektare tapi Amburadul, 1,7 Juta Ha Masuk Hutan, ISPO Baru 1 Persen | google:BukaMata.Co#dae390ad | aid9
-2026-12-01 13:35 | BigGo Finance | LG Lights Up Gwanghwamun Billboards With 60 Citizen Smiles in Year-End Public Art Campaign | google:BigGo Finance#af2c6221 | aen1
-2026-12-01 13:30 | newsway.co.kr | 대우건설, 체코 원전 시공사 재선정 제동…한수원 상대 가처분 검토 | https://www.newsway.co.kr/news/view?ud=2026120113033407606 | a1
-2026-12-01 13:24 | The Economic Times | South Korean shares jump over 2% as chipmakers rally on record exports, US tech rebound | google:The Economic Times#741baa70 | aen3
-2026-12-01 13:24 | thebigdata.co.kr | 삼성웰스토리 11월 관심도 큰폭 상승...'충주사과' 특화메뉴·외식 개발 조명 | https://www.thebigdata.co.kr/view.php?ud=202612011246384899d0a8833aad_23 | a12,ax6
-2026-12-01 13:18 | Chosunbiz | HS Hwasung seeks Daegu redevelopment contract with high-end EHCRA brand | google:Chosunbiz#5961429c | aen1
-2026-12-01 13:02 | Yahoo! Finance Canada | Samsung C&T Corp (02826K.KQ) Seasonal Returns Chart - Yahoo Finance | google:Yahoo! Finance Canada#87200726 | aen1
-2026-12-01 12:55 | Radarpekanbaru.com | Disbun Riau Ungkap 1,7 Juta Hektare Kebun Sawit Berada di Kawasan Hutan | google:Radarpekanbaru.com#fa339d23 | aid9
-2026-12-01 12:38 | 뉴스웍스 | Samsung 'Neighborly Love Fund Donation Ceremony'…Employees Practice Sharing Love for Neighbors for 28 Years | google:뉴스웍스#f3ed078b | aen1,aen2,aen4
-2026-12-01 12:26 | BigGo Finance | UBS Rates Henlius and Sino Biopharm as Buy, Sees Biosimilar Volume-Based Procurement Price Cuts of Up to 50% | google:BigGo Finance#a68d4aa8 | aen4
-2026-12-01 12:02 | bigtanews.co.kr | [쇼츠뉴스] ‘실적 질주’ 셀트리온 vs ‘수주 대기’ 삼성바이오 | https://www.bigtanews.co.kr/article/view/big202612010008 | ax2
-2026-12-01 12:00 | Seoul Economic Daily | Samsung Donates Year-End Charity Funds With 23 Affiliates Joining | google:Seoul Economic Daily#c36d97f4 | aen1
-2026-12-01 12:00 | 헤럴드경제 | Samsung marks 28th year of year-end charity donation to Community Chest of Korea | google:헤럴드경제#36536a64 | aen1,aen4
-2026-12-01 12:00 | 머니투데이 | Samsung continues its year-end giving tradition for 28th consecutive year, with employees joining in to help | google:머니투데이#4516523d | aen1
-2026-12-01 12:00 | 아시아경제 | Samsung Donates Year-End Fund for Neighbors in Need... 28 Years of Giving | google:아시아경제#c83da0c8 | aen1
-2026-12-01 11:49 | WEEK | 25 News Now | Tazewell County to consider another battery storage proposal | google:WEEK / 25 News Now#2a3b254f | aen1
-2026-12-01 11:32 | 머니투데이 | Retail investors fret over further KOSPI gains versus profit-taking | google:머니투데이#d6dbf2fc | aen1
-2026-12-01 11:19 | BeritaOne.id | Dodi Irawan Bakaghojo Muncul sebagai Kandidat Tunggal Ketua Umum IKA UIN Suska 2026–2030 | google:BeritaOne.id#074e96bc | aid2
-2026-12-01 11:19 | Chosunbiz | KOSPI rises over 2% on foreign buying as KOSDAQ also gains | google:Chosunbiz#b6f74b20 | aen3
-2026-12-01 11:10 | press9.kr | 경보제약, ADC 사업화 채비…삼성에피스 출신 BD 전문가 영입 | http://www.press9.kr/news/articleView.html?idxno=87334 | ax3
-2026-12-01 11:01 | Businesskorea | [Opening Market] KOSPI Breaks Above 5,300 Amid Foreign Buying | google:Businesskorea#1604c201 | aen1
-2026-12-01 10:58 | thebigdata.co.kr | 삼성물산 11월 실수요자 관심도 두자릿 수 상승...생활 곳곳 '삼성물산' 브랜드 관심 확산 | https://www.thebigdata.co.kr/view.php?ud=202612011035313897d0a8833aad_23 | a1
-2026-12-01 10:48 | 파이낸셜뉴스 | "Foreigners Are Buying Again Today"...KOSPI Reclaims 5,300 Mark as Foreign Investors Post Net Buying for Third Straight Day [fn Morning Market Update] | google:파이낸셜뉴스#23ada8eb | aen3
-2026-12-01 10:46 | press9.kr | 삼성바이오로직스, 폴리펩타이드 인수 호주 규제 문턱 넘었다 | http://www.press9.kr/news/articleView.html?idxno=87343 | a7,ax2
-2026-12-01 10:45 | BigGo Finance | South Korea's KOSPI Tops 5,300 Intraday Before Trimming Gains; Financial Stocks Keep Index Slightly Higher | google:BigGo Finance#4e5c5cdf | aen3
-2026-12-01 10:16 | 헤럴드경제 | Korean biotech firms race to plant flags in China's booming drug innovation hub | google:헤럴드경제#092f010d | aen4
-2026-12-01 10:10 | 더구루 | 삼성물산 SMR 파트너 폴란드 OSGE, 우치시에 원전 건설 추진 | https://www.theguru.co.kr/news/article.html?no=110425 | a1
-2026-12-01 10:00 | mnews.sbs.co.kr | Kospi Loses Steam After Rallying Near 2% to Fluctuate Around Flatline | google:mnews.sbs.co.kr#b10232de | aen1,aen3
-2026-12-01 10:00 | 아시아경제 | KOSPI Tops 5,300 Intraday, Then Trades Slightly Higher... Foreign Investors, Institutions Net Sellers | google:아시아경제#4c630405 | aen3
-2026-12-01 09:48 | newsverse.kr | 514조원으로 커지는 글로벌 CMO 시장…삼성바이오로직스 성장 주목 | https://www.newsverse.kr/news/articleView.html?idxno=12099 | a7,ax2
-2026-12-01 09:39 | 매일경제 | The KOSPI rose more than 6% the previous day and rose nearly 2% in early trading on the 1st, surpass.. | google:매일경제#0590413e | aen3
-2026-12-01 09:23 | Seoul Economic Daily | Eugene Investment CEO Joins Campaign Against Illegal Lending | google:Seoul Economic Daily#fbbbc515 | aen3
-2026-12-01 09:23 | 머니투데이 | KOSPI touches 5,300… Opens higher for fourth consecutive trading day | google:머니투데이#f8832980 | aen3
-2026-12-01 09:23 | bloomingbit | Kospi Tops 5,300 on Rally in US AI Tech Shares, Rises for Fourth Straight Session | google:bloomingbit#240820bb | aen3
-2026-12-01 09:14 | Chosunbiz | KOSPI rises above 5,300 on US stock gains and stabilization fund hopes | google:Chosunbiz#b2c5dd69 | aen3
-2026-12-01 09:04 | datanews.co.kr | 삼성물산 건설, 하이테크 이끈 최영재 발탁…6년 만에 수장 교체 | http://www.datanews.co.kr/news/article.html?no=147929 | a1
-2026-12-01 08:58 | Chosunbiz | Samsung donates 50 billion won in 28th year of charity giving | google:Chosunbiz#49681402 | aen1
-2026-12-01 08:42 | joongboo.com | 인천 송도 바이오기업 주가 희비...셀트리온 뜨고 삼성바이오 하락세 | https://www.joongboo.com/news/articleView.html?idxno=363744044 | ax2
-2026-12-01 08:13 | Tech Times | Brazil Approves Moduclick, First Synthetic Semaglutide for Weight Loss, by Comparison With Wegovy | google:Tech Times#9076223a | aen3
-2026-12-01 08:02 | 더벨 | [더벨][i-point] 젬백스, 환경오염제어사업 양도로 임상 재원 확보 | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612010729426160101191 | ax2?
-2026-12-01 08:01 | Tech Times | Ivonescimab Cuts Lung Cancer Progression Risk 30% Versus Keytruda; Survival Data Still Missing | google:Tech Times#4694775d | aen4
-2026-12-01 08:00 | medicopharma.co.kr | 셀트리온·삼성바이오에피스, 호주 정부 품질검사서 4개 품목 모두 적합 | https://www.medicopharma.co.kr/news/articleView.html?idxno=70727 | a10,ax2,ax5
-2026-12-01 02:01 | BioSpace | ATLATL Names InnoTar Therapeutics Grand Prize Winner of Samsung Bioepis Innovation Prize C-Lab Outside | google:BioSpace#76e88ce9 | aen4
-2026-12-01 01:11 | Daily Observer | Launch of HSIA’s Tk 22,213cr third terminal on Dec 16 to boost our aviation industry | google:Daily Observer#498d18e1 | aen1
-2026-12-01 00:00 | GlobeNewswire | Hormonal Drug CDMO Market Grows as GLP-1 Peptide Demand, | google:GlobeNewswire#27e9307d | aen3
+2026-12-02 22:17 | 문화일보 | 삼성바이오로직스, CDP 수자원관리 부문 업계 최초 2년 연속 최고등급 획득 | https://www.munhwa.com/article/11635828?ref=naver | a7,ax2
+2026-12-02 21:40 | www.tokenpost.com | Vistra, Diamondback and Helix Launch $2.3 Billion Texas AI Venture | google:www.tokenpost.com#4425af83 | aen1
+2026-12-02 21:15 | Marine Insight | World's First Large Floating Data centre In US Could Be Supplied In 12 Months By Samsung Heavy | google:Marine Insight#380a816b | aen13
+2026-12-02 19:02 | 글로벌이코노믹 | 삼성물산, 베트남 PVCFC와 비료 수출 확대 협약 | https://www.g-enews.com/view.php?ud=2026120122483174688c1ed9d56c_1 | a1
+2026-12-02 18:41 | ANTARA News Riau | WEI gelar Hari Temu Tani di Inhu | google:ANTARA News Riau#527a0607 | aid8
+2026-12-02 18:23 | Korea JoongAng Daily | Everland welcomes new member of 'world's cutest sheep' breed ahead of Year of the Sheep | google:Korea JoongAng Daily#0a9c4adb | aen1
+2026-12-02 18:20 | 파이낸셜뉴스 | "파업 참여땐 200만원" 삼성바이오 노조, 공수표 우려 | https://www.fnnews.com/news/202612021819173564 | a7,ax2
+2026-12-02 17:52 | 더바이오 | ﻿﻿Samsung Bioepis pursues open innovation with China's TPD Biotechnology firm InnoTar Therapeutics | google:더바이오#3ef7363b | aen4
+2026-12-02 17:52 | 데일리안 | 삼성바이오로직스, CDP 수자원 관리 2년 연속 A등급 | https://www.dailian.co.kr/news/view/1722684/?sc=Naver | a7,ax2
+2026-12-02 17:16 | polinews.co.kr | AI 데이터센터 사활 건 건설사들…삼성물산·현대건설·GS건설·DL이앤씨 각축전 | https://www.polinews.co.kr/news/articleView.html?idxno=749786 | a1
+2026-12-02 17:04 | biztribune.co.kr | 삼성바이오로직스, CDP 수자원관리 2년 연속 최고등급… 업계 최초 | http://www.biztribune.co.kr/news/articleView.html?idxno=363637 | a7,ax2
+2026-12-02 17:02 | 더바이오 | ﻿Korean biotechnology conglomerate sets up open innovation hub in China, expanding new drug pipeline | google:더바이오#d06ac95b | aen4
+2026-12-02 17:00 | Ekuatorial | Klaim Ulayat di Lahan Sitaan Negara | google:Ekuatorial#9efc8eb4 | aid8
+2026-12-02 17:00 | SR타임스 | 삼성물산 건설부문, 반도체 공사 끝나면 빈자리 뭘로 메우나 | http://www.srtimes.kr/news/articleView.html?idxno=219298 | a1,a3
+2026-12-02 16:48 | insightkorea.co.kr | 최영재 삼성물산 신임 대표, 국내외 수주 온도차 해소 '과제' | https://www.insightkorea.co.kr/news/articleView.html?idxno=260341 | a1
+2026-12-02 16:45 | 아시아경제 | [Opportunity Amid Crisis: K-Construction] AI Moves Into Building Management... Digitally Transforming Commercial Building Operations | google:아시아경제#cb72a1b3 | aen1
+2026-12-02 16:45 | 아시아경제 | [Opportunities Amid Crisis: K-Construction] Beyond Housing to Care and Healthcare... Designing for Life After Completion | google:아시아경제#5c43d272 | aen1
+2026-12-02 16:42 | koreabiomed.com | Samsung Biologics targets 40% water reuse by 2030 as CDP gives it top marks again | https://www.koreabiomed.com/news/articleView.html?idxno=34064 | a8,aen3
+2026-12-02 16:28 | niceeconomy.co.kr | [제약 브리핑] 오스템임플란트·삼성바이오로직스 | https://www.niceeconomy.co.kr/news/articleView.html?idxno=92141 | a7,ax2
+2026-12-02 16:24 | 비즈니스포스트 | 삼성바이오로직스, 글로벌 지속가능경영 평가기관 CDP에서 수자원관리 ... | https://www.businesspost.co.kr/BP?command=article_view&num=453512 | a7,ax2
+2026-12-02 16:18 | Indragirione.com | Perkara Karhutla PT Meskom Dilimpahkan ke Kejari Bengkalis, Kerugian Lingkungan Hidup Rp66,7 Miliar | google:Indragirione.com#a83ec878 | aid8
+2026-12-02 16:17 | 녹색경제신문 | 삼성바이오, CDP 수자원관리 2년 연속 'A'···공급망 관리 등 노력 인정 | https://www.greened.kr/news/articleView.html?idxno=356210 | ax2
+2026-12-02 16:16 | 포쓰저널 | 삼성바이오로직스, 글로벌 수자원관리 평가 2년 연속 A | http://www.4th.kr/news/articleView.html?idxno=2123224 | a7,ax2
+2026-12-02 16:08 | 스트레이트뉴스 | '최대 196조' 국내 데이터센터 건설 큰 장 열린다…주민 반발, 규제 추진은 변수 | https://www.straightnews.co.kr/news/articleView.html?idxno=316797 | a1
+2026-12-02 15:52 | 잡포스트 | 삼성바이오로직스 130만5000원 마감…위탁생산 계약 4343억원 | https://www.job-post.co.kr/news/articleView.html?idxno=242530 | a7,ax2
+2026-12-02 15:48 | Haluan Riau | Farmer Field Day Widya Erti Indonesia di Inhu, Pemkab Dorong Legalitas STD-B Pekebun Sawit Swadaya - Haluan Riau | google:Haluan Riau#ac1c83f2 | aid8
+2026-12-02 15:45 | Indragirione.com | Pemkab Inhil Apresiasi PNM Dukung Pemberdayaan UMKM Lewat PKU Akbar | google:Indragirione.com#2fae8f98 | aid8
+2026-12-02 15:37 | BigGo Finance | South Korean Biotech Looks to China, Where Trial Costs Are Half of US, as Celltrion, Samsung, SK Build Footholds | google:BigGo Finance#4afc8de0 | aen3,aen4
+2026-12-02 15:32 | 아시아타임즈 | 건설사, 동절기 사고 예방 나섰지만…소규모 현장은 사각지대 | https://www.asiatime.co.kr/article/20261202500327 | a1
+2026-12-02 15:30 | 아시아타임즈 | '샐러리맨 신화' 삼성물산 최영재 사장…반도체 팹 시대 이끈다 | https://www.asiatime.co.kr/article/20261202500276 | a1
+2026-12-02 15:30 | 이코노믹리뷰 | 삼성바이오, 수자원관리 부문 2년 연속 최고등급 | https://www.econovill.com/news/articleView.html?idxno=759279 | ax2
+2026-12-02 15:28 | s-journal.co.kr | 삼성바이오로직스, CDP 수자원관리 2년 연속 최고등급… 국내 제약·바이오 최초 | https://www.s-journal.co.kr/news/articleView.html?idxno=45895 | a7,ax2
+2026-12-02 15:26 | 핀포인트뉴스 | 인구 고령화에 커지는 의약품 시장… 삼성바이오로직스·한미약품 성장 동력 확보 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=510460 | a7,ax2
+2026-12-02 15:24 | Seoul Economic Daily | Samsung Biologics Earns Top CDP Water Score for Second Year | google:Seoul Economic Daily#03ea56a6 | aen3
+2026-12-02 15:06 | 파이낸셜뉴스 | '파업하면 200만원 준다'는 삼성바이오 노조…재원 확보 난항 우려 | https://www.fnnews.com/news/202612020804419267 | a7,ax2
+2026-12-02 15:04 | insight.co.kr | 물 관리도 글로벌 톱 5%... 삼성바이오로직스, CDP 2년 연속 최고등급 | https://www.insight.co.kr/news/584519 | a7,ax2
+2026-12-02 14:51 | 조선비즈 | 삼성물산 단독 응찰… 반포미도1차, 6번째 래미안 될까 | https://biz.chosun.com/real_estate/real_estate_general/2026/12/02/UBCWYXLLDZHYNKBR5ADHTFGU2U/?utm_source=naver&utm_medium=original&utm_campaign=biz | a1
+2026-12-02 14:50 | Chosunbiz | Banpo Mido reconstruction opens new tender after Samsung C&T bids alone | google:Chosunbiz#6d566fc0 | aen1,aen2
+2026-12-02 14:30 | 이코노미사이언스 | 삼성바이오로직스, 환경경영 경쟁력 강화…CDP·에코바디스 등급 성과 | https://www.e-science.co.kr/news/articleView.html?idxno=141316 | a7,ax2
+2026-12-02 14:25 | BigGo Finance | WuXi Biologics Acquires Hangzhou Xiaoshan Site, Boosting Drug Substance Capacity by 20% | google:BigGo Finance#0a75578f | aen3
+2026-12-02 14:16 | news.dealsitetv.com | [제약+] 삼성바이오로직스, CDP 수자원관리 A등급 外 | https://news.dealsitetv.com/articles/179525 | a7,ax2
+2026-12-02 14:14 | 잡포스트 | 삼성바이오로직스 130만2000원…4343억원 위탁생산 계약 | https://www.job-post.co.kr/news/articleView.html?idxno=242500 | a7,ax2
+2026-12-02 14:10 | ziksir.com | 삼성바이오로직스, CDP 수자원관리 2년 연속 'A리스트' 선정 | https://www.ziksir.com/news/articleView.html?idxno=155469 | a7,ax2
+2026-12-02 14:08 | 소비자가만드는신문 | 삼성바이오로직스, 업계 최초 CDP 수자원관리 부문 2년 연속 최고등급 획득 | http://www.consumernews.co.kr/news/articleView.html?idxno=769565 | a7,ax2
+2026-12-02 14:08 | 이데일리 | 삼성바이오로직스, CDP 수자원 관리 2년 연속 최고등급…용수 재이용 확대 | https://www.edaily.co.kr/News/Read?newsId=03142246645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | a7,ax2
+2026-12-02 14:06 | 미디어펜 | 삼성바이오로직스, CDP A리스트 2년 연속 선정…수자원 관리 역량 입증 | https://www.mediapen.com/news/view/1141809 | a7,ax2
+2026-12-02 13:39 | Wisevoter | Korean Biotechs Expand Overseas to Secure Drug Assets | google:Wisevoter#75c9c971 | aen4
+2026-12-02 13:34 | 한스경제 | 삼성바이오로직스, 수자원 관리 'A등급'…국내 제약바이오 첫 2연패 | http://www.hansbiz.co.kr/news/articleView.html?idxno=889362 | a7,ax2
+2026-12-02 13:33 | KWKT - FOX 44 | Asian stocks mostly rise after a tech-led rebound on Wall Street | google:KWKT - FOX 44#4b9e189b | aen13
+2026-12-02 13:14 | weekly.hankooki.com | 삼성바이오로직스, CDP 수자원관리 'A등급' 2년 연속 획득 | https://weekly.hankooki.com/news/articleView.html?idxno=7196803 | a7,ax2
+2026-12-02 13:12 | RiauPagi.com | Risiko Konversi 1,7 Juta Hektare Kawasan Hutan yang Sudah Jadi Kebun Sawit, 'Perlu Segera Dilakukan Pemulihan' | google:RiauPagi.com#16217552 | aid9
+2026-12-02 13:11 | The Korea Herald | Korean drugmakers step up global search for next novel medicines | google:The Korea Herald#ed56a7db | aen4
+2026-12-02 12:50 | DerakPost.com | Wow.... Disbun Riau Sebut 3,83 Juta Hektare Sawit Masih Dibayangi Persoalan Lahan dan Produktivitas | google:DerakPost.com#ee7e9094 | aid9
+2026-12-02 12:14 | 한국경제 | 삼성바이오로직스, 수자원 재활용 '엄지 척'…2년 연속 최고 등급 | https://www.hankyung.com/article/202612024335i | a7,ax2
+2026-12-02 12:00 | 파이낸셜뉴스 | U.S. Semiconductor Tailwinds Fuel Nearly 1 Trillion Won in Foreign Buying; KOSPI Rises for Fifth Straight Trading Session [fn Morning Market Update] | google:파이낸셜뉴스#772189c6 | aen1
+2026-12-02 11:51 | 매일경제 | Samsung Biologics Earns Top Rating in Carbon Disclosure Project Water Assessment for Second Straight Year | google:매일경제#ecc175a4 | aen3
+2026-12-02 11:51 | DerakPost.com | Terkait Denda Sebesar Rp27,6 Miliar, PT Rimba Sawit Kusuma di Pelalawan Gugat Satgas PKH ke PTUN Jakarta | google:DerakPost.com#011297fa | aid6
+2026-12-02 11:46 | pointe.co.kr | 국내 제약·바이오 최초…삼성바이오로직스, CDP 'A리스트' 연달아 등재 | https://www.pointe.co.kr/news/articleView.html?idxno=88752 | a7,ax2
+2026-12-02 11:18 | 비즈니스코리아 | Samsung Biologics Earns CDP Water A List Again | https://www.businesskorea.co.kr/news/articleView.html?idxno=282695 | a8,aen3
+2026-12-02 11:14 | moneystorm.kr | 삼성바이오로직스, 국내 제약·바이오 업계 최초 CDP 수자원관리 2년 연속 A등급 | https://www.moneystorm.kr/news/articleView.html?idxno=9117 | a7,ax2
+2026-12-02 11:11 | Indragirione.com | Babinsa Koramil Ngoro Pimpin Karya Bakti Bersama Warga Desa Kertorejo | google:Indragirione.com#9f361b30 | aid8
+2026-12-02 11:03 | Indragirione.com | Babinsa Kesamben Hadiri Sosialisasi Pencegahan Bullying di Desa Podoroto | google:Indragirione.com#3dfd852c | aid8
+2026-12-02 10:53 | catchnews.kr | "수자원관리도 상위 5%" 삼성바이오로직스, CDP평가 2년연속 'A' | https://www.catchnews.kr/news/articleView.html?idxno=131224 | a7,ax2
+2026-12-02 10:40 | 파이낸셜포스트 | 삼성바이오로직스, 수자원 관리 2년 연속 A등급…용수 재이용 확대 | https://www.financialpost.co.kr/news/articleView.html?idxno=304481 | a7,ax2
+2026-12-02 10:40 | 비즈니스코리아 | 삼성바이오로직스, CDP 수자원관리 'A리스트' 2년 연속 등재 | https://www.businesskorea.co.kr/news/articleView.html?idxno=282684 | a7,ax2
+2026-12-02 10:38 | dailymedi.com | 삼성바이오, CDP 수자원관리 2년 연속 최고등급 | https://dailymedi.com/news/news_view.php?wr_id=943225 | ax2
+2026-12-02 10:38 | 연합뉴스 | [바이오스냅] 삼성바이오, CDP수자원관리 부문서 2년 연속 최고등급 | https://www.yna.co.kr/view/AKR20261202038600017?input=1195m | ax2
+2026-12-02 10:35 | BigGo Finance | South Korea's Woori Investment & Securities Sole-Leads 821 Billion Won Yeouido PF Deal, Drawing Oversubscribed Demand from Institutional Lenders | google:BigGo Finance#120bc09d | aen1
+2026-12-02 10:35 | Media Indonesia | Pemulihan Taman Nasional Tesso Nilo Dimulai, 1.648 Hektare Kebun Sawit Ditumbangkan | google:Media Indonesia#dc48d19c | aid6
+2026-12-02 10:34 | businessplus.kr | [제약·바이오 브리핑]유유헬스케어·GC녹십자웰빙·삼성바이오로직스·일동제약 | https://www.businessplus.kr/news/articleView.html?idxno=120811 | a7,ax2
+2026-12-02 10:30 | futurechosun.com | 히즈빈스, 삼성물산 평택캠프에 사내카페 오픈 | https://futurechosun.com/?p=168464 | a1
+2026-12-02 10:26 | lcnews.co.kr | 삼성바이오로직스·아모레퍼시픽, 생산시설 물·에너지 관리 강화 | https://www.lcnews.co.kr/news/articleView.html?idxno=212400 | a7,ax2
+2026-12-02 10:11 | Indragirione.com | Babinsa Mojowarno Gelar Komsos dengan Warga Karanglo | google:Indragirione.com#3bf2c2c7 | aid8
+2026-12-02 10:05 | 뉴스웍스 | Samsung Biologics Earns Highest Grade in CDP Water Resource Management Evaluation for Two Consecutive Years | google:뉴스웍스#5d0704f2 | aen3
+2026-12-02 10:01 | Indragirione.com | Babinsa Mojoagung Jalin Komunikasi Sosial dengan Warga Dukuhmojo | google:Indragirione.com#7844469a | aid8
+2026-12-02 09:56 | 데일리한국 | 삼성바이오로직스, CDP 수자원관리 평가 2년 연속 최고 등급…ESG 성과 지속 | https://daily.hankooki.com/news/articleView.html?idxno=1431213 | a7,ax2
+2026-12-02 09:50 | Indragirione.com | Babinsa Koramil Perak Dampingi Posyandu Keluarga di Mojokambang | google:Indragirione.com#e3d2527a | aid8
+2026-12-02 09:48 | Aju Press | Samsung Biologics Receives 'A' Rating in CDP Water Security Assessment for Two Consecutive Years | google:Aju Press#b7ce2510 | aen3
+2026-12-02 09:46 | 아주경제 | 삼성바이오로직스, CDP 수자원 평가 2년 연속 'A'… "업계 최초" | https://www.ajunews.com/view/20261202094027344 | a7,ax2
+2026-12-02 09:44 | 서울경제TV | 삼성바이오로직스, 수자원관리 평가 2년 연속 최고등급 | https://www.sentv.co.kr/article/view/sentv202612020053 | a7,ax2
+2026-12-02 09:42 | news2day.co.kr | 삼성바이오로직스, 글로벌 수자원 관리 역량 인정...국내 업계 최초 2년 연속 최고등급 | https://www.news2day.co.kr/article/20261202500063 | a7,ax2
+2026-12-02 09:41 | SabangMeraukeNEWS | Didenda Rp 27 Miliar, Perusahaan Kelapa Sawit di Riau Gugat Satgas PKH ke PTUN | google:SabangMeraukeNEWS#10a4b6fc | aid6
+2026-12-02 09:28 | newsian.co.kr | “물 관리도 상위 5%” 삼성바이오, 업계 최초 CDP 수자원관리 2년 연속 ‘A’ - 뉴시안 | https://www.newsian.co.kr/news/articleView.html?idxno=102454 | ax2
+2026-12-02 09:26 | medicopharma.co.kr | 삼성바이오에피스, 엑선비 철회 1년여 만에 피즈치바 유럽 궤양성 대장염 허가 | https://www.medicopharma.co.kr/news/articleView.html?idxno=70759 | a10,ax2,ax5
+2026-12-02 09:25 | Seoul Economic Daily | 79 Caught Faking Construction Jobs to Collect 810 Million Won in Jobless Pay | google:Seoul Economic Daily#bcdee495 | aen13
+2026-12-02 09:22 | 디지털투데이 | Woori Investment Securities arranges 821 billion won PF as Woori Financial non-bank units gather in Yeouido | google:디지털투데이#64624415 | aen1,aen2
+2026-12-02 09:20 | thefairnews.co.kr | 1조 유상증자 자본력 입증…우리투자증권, 8210억 여의도 오피스 본PF 단독 주선 | https://www.thefairnews.co.kr/news/articleView.html?idxno=96209 | a1
+2026-12-02 09:18 | Aju Press | Samsung Biologics makes CDP water A List for 2nd year | google:Aju Press#3f996c3e | aen3
+2026-12-02 09:14 | pharmnews.com | 삼성바이오로직스, '자연 자본 전략' 기반 수자원 관리로 CDP 2년 연속 최고 등급 | https://www.pharmnews.com/news/articleView.html?idxno=308514 | a7,ax2
+2026-12-02 09:12 | press9.kr | 삼성바이오, 수자원 관리 역량 입증…CDP 2년 연속 A등급 | http://www.press9.kr/news/articleView.html?idxno=87421 | ax2
+2026-12-02 09:08 | paxetv.com | 삼성바이오로직스, 탄소정보공개프로젝트 수자원관리 부문 2년 연속 'A등급 획득' | http://www.paxetv.com/news/articleView.html?idxno=288423 | a7,ax2
+2026-12-02 09:06 | 헤럴드경제 | Samsung Biologics earns top CDP water security rating for second consecutive year | google:헤럴드경제#2711cbc7 | aen3
+2026-12-02 09:00 | Morningstar | Samsung Biologics Receives 'A' Rating from CDP for Water Security | google:Morningstar#6bee457d | aen3
+2026-12-02 08:30 | 아시아경제 | Baby Valais Blacknose Lamb Born at Everland Ahead of 2027 Year of the Sheep; Public Debut on Dec. 7 | google:아시아경제#d3fa12ec | aen1
+2026-12-02 08:18 | 더구루 | 삼성바이오에피스 ‘피즈치바’, 유럽서 궤양성 대장염 적응증 추가 | https://www.theguru.co.kr/news/article.html?no=110472 | a10,ax2,ax5
+2026-12-02 08:03 | Warta Suluh | Harga TBS Kelapa Sawit Mitra Plasma Riau Periode 2-8 Desember 2026 Turun Rp162,26 per Kg Jadi Rp3.512,83 per Kg | google:Warta Suluh#61eaaaa2 | aid6
+2026-12-02 08:00 | e코노미톡뉴스 | 삼성물산, 반도체 '팹'에서 '아파트'까지…스마트건설 기술 확장 | https://www.economytalk.kr/news/articleView.html?idxno=425656 | a1
+2026-12-02 05:54 | 매일경제 | Samsung Donates 50 Billion Won for 28th Straight Year of Giving | google:매일경제#343bdba7 | aen1
+2026-12-02 05:26 | Indragirione.com | Hari Temu Tani Kelapa Sawit Digelar di Indragiri Hulu | google:Indragirione.com#048d3184 | aid8
