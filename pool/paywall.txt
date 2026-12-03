@@ -1,16 +1,14 @@
 # 임팩트온 유료(구독자 전용) 기사 제외 결과 — 수집기가 자동으로 만든다(루틴은 읽지 않고 /check 가 읽는다)
-collected: 2026-12-03 00:32 KST
+collected: 2026-12-04 07:30 KST
 mode: on
 status: ok
-checked: 16 (유료 7 · 무료 9 · 판정불가 0)
-excluded: 7건 (세트별 a 0 · b 7 · c 7 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
-reasons: free 9, paid 7
+checked: 21 (유료 5 · 무료 16 · 판정불가 0)
+excluded: 5건 (세트별 a 0 · b 5 · c 5 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
+reasons: free 16, paid 5
 
 # 제외한 기사(매체 | 제목 | 주소 | 세트)
-임팩트온 | EU, 블랙매스 역외 유출 차단 추진…한국 수출 제한·수출세 부과 검토 | https://www.impacton.net/news/articleView.html?idxno=30948 | bc
-임팩트온 | 탄소 크레딧, '상쇄'에서 '기여'로...SBTi·ISO가 제시한 새로운 해법 | https://www.impacton.net/news/articleView.html?idxno=30939 | bc
-임팩트온 | ESRS 간소화의 역설…역외기업 영향 공시 줄이려다 입증 부담 커질 수도 | https://www.impacton.net/news/articleView.html?idxno=30946 | bc
-임팩트온 | 한국가스공사 투자 호주 LNG 사업에 경고등…공급비용 시장 전망치 최대 1.9배 | https://www.impacton.net/news/articleView.html?idxno=30938 | bc
-임팩트온 | 스코프3 감축 비용 줄이는 법…마스는 왜 협력사 몫 재생에너지까지 구매하나 | https://www.impacton.net/news/articleView.html?idxno=30940 | bc
-임팩트온 | 【ESG Deal】레오닉, 에너지 설비 시공 AI 투자유치·베르데, 바이오차 아스팔트 상용화·잉지동리, 에너지 관리 AI 투자유치 | https://www.impacton.net/news/articleView.html?idxno=30935 | bc
-임팩트온 | 아마존·월마트 LFP 전환 시 비용 47% 절감 추산…탈탄소 투자 우선순위 다시 따져야 | https://www.impacton.net/news/articleView.html?idxno=30933 | bc
+임팩트온 | 베올리아 CEO "AI 시대, 물은 석유만큼 중요해졌다"…반도체·데이터센터 수처리 시장 공략 | https://www.impacton.net/news/articleView.html?idxno=30969 | bc
+임팩트온 | CDP A리스트에 한국 기업 55곳…기후변화 A등급 받으려면 스코프3 70% 검증해야 | https://www.impacton.net/news/articleView.html?idxno=30957 | bc
+임팩트온 | EU ESPR 첫 공시 분석…미판매 재고, 폐기 사유부터 처리경로까지 입증해야 | https://www.impacton.net/news/articleView.html?idxno=30971 | bc
+임팩트온 | 탄소 크레딧도 토큰화 시대…홍콩거래소, 블록체인 기반 거래 결제 실증 | https://www.impacton.net/news/articleView.html?idxno=30959 | bc
+임팩트온 | 【ESG Deal】라이온볼트, 흑연 대체 배터리 자금 조달·액티브 서피시스, 초경량 태양광 모듈 투자 유치·서모스피어, 건물 에너지 자동제어에 투자유치 | https://www.impacton.net/news/articleView.html?idxno=30952 | bc
