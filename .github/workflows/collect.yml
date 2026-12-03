@@ -1,9 +1,7 @@
 name: Collect
 
 on:
-  schedule:
-    - cron: "7 19 * * 0-4"   # KST 04:07
-  workflow_dispatch:
+    workflow_dispatch:
     inputs:
       advance:
         description: "true면 정기 수집처럼 제외 기준을 저장 (외부 스케줄러가 호출할 때만 true, 직접 실행할 때는 false)"
