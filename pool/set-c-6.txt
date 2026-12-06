@@ -1,256 +1,256 @@
-# collected: 2026-12-04 07:30 KST
-# window: 2026-12-03 00:00 ~ 2026-12-04 07:30 KST
+# collected: 2026-12-07 07:30 KST
+# window: 2026-12-04 00:00 ~ 2026-12-07 07:30 KST
 # part 6 of 6, lines: 250
 # format: date | media | title | url | tags
 # note: 직전 날짜 정기 수집본에 이미 실린 기사는 이 목록에서 제외되어 있음
 
-2026-12-03 10:44 | dynews.co.kr | 단양관광공사, 외부 전문가 영입해 자체 경영실적 평가 | https://www.dynews.co.kr/news/articleView.html?idxno=876845 | c15
-2026-12-03 10:44 | 한국아파트신문 | 대주관 감사 후보들 "사후지적보다 사전 예방" 한목소리 | https://www.hapt.co.kr/news/articleView.html?idxno=170167 | c44
-2026-12-03 10:42 | 더구루 | 위기섭 KB국민카드 인도네시아법인 부사장 사임 | https://www.theguru.co.kr/news/article.html?no=110555 | sw
-2026-12-03 10:42 | 아시아경제 | [속보]인권위, '尹 방어권 보장 권고' 대국민 사과…반대 위원들 불참 | google:아시아경제#732957a3 | sw
-2026-12-03 10:42 | 브릿지경제 | KB·신한금융, 글로벌 기후변화 대응 평가서 3년 연속 최고 등급 | https://www.viva100.com/article/20261203500513 | c13,c47,c48,c49,c51
-2026-12-03 10:42 | newsquest.co.kr | “회장 직접 지시 차단·집단 야근 경보제” DL이앤씨, ‘지배구조 수술대’ 쇄신 마련 | https://www.newsquest.co.kr/news/articleView.html?idxno=306450 | c32,c35
-2026-12-03 10:42 | 글로벌이코노믹 | SK디스커버리, 한국ESG기준원 우수기업 선정…리스크 관리·지배구조 개선 성과 | https://www.g-enews.com/view.php?ud=20261203102556682524debea800_1 | c35,c44,c48,c49
-2026-12-03 10:42 | 뉴스트리 | 기후부 내년 예산 25.2조 확정…전기차 보조금 2조 투입 | https://www.newstree.kr/article/view/ntr202612030004 | c7
-2026-12-03 10:42 | 핀포인트뉴스 | DL이앤씨, 이사회 주도로 경영 관여·근로관리 체계 손본다 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=510752 | c32
-2026-12-03 10:40 | 이코노믹리뷰 | 한화·대한전선, CDP 기후변화 평가서 나란히 '리더십' 등급 | https://www.econovill.com/news/articleView.html?idxno=759389 | c13,c48,c49,c51
-2026-12-03 10:40 | 아시아경제 | HS효성첨단소재, CDP 기후·수자원 모두 'A'…A리스트 등재 | https://view.asiae.co.kr/article/2026120310400628228 | c3,c51
-2026-12-03 10:40 | widedaily.com | 롯데칠성음료, 글로벌 CDP 평가 기후변화 'A'·수자원 'A-' 획득…탄소중립 행보 가속 | https://www.widedaily.com/news/articleView.html?idxno=305434 | c13,c51
-2026-12-03 10:40 | weeklytoday.com | [위클리오늘] DL이앤씨, 임시이사회 개최···그룹 회장 업무 지시 체계 개편 | http://www.weeklytoday.com/news/articleView.html?idxno=804351 | c18,c32
-2026-12-03 10:40 | CNB뉴스 | LG화학, 30개 협력사와 환경안전 혁신 공유 | https://www.cnbnews.com/news/articleView.html?idxno=1026424 | c20
-2026-12-03 10:40 | newsfc.co.kr | '한 지붕 두 은행' 깨지나…BNK금융, 부산·경남은행 합병 검토 공식화 | http://www.newsfc.co.kr/news/articleView.html?idxno=82929 | c44
-2026-12-03 10:40 | newscape.co.kr | 금호타이어, 재생에너지 확대·탄소 감축 성과 'CDP A등급' | http://www.newscape.co.kr/news/articleView.html?idxno=126272 | c51
-2026-12-03 10:38 | m-economynews.com | 광물탄산화·바이오차 등 신기술로 얻은 감축 실적, 배출권거래제에 활용한다 | https://www.m-economynews.com/news/article.html?no=73910 | c2,c7
-2026-12-03 10:38 | 뉴스락 | 금호타이어, CDP 기후변화평가 최고등급 획득 | http://www.newslock.co.kr/news/articleView.html?idxno=141632 | c13,c3,c51
-2026-12-03 10:38 | choicenews.co.kr | KCC 4사, '품질만족' 11개 부문 1위...건자재 업계 '품질 경쟁' 가열 | http://www.choicenews.co.kr/news/articleView.html?idxno=173736 | c15,c16
-2026-12-03 10:38 | kyeonggi.com | 인천상의, ESG 역량 강화 지원 총력…씨에스아이엔테크, 에코바디스 ‘브론즈’ 획득 | https://www.kyeonggi.com/article/20261203580052 | c25
-2026-12-03 10:38 | 한국경제 | 내년 회사채 ‘캡티브 영업’ 금지…기업·증권사 연초 발행시장 촉각 | https://www.hankyung.com/article/202612024749r | c42
-2026-12-03 10:37 | 임팩트온 | 전 세계 사업장의 기후위험 무료로 평가한다…유럽투자은행, 'ClimateSET' 공개 | https://www.impacton.net/news/articleView.html?idxno=30956 | sw
-2026-12-03 10:37 | 뉴스핌 | '심야 호출' 논란 DL이앤씨…이해욱 회장 직접 업무지시 제한키로 | https://www.newspim.com/news/view/20261203000331 | c32
-2026-12-03 10:36 | 매일일보 | 신성이엔지, 탄소 감축 관리 역량 강화…CDP 세부 평가 4개 부문 개선 | https://www.m-i.kr/news/articleView.html?idxno=2026590 | c14,c3,c51
-2026-12-03 10:36 | 아이뉴스24 | 대한전선, CDP 기후변화 평가 'A-'⋯최상위 '리더십' 구간 | http://www.inews24.com/view/2033261 | c13,c48,c49,c51
-2026-12-03 10:36 | 파이낸셜포스트 | DL이앤씨, 이해욱 회장 갑질 사태에 이사회 대책…'소 잃고 외양간' 고칠 수 있나 | https://www.financialpost.co.kr/news/articleView.html?idxno=304719 | c20,c36
-2026-12-03 10:36 | medicopharma.co.kr | HK이노엔, ESG 경영 성과 인정…한국ESG기준원 대상 수상 | https://www.medicopharma.co.kr/news/articleView.html?idxno=70781 | c48,c49
-2026-12-03 10:36 | 국제뉴스 | 與 "7.4조 기후기금, 국제사회 약속 실행" | https://www.gukjenews.com/news/articleView.html?idxno=3770925 | c3
-2026-12-03 10:36 | mediajeju.com | 장기미집행 서귀포 삼매봉공원, 시민들에게 돌아가다 | https://www.mediajeju.com/news/articleView.html?idxno=367687 | c7
-2026-12-03 10:36 | woodkorea.co.kr | 동양특수목재(주), ‘2026 대한민국 건강주택대상’ 피톤치드 건강자재 부문 수상 | https://www.woodkorea.co.kr/news/articleView.html?idxno=92976 | c15
-2026-12-03 10:36 | 매일경제 | DL이앤씨 “이해욱 회장 직접 업무지시 금지”…당사자 사과는 없었다 | https://www.mk.co.kr/article/12224854 | c18
-2026-12-03 10:36 | 피플워치 | 석탄 반출 끝났는데 잔여 석탄 붕괴…금호티앤엘 2명 사상 | https://www.peoplewatch.co.kr/article/view/ppw202612030003 | c20
-2026-12-03 10:36 | ttlnews.com | DL이앤씨, 긴급 임시이사회 열고 경영 투명성 강화와 임직원 보호 쇄신안 추진 | http://www.ttlnews.com/news/articleView.html?idxno=3168928 | c32
-2026-12-03 10:35 | jnilbo.com | DL이앤씨, 이해욱 회장 직접 업무지시 제한…'갑질' 논란 대응 | https://www.jnilbo.com/news/articleView.html?idxno=90000089411 | c18
-2026-12-03 10:34 | koreareport.co.kr | 한화, CDP 기후변화 평가 3년 연속 최고등급 | https://www.koreareport.co.kr/news/articleView.html?idxno=55486 | c13,c14,c3,c51
-2026-12-03 10:34 | 뉴스웍스 | 이해욱 DL 회장 '직접 지시' 막는다…DL이앤씨 이사회, 심야 호출 논란 후속 대책 | https://www.newsworks.co.kr/news/articleView.html?idxno=905416 | c36
-2026-12-03 10:34 | newsmap.co.kr | 신한라이프, 한국ESG기준원 지배구조 최우수기업 선정…보험사 유일 A+ 등급 | https://www.newsmap.co.kr/news/articleView.html?idxno=6205 | c44,c48
-2026-12-03 10:34 | 브릿지경제 | 기후부 내년 예산 25조1986억원⋯ 첨단산업 인프라 구축 등 투입 | https://www.viva100.com/article/20261203500422 | c5
-2026-12-03 10:34 | 글로벌이코노믹 | KB금융, 탄소중립 전략 기후변화 대응 평가 3년 연속 최고등급 | https://www.g-enews.com/view.php?ud=202612030915261827cd0bfacc1c_1 | c13,c51
-2026-12-03 10:34 | 디지털투데이 | 테슬라 주총 최대 쟁점 덴홀름 재선임…ISS·글래스루이스 반대 속 합병 협상 시험대 | https://www.digitaltoday.co.kr/news/articleView.html?idxno=720251 | c45
-2026-12-03 10:34 | dailysmart.co.kr | “기후 성적표 최상위권 수성”… KB금융그룹, 글로벌 탄소평가 3년 연속 정점 | http://www.dailysmart.co.kr/news/articleView.html?idxno=133565 | c47,c48,c49,c51
-2026-12-03 10:33 | 아이뉴스24 | LG화학, 협력회사 30여곳과 첫 '환경안전 파트너스 데이' | http://www.inews24.com/view/2033256 | c20
-2026-12-03 10:32 | 임팩트온 | CDP, 중소기업 기후변화 A등급 신설…감축 실적·Scope 3·배출량 검증이 관건 | https://www.impacton.net/news/articleView.html?idxno=30954 | c3,c51,sw
-2026-12-03 10:31 | 헤럴드경제 | 롯데칠성음료, 글로벌 CDP 환경평가서 우수 평가 | https://biz.heraldcorp.com/article/10957775?ref=naver | c3,c51
-2026-12-03 10:31 | 서울신문 | 국립완도난대수목원 조성 본격화…1815억 투입, 2031년 개원 목표 | https://www.seoul.co.kr/news/publicnews/2026/12/03/20261203500052?wlog_tag3=naver | c7
-2026-12-03 10:31 | 서울경제 | 2028년 재고용 의무화·2037년 정년 65세 추진 | https://www.sedaily.com/article/20122184?ref=naver | c19,c20
-2026-12-03 10:31 | 오마이뉴스 | DL이앤씨, '갑질 논란'에 "회장 업무지시 제한" | https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290817&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news | c32
-2026-12-03 10:30 | 더구루 | 美 팩토리얼 전고체 배터리 '솔스티스', 탑재 검증 본격화…글로벌 톱10 완성차와 맞손 | https://www.theguru.co.kr/news/article.html?no=110526 | sw
-2026-12-03 10:30 | 소셜밸류 | 현대글로비스, 물류기업 최초 KCGS ESG 우수기업…통합등급 A+ | https://www.socialvalue.kr/news/view/1065576428740956 | c48,c49,c51
-2026-12-03 10:30 | mhns.co.kr | DL이앤씨 '회장 직접 지시 제한' 쇄신책…'자율 권고' 넘어 법적 지시·보호 체계 세워야 | https://www.mhns.co.kr/news/articleView.html?idxno=771489 | c18
-2026-12-03 10:30 | 뉴스락 | DL이앤씨, 회장 갑질 논란에 업무 지시 체계 개편 | http://www.newslock.co.kr/news/articleView.html?idxno=141621 | c18,c32
-2026-12-03 10:30 | 브릿지경제 | 세종시의회, 행정개선 위한 실질적 변화 논의 | https://www.viva100.com/article/20261203500471 | c18
-2026-12-03 10:30 | sisaon.co.kr | HS효성, 강화나들길서 임직원 플로깅 진행…HMM, 취약계층 영유아에 수면조끼 230벌 전달 [산업오늘] | https://www.sisaon.co.kr/news/articleView.html?idxno=206637 | c20
-2026-12-03 10:30 | 머니투데이 | "성공하면 소유권 뺏긴다"…코스포, 거래소 지분 제한 재검토 촉구 | https://www.mt.co.kr/future/2026/12/03/2026120308493951382 | c42,c44
-2026-12-03 10:28 | ESG경제 | SK하이닉스, 美 상장 후폭풍…주주 집단소송에 법적 리스크 고조 | https://www.esgeconomy.com/news/articleView.html?idxno=17635 | sw
-2026-12-03 10:28 | 아주경제 | 韓총리 민주주의 위협, 다시는 반복되지 않도록 하는 게 정부 책무 | google:아주경제#50aea0f0 | sw
-2026-12-03 10:28 | 조선비즈 | 플레이디, 5억원 규모 자사주 매입·소각 추진 | https://biz.chosun.com/it-science/ict/2026/12/03/5KHTLAGKMBEKTCZ7RDCJVZ27TE/?utm_source=naver&utm_medium=original&utm_campaign=biz | c41
-2026-12-03 10:28 | 팝콘뉴스 | 신성이엔지, CDP 기후변화 평가 2년 연속 B등급…사업전략·감축목표 평가 개선 | http://www.popcornnews.net/news/articleView.html?idxno=142598 | c13,c3,c51
-2026-12-03 10:28 | ezyeconomy.com | KCC그룹 4개사, 품질만족지수 11개 부문 1위…PVC 바닥재 17년 연속 | https://www.ezyeconomy.com/news/articleView.html?idxno=242450 | c15
-2026-12-03 10:28 | 아시아타임즈 | '오너 갑질 논란' DL이앤씨, 회장 직접 업무지시 제한 | https://www.asiatime.co.kr/article/20261203500137 | c18
-2026-12-03 10:28 | newstomato.com | DL이앤씨 이사회 "이해욱 회장 임직원 직접 업무지시 금지…외부 조직 진단 실시" | http://www.newstomato.com/ReadNews.aspx?no=1322835&inflow=N | c32
-2026-12-03 10:28 | moneystorm.kr | HL만도, 인리 북경시 당서기 공장 방문…'스마트 공정·친환경 제조 역량' 호평 | https://www.moneystorm.kr/news/articleView.html?idxno=9155 | c48,c49
-2026-12-03 10:26 | 임팩트온 | 2027 ESG 트렌드 조사…KEMI, "ESG 전담부서 둬도 부서간 협조가 최대 걸림돌" | https://www.impacton.net/news/articleView.html?idxno=30955 | c25,c46?,c48,c49,sw
-2026-12-03 10:26 | 소셜밸류 | 금호타이어, CDP 기후변화 평가 첫 ‘A’…2022년 참여 이후 최고 등급 | https://www.socialvalue.kr/news/view/1065576163337781 | c13,c51
-2026-12-03 10:26 | ccnnews.co.kr | 세종시의회 도시환경위, "불요불급한 예산 걷어내 시민 안전·생활로" | http://www.ccnnews.co.kr/news/articleView.html?idxno=418873 | c15
-2026-12-03 10:26 | queen.co.kr | 직원 400명 심야 소집 논란 이해욱 DL그룹 회장, 노동부 기획감독 착수…직장 내 괴롭힘 인정될까 | http://www.queen.co.kr/news/articleView.html?idxno=467318 | c18
-2026-12-03 10:26 | 소셜밸류 | LG화학, 협력사 30곳과 첫 환경안전 교류회…AI 안전관리 사례 공유 | https://www.socialvalue.kr/news/view/1065576257250562 | c20
-2026-12-03 10:26 | safetynews.co.kr | DL "회장의 사내 역할 명확히, 임직원 업무 지시는 대표이사 통해서만" | https://www.safetynews.co.kr/news/articleView.html?idxno=251932 | c32
-2026-12-03 10:26 | ilyoseoul.co.kr | 中 베이징시 당서기, HL만도 현지 공장 방문... ‘60년 섀시 기술력에 주목’ | https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525946 | c48,c49
-2026-12-03 10:25 | 뉴시스 | 롯데칠성음료, CDP 기후변화 평가서 'A' 획득…"ESG 경영 정진" | https://www.newsis.com/view/NISX20261203_0003893882 | c13,c51
-2026-12-03 10:24 | ilyoseoul.co.kr | KCC 등 4개사, 건축자재 품질 경쟁력 입증... ‘바닥재 17년·실란트 15년 연속 1위’ | https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525951 | c15
-2026-12-03 10:24 | 중앙이코노미뉴스 | 광주 서구, 도로조명 유지관리 4년 연속 1위…안전한 보행환경 조성 | https://www.joongangenews.com/news/articleView.html?idxno=568458 | c16
-2026-12-03 10:24 | 데일리한국 | 천안고용노동지청, 제조업 사업주 대상 안전보건 종합특강 개최 | https://daily.hankooki.com/news/articleView.html?idxno=1431604 | c20
-2026-12-03 10:24 | thefairnews.co.kr | [증시 오늘(3일) 주요 특징주] 코스피·코스닥 급등…대형주·성장주 동반 강세에 시장 활기 | https://www.thefairnews.co.kr/news/articleView.html?idxno=96384 | c38
-2026-12-03 10:24 | 글로벌이코노믹 | 신한라이프, ESG기준원 선정 ‘지배구조 최우수기업’ | https://www.g-enews.com/view.php?ud=202612031003316904a6e8311f64_1 | c44,c48
-2026-12-03 10:24 | efnews.co.kr | 중국 북경시 최고 책임자 '인리' 당서기, HL만도 중국 공장 방문 | http://www.efnews.co.kr/news/articleView.html?idxno=134495 | c48,c49
-2026-12-03 10:24 | 바이오타임즈 | HK이노엔, 코스닥 상장사 최초 ESG 대상 수상…전 부문 최고 등급 확보 | https://www.biotimes.co.kr/news/articleView.html?idxno=36685 | c48,c49
-2026-12-03 10:24 | wsobi.com | 아모레퍼시픽그룹 ‘아리따운 물품나눔’ 통해 74억원 규모 물품 기탁·KTC와 ‘홀리스틱 스킨 롱제비티’ 연구협력 강화·CDP 평가서 두 부문 최고 등급 획득 | https://www.wsobi.com/news/articleView.html?idxno=400090 | c51
-2026-12-03 10:22 | smartbizn.com | 심야에 직원 400명 불러낸 이해욱···DL 이사회, 뒤늦게 '오너 견제' 나섰다 | https://www.smartbizn.com/news/articleView.html?idxno=161377 | c18,c20,c40,c44
-2026-12-03 10:22 | kmaeil.com | [문인찬의 新技術論] New Technology Paradigm #9 | https://www.kmaeil.com/news/articleView.html?idxno=660804 | c16
-2026-12-03 10:22 | news2day.co.kr | 포스코, 57년 무분규 기록은 깨졌지만…노조 집행부·이희근 대표의 마지막 노력 빛났다 | https://www.news2day.co.kr/article/20261203500120 | c19
-2026-12-03 10:22 | topdaily.kr | DL이앤씨, 업무지시 쇄신 적용…'심야 소집' 후속조치 가동 | https://www.topdaily.kr/articles/113269 | c32
-2026-12-03 10:21 | 더구루 | 포르투갈 최대 전력기업 EDP, 유럽 재생에너지 사업 확장…전력망 병목현상은 장애물 | https://www.theguru.co.kr/news/article.html?no=110535 | sw
-2026-12-03 10:20 | wsobi.com | KB금융·KB국민카드, CDP 기후변화 대응 부문 3년 연속 ‘Leadership A’ 획득·소상공인시장진흥공단과 신용관리 지원 맞손 | https://www.wsobi.com/news/articleView.html?idxno=400087 | c13,c47,c48,c49,c51
-2026-12-03 10:20 | goodkyung.com | DL그룹, 에너지 밸류체인 구축·ESG 강화…미래성장 기반 확보 | https://www.goodkyung.com/news/articleView.html?idxno=294135 | c44,c47,c48,c49
-2026-12-03 10:20 | kookje.co.kr | 내년 기후부 예산 25조1986억원…전기차 보조금에 2.1조 투입 | http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261203.99099001006 | c5
-2026-12-03 10:20 | 중앙이코노미뉴스 | [ESG] LG화학, 협력사와 환경안전 관리체계 고도화...AI 기반 안전관리 확대 | https://www.joongangenews.com/news/articleView.html?idxno=568445 | c20
-2026-12-03 10:20 | dream.kotra.or.kr | 미 첨단 반도체 수출통제 강화, 실리콘밸리 기업 대응과 국내 기업의 과... | http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=90&CONTENTS_NO=1&bbsGbn=244&bbsSn=244&pNttSn=245510 | c25
-2026-12-03 10:18 | betanews.net | 롯데칠성음료, CDP 평가 기후변화 'A'·수자원 'A-'...2040년 탄소중립 목표 | https://www.betanews.net/article/view/beta202612030042 | c1,c13,c51
-2026-12-03 10:18 | veritas-a.com | [포토] 송도고 천진 난카이대부속고와의 2차온라인 교류활동 | https://www.veritas-a.com/news/articleView.html?idxno=640830 | c7
-2026-12-03 10:18 | ziksir.com | DL이앤씨, 이해욱 회장 직접 업무지시 제한···논란 6일만에 쇄신책 | https://www.ziksir.com/news/articleView.html?idxno=155597 | c32
-2026-12-03 10:18 | 뉴스1 | FIFA·AFC 핵심 인사 오늘 방한…KFA 정관 개정·회장 선거 논의 | https://www.news1.kr/sports/soccer/6374422 | c44
-2026-12-03 10:18 | 전자신문 | 인리 중국 북경시 당서기, HL만도 북경 공장 방문 | https://www.etnews.com/20261203000118 | c48,c49
-2026-12-03 10:18 | wsobi.com | 금융권, 한국주택금융공사와 고령층 맞춤형 신탁 서비스 확대·CDP 기후변화 평가 3년 연속 최고등급 획득·연말 자동차금융 프로모션 진행 | https://www.wsobi.com/news/articleView.html?idxno=400089 | c51
-2026-12-03 10:16 | 더구루 | SK하이닉스 美 반도체 팹, '뷰로베리타스'가 2년간 정밀 검증…클린룸·유해물질 설비 '깐깐' 검사 | https://www.theguru.co.kr/news/article.html?no=110551 | sw
-2026-12-03 10:16 | pressman.kr | K푸드 영토 넓히고 환경경영 고도화… 식품업계, 성장 전략 다변화 | https://www.pressman.kr/news/articleView.html?idxno=104797 | c3,c51
-2026-12-03 10:16 | the-pr.co.kr | 대중교통 이용도 탄소감축 실적으로…신한금융, CDP 기후평가 3년째 'A' | https://www.the-pr.co.kr/news/articleView.html?idxno=63597 | c51
-2026-12-03 10:15 | Corrs Chambers Westgarth | COP31: key takeaways for Australian businesses | google:Corrs Chambers Westgarth#87471538 | cgb2
-2026-12-03 10:15 | 부산일보 | 현대글로비스, 국내 물류기업 첫 ‘ESG 우수기업’ 선정 | https://www.busan.com/view/busan/view.php?code=2026120310145126420 | c2,c44,c48,c49,c51
-2026-12-03 10:14 | koreareport.co.kr | DL이앤씨 이사회, '심야 호출' 논란에 이해욱 회장 직접 지시 제한 | https://www.koreareport.co.kr/news/articleView.html?idxno=55483 | c32,c36
-2026-12-03 10:14 | e-platform.net | 탄소 포집·활용·저장·제거 실적 배출권으로 인정...외부사업 활성화 | http://www.e-platform.net/news/articleView.html?idxno=107558 | c2
-2026-12-03 10:14 | 이코노미사이언스 | 한화, CDP 기후변화대응 리더십 A 획득...3년 연속 최상위 등급 | https://www.e-science.co.kr/news/articleView.html?idxno=141374 | c13,c51
-2026-12-03 10:14 | slist.kr | '이해욱 회장 갑질 논란' DL이앤씨, 직접 업무지시 제한…본인 사과는 없어 | https://www.slist.kr/news/articleView.html?idxno=786795 | c18
-2026-12-03 10:13 | 서울파이낸스 | "창사 이래 첫 파업과 5개월 갈등의 끝"···포스코 노사, 2026년 단체교섭 마무리 | https://www.seoulfn.com/news/articleView.html?idxno=644741 | c19
-2026-12-03 10:13 | 부산일보 | BNK금융, 부산·경남은행 통합 검토 공식화… 합병 논의 본격화 | https://www.busan.com/view/busan/view.php?code=2026120309583389560 | c44
-2026-12-03 10:12 | bizwnews.com | 삼성바이오로직스, "CDP 수자원 관리 2년 연속 A등급 획득" | http://www.bizwnews.com/news/articleView.html?idxno=154043 | c47,c51
-2026-12-03 10:10 | CNB뉴스 | 한화, CDP에서 2026년 기후변화대응 '리더십 A' 등급 획득 | https://www.cnbnews.com/news/articleView.html?idxno=1026420 | c13,c15,c51
-2026-12-03 10:10 | 조선비즈 | 대한전선, CDP 기후변화 평가 ‘최상위’ 등급 획득 | https://biz.chosun.com/industry/company/2026/12/03/I2DWFE5K3NAQ5C52SZPXHG5LOA/?utm_source=naver&utm_medium=original&utm_campaign=biz | c13,c48,c49,c51
-2026-12-03 10:10 | 뉴시스 | 신한라이프, 지배구조 A+획득…보험업계 취약계층 지원 활발 | https://www.newsis.com/view/NISX20261203_0003893814 | c35,c48
-2026-12-03 10:08 | the-pr.co.kr | 대출·투자에도 탄소관리…KB금융, CDP 기후평가 3년 연속 'A' | https://www.the-pr.co.kr/news/articleView.html?idxno=63595 | c47,c48,c51
-2026-12-03 10:06 | 내일신문 | 포스코 노사, 2026년 단체교섭 조인식 | https://www.naeil.com/news/read/610993?ref=naver | c19
-2026-12-03 10:06 | 현대경제신문 | [데일리토픽] 포스코홀딩스, 자사주 2500억원 매입 결정···취득 후 전량 소각 | http://www.finomy.com/news/articleView.html?idxno=268647 | c41
-2026-12-03 10:02 | fetv.co.kr | DL이앤씨, 총대 멘 '이사회' 근로환경·업무지시 체계 개편 | https://www.fetv.co.kr/news/articleView.html?idxno=314714 | c36
-2026-12-03 10:00 | fieldnews.kr | 이상일 용인시장, 시민 불편 줄인 건축행정 혁신 성과…경기도 평가 대상 수상 | http://www.fieldnews.kr/news/articleView.html?idxno=33626 | c15
-2026-12-03 10:00 | smarttoday.co.kr | '기본금 2.6% 인상' 포스코 노사 단체교섭 조인...파업 피했다 | https://www.smarttoday.co.kr/ko-kr/articles/114280 | c19
-2026-12-03 10:00 | 뉴시스 | 케이옥션, 최대주주 자사주 50만주 무상수증…소각 예정 | https://www.newsis.com/view/NISX20261203_0003893792 | c41
-2026-12-03 09:56 | wikileaks-kr.org | DL이앤씨 이사회, 이해욱 회장 업무지시 '대표이사 경유'로 묶었다 | https://www.wikileaks-kr.org/news/articleView.html?idxno=195681 | c36
-2026-12-03 09:52 | apnews.kr | 신한라이프, 보험사 유일 '지배구조 A+'…이사회 중심 책임경영 빛났다 | https://www.apnews.kr/news/articleView.html?idxno=3053781 | c44,c48
-2026-12-03 09:51 | 한국경제 | '한밤중 400명 소집' 논란에…결국 특단의 대책 내놨다 | https://www.hankyung.com/article/2026120364306 | c18
-2026-12-03 09:50 | 뉴데일리경제 | 포스코 노사, 5개월 진통 끝 단체교섭 타결 … 기본급 2.6% 인상 합의 | https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350074.html | c19
-2026-12-03 09:48 | thefairnews.co.kr | 이사회 중심 책임경영 빛났다…신한라이프, 한국ESG기준원 ‘지배구조 최우수기업’ 선정 | https://www.thefairnews.co.kr/news/articleView.html?idxno=96367 | c44,c48
-2026-12-03 09:47 | 임팩트온 | 전력망 스스로 만드는 ESS…화웨이, 세계 최초 그리드포밍 최고 등급 인증 | https://www.impacton.net/news/articleView.html?idxno=30949 | sw
-2026-12-03 09:46 | 임팩트온 | 탄소제거 시장 위축에 리튬 정제로 눈 돌린 기후테크…에퀴노르, 캡투라에 투자 | https://www.impacton.net/news/articleView.html?idxno=30945 | sw
-2026-12-03 09:46 | 임팩트온 | 【데일리 ESG 정책 브리핑】탄소제거 배출권 인정·에너지경비 납품대금 연동 시행 | https://www.impacton.net/news/articleView.html?idxno=30953 | c2,sw
-2026-12-03 09:46 | ent.sbs.co.kr | '나인 투 식스' 박민영, 육성재에 "내 사람이라고 생각했어요"…최고 4.4% 수목극 1위 | https://ent.sbs.co.kr/news/article.do?article_id=E10010325450&plink=ORI&cooper=NAVER | c18
-2026-12-03 09:45 | 뉴스1 | 현대글로비스, 한국ESG기준원 평가서 물류기업 최초 '우수기업' 선정 | https://www.news1.kr/industry/general-industry/6374460 | c48
-2026-12-03 09:44 | inthenews.co.kr | DL이앤씨, 임시이사회서 회장 업무지시 체계 정비·임직원 보호 강화 | https://www.inthenews.co.kr/news/article.html?no=95387 | c32,c36,c44
-2026-12-03 09:44 | 아시아타임즈 | 플레이디, 자사주 5억원 매입 후 소각…주주환원 확대 | https://www.asiatime.co.kr/article/20261203500054 | c41
-2026-12-03 09:43 | 파이낸셜뉴스 | SK디스커버리, 한국ESG기준원 ESG 우수상 수상 | https://www.fnnews.com/news/202612030930013641 | c48,c49
-2026-12-03 09:42 | newspost.kr | 포스코 노사, 2026년 단체교섭 마무리…철강위기 극복 뜻 모아 | https://www.newspost.kr/news/articleView.html?idxno=228047 | c19
-2026-12-03 09:40 | amnews.co.kr | 팜스코, KCGS ESG평가 2년 연속 'ESG 종합등급 A'… 사회 부문 A+ | http://www.amnews.co.kr/news/articleView.html?idxno=75951 | c48,c49
-2026-12-03 09:38 | pointe.co.kr | 내년 고용노동부 예산 39조1401억원 확정…AI 청년 일자리·산재 예방 방점 | https://www.pointe.co.kr/news/articleView.html?idxno=88807 | c28,c29
-2026-12-03 09:38 | 한스경제 | 플레이디, 자사주 5억원 매입·전량 소각 추진…고배당 정책도 병행 | http://www.hansbiz.co.kr/news/articleView.html?idxno=889860 | c41
-2026-12-03 09:37 | thetracker.co.kr | KCC 계열 4개사, 건축자재 품질평가 11개 부문 1위 | https://thetracker.co.kr/View.aspx?No=4341180 | c15
-2026-12-03 09:36 | newsdream.kr | KB금융, CDP 기후변화 대응 평가 3년 연속 '리더십 A' 획득 | http://www.newsdream.kr/news/articleView.html?idxno=123562 | c13,c47,c48,c49,c51
-2026-12-03 09:36 | 아시아경제 | AI 매출 3배에도 낮아진 기대감…한컴, 연내 밸류업 청사진 | https://view.asiae.co.kr/article/2026120309085451080 | c38
-2026-12-03 09:34 | The Malaysian Reserve | 4th SVOC in Shanghai Puts Innovation and Resilient Vegetable Oil Supply Chains in the Spotlight | google:The Malaysian Reserve#741d6c16 | cgb1
-2026-12-03 09:34 | koreaittimes.com | 대한전선, CDP 기후변화 평가 'A-'… 글로벌 ESG 경쟁력 입증 | https://www.koreaittimes.com/news/articleView.html?idxno=159715 | c13,c48,c49,c51
-2026-12-03 09:34 | koreaittimes.com | 신한금융, CDP 기후변화 평가 3년 연속 'A'… 금융권 탄소경영 선도 | https://www.koreaittimes.com/news/articleView.html?idxno=159717 | c13,c14,c51
-2026-12-03 09:34 | 브릿지경제 | 현대글로비스, 물류기업 최초 ESG 우수기업 선정… 통합등급 A+ 획득 | https://www.viva100.com/article/20261203500309 | c44,c48,c49,c51
-2026-12-03 09:33 | 서울경제 | 대한전선, 글로벌 기후변화 대응 ‘최상위 등급’…“지속가능 성장 강화” | https://www.sedaily.com/article/20122130?ref=naver | c13,c48,c51
-2026-12-03 09:32 | 브레이크뉴스 | 용인시, 건축행정 건실화 평가 대상 | http://www.breaknews.com/1256298 | c15
-2026-12-03 09:31 | 아이뉴스24 | 용인특례시, 건축행정건실화 평가 ‘대상’…주택·건축행정 분야 동시 석권 | http://www.inews24.com/view/2033219 | c15
-2026-12-03 09:31 | 데일리안 | SK디스커버리, 한국ESG기준원 우수기업…지주사 관리 역량 인정 | https://www.dailian.co.kr/news/view/1722866/?sc=Naver | c44,c48,c49
-2026-12-03 09:30 | worknworld.kctu.org | [르포] “미등록 이주노동자들 신고 우예 하노?” 하던 내가 이제는 연대 동지로 | http://worknworld.kctu.org/news/articleView.html?idxno=510426 | c27,c28,c29
-2026-12-03 09:27 | 전자신문 | HK이노엔, 한국ESG기준원 평가 전 부문 'A+'…코스닥·제약 최초 대상 | https://www.etnews.com/20261203000044 | c48,c49
-2026-12-03 09:27 | 경향신문 | DL이앤씨, 이해욱 회장 직접 업무지시·회의소집 막는다···이사회 결정 | google:경향신문#655c06be | sw
-2026-12-03 09:26 | koit.co.kr | AI와 로봇 더하니 건설현장 안전도 '쑥' | https://www.koit.co.kr/news/articleView.html?idxno=210236 | c23
-2026-12-03 09:26 | 전자신문 | 신한라이프, 지배구조 평가서 보험사 유일 A+…최우수기업 선정 | https://www.etnews.com/20261203000042 | c35,c44,c48
-2026-12-03 09:24 | 데일리안 | 현대글로비스, 물류기업 최초 한국ESG기준원 우수기업 선정 | https://www.dailian.co.kr/news/view/1722849/?sc=Naver | c44,c48,c49,c51
-2026-12-03 09:22 | thetracker.co.kr | KB금융그룹, CDP 기후변화 대응 3년 연속 최고등급…탄소감축 성과 인정 | https://thetracker.co.kr/View.aspx?No=4341142 | c13,c47,c48,c49,c51
-2026-12-03 09:22 | press9.kr | SK디스커버리, 그룹 ESG 관리 역량 인정…한국ESG기준원 우수상 | http://www.press9.kr/news/articleView.html?idxno=87549 | c44,c48
-2026-12-03 09:22 | paxetv.com | HK이노엔, ‘한국ESG기준원 우수기업’ 대상 수상...코스닥 및 제약기업 최초 | http://www.paxetv.com/news/articleView.html?idxno=288530 | c48
-2026-12-03 09:20 | 인더스트리뉴스 | 브이피피랩, 제주서 국내 최초 'RE100 호텔' 모델 구축 추진 | https://www.industrynews.co.kr/news/articleView.html?idxno=90700 | c4
-2026-12-03 09:18 | 신아일보 | 대한전선, CDP 기후변화 평가 'A-'…글로벌 ESG 상위권 | https://www.shinailbo.co.kr/news/articleView.html?idxno=5090746 | c13,c48,c49,c51
-2026-12-03 09:17 | 데일리안 | 롯데칠성, CDP 기후변화·수자원 평가서 우수 등급 획득 | https://www.dailian.co.kr/news/view/1722792/?sc=Naver | c13,c14,c3,c51
-2026-12-03 09:17 | 뉴스1 | 대한전선, CDP 기후변화 평가서 'A-' 획득…글로벌 ESG 역량 입증 | https://www.news1.kr/industry/general-industry/6374280 | c13,c48,c49,c51
-2026-12-03 09:16 | 소비자가만드는신문 | 롯데칠성음료, 탄소중립·수자원 관리 인정받아…글로벌 CDP 평가서 우수 등급 | http://www.consumernews.co.kr/news/articleView.html?idxno=769644 | c1,c51
-2026-12-03 09:16 | ddaily.co.kr | LG화학, 협력사와 `환경안전 파트너스 데이` 첫 개최… 중대재해 예방·현장 개선 노하우 공유 | https://www.ddaily.co.kr/page/view/2026120309121407953 | c20
-2026-12-03 09:14 | 글로벌이코노믹 | 대한전선, 글로벌 기후변화 대응 평가서 최상위 등급 | https://www.g-enews.com/view.php?ud=202612030907308815139bf6e4b2_1 | c13,c48,c49,c51
-2026-12-03 09:14 | ESG경제 | [해외브리핑] EFRAG, 역외기업 지속가능성 공시기준 개편 검토 | https://www.esgeconomy.com/news/articleView.html?idxno=17634 | c46,sw
-2026-12-03 09:12 | ESG경제 | [정책브리핑] CCUS·CDR로 온실가스 배출량 상쇄 가능해져 | https://www.esgeconomy.com/news/articleView.html?idxno=17633 | c2,sw
-2026-12-03 09:10 | 헤럴드경제 | DL이앤씨 “회장 임원계약·역할·책임 이사회에 투명하게 보고” | google:헤럴드경제#228818c3 | sw
-2026-12-03 09:10 | ziksir.com | KB금융, 기후변화 대응 평가 3년 연속 최고 'A등급' 획득 | https://www.ziksir.com/news/articleView.html?idxno=155584 | c13,c3,c47,c48,c49,c51
-2026-12-03 09:10 | pointdaily.co.kr | 용인특례시, 건축행정도 빛났다... 경기도 평가 '대상' | https://www.pointdaily.co.kr/news/articleView.html?idxno=328476 | c15
-2026-12-03 09:10 | thebilliards.kr | 플레이디, 5억원 규모 자사주 매입 결정…2026년 고배당 정책도 추진 | https://www.thebilliards.kr/news/articleView.html?idxno=32666 | c41
-2026-12-03 09:10 | the-biz.co.kr | 플레이디, 자사주 5억원 매입 후 소각… 결산배당 기준도 공개 | http://www.the-biz.co.kr/news/articleView.html?idxno=732683 | c41
-2026-12-03 09:06 | idsn.co.kr | [변호사 칼럼] 임금체불 징역 5년 시대의 공포: AI 근태 로그가 증명하는 ′공짜 야근′ | https://idsn.co.kr/news/view/1065592439538836 | c17
-2026-12-03 09:06 | 팝콘뉴스 | 국민연금, CJ대한통운 임시주총 안건 2건 모두 찬성...자사주 114만주 현물배당 | http://www.popcornnews.net/news/articleView.html?idxno=142536 | c40,c41
-2026-12-03 09:02 | thefairnews.co.kr | 글로벌 기후금융 리더십 입증…KB금융, CDP 기후변화 대응 3년 연속 최고 등급 | https://www.thefairnews.co.kr/news/articleView.html?idxno=96346 | c13,c3,c47,c48,c49,c51
-2026-12-03 09:02 | 이투데이 | ㈜한화, 기후변화 대응 경쟁력 입증…3년 연속 CDP 최고 등급 | https://www.etoday.co.kr/news/view/2656186 | c13,c14,c51
-2026-12-03 09:02 | 한국정경신문 | 370억 지분 매입 시작한 조원태 한진 회장..승부처는 '한진칼 밸류업' | https://kpenews.com/View.aspx?No=4341080 | c38,c40
-2026-12-03 09:02 | medisobizanews.com | HK이노엔, 코스닥 기업 첫 '한국ESG기준원 우수기업' 대상 | http://www.medisobizanews.com/news/articleView.html?idxno=145058 | c48,c49
-2026-12-03 09:01 | 더팩트 | 액면분할도 자사주 소각도 안 통했다…남양유업, 하루 거래량 고작 '353주' - 경제 / 기사 | https://news.tf.co.kr/read/economy/2396191.htm | c41
-2026-12-03 09:00 | 파이낸셜포스트 | KCC그룹 4개사, 건축자재 11개 부문 품질 1위 | https://www.financialpost.co.kr/news/articleView.html?idxno=304695 | c15
-2026-12-03 09:00 | SR타임스 | DL그룹, 에너지 밸류체인 구축 속도…국내외 ESG 평가도 'A등급' | http://www.srtimes.kr/news/articleView.html?idxno=219123 | c44,c47,c48,c49
-2026-12-03 08:56 | megaeconomy.co.kr | 포스코 노사, 5개월여 만에 단체교섭 마무리…기본임금 2.6% 인상 | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570779099617 | c19
-2026-12-03 08:54 | 팝콘뉴스 | 롯데칠성음료, 탄소중립·수자원 관리 성과 입증...CDP 평가 A·A- 등급 | http://www.popcornnews.net/news/articleView.html?idxno=142549 | c1,c3,c51
-2026-12-03 08:54 | 머니투데이 | "조특법 개정안, 자사주 소각을 주주환원 실적으로 인정"-대신 | https://www.mt.co.kr/stock/2026/12/03/2026120308104873676 | c41
-2026-12-03 08:52 | 핀포인트뉴스 | KCC 그룹 4개사, '2026 한국품질만족지수' 건축자재 11개 부문 1위 등극 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=510672 | c15
-2026-12-03 08:48 | newsdream.kr | 포스코 노사, 단체교섭 타결…기본임금 2.6% 인상 합의 | http://www.newsdream.kr/news/articleView.html?idxno=123532 | c19
-2026-12-03 08:44 | 이투데이 | 대한전선, CDP 기후변화 평가 ‘A-’…온실가스 관리체계 강화 | https://www.etoday.co.kr/news/view/2656166 | c13,c48,c49,c51
-2026-12-03 08:44 | 매일일보 | 용인특례시, 경기도 2026년 건축행정건실화 평가서 1그룹 대상 선정 | https://www.m-i.kr/news/articleView.html?idxno=2026471 | c15
-2026-12-03 08:44 | 파이낸셜투데이 | CDP 리더십 등급에 KCGS 6년 연속 통합 A까지…대한전선 글로벌 수주 길 활짝 | http://www.ftoday.co.kr/news/articleView.html?idxno=371144 | c48,c49,c51
-2026-12-03 08:40 | 데일리안 | 대한전선, CDP 기후변화 평가서 A-등급…글로벌 ESG 경쟁력 강화 | https://www.dailian.co.kr/news/view/1722800/?sc=Naver | c13,c48,c49,c51
-2026-12-03 08:37 | 한국경제 | HLB, ESG 공시우수성 인정…2년 연속 ‘마이클 포터상’ 수상 | google:한국경제#736f8703 | sw
-2026-12-03 08:37 | 연합뉴스 | "북중협력 강화에 北노동자 파견 확대될듯"…美인권단체 보고서 | https://www.yna.co.kr/view/AKR20261203027600071?input=1195m | c26,c27
-2026-12-03 08:34 | 한국정경신문 | `상생과 화합으로 철강위기 돌파` 포스코 노사, 2026년 단체교섭 조인식 개최 | https://kpenews.com/View.aspx?No=4341033 | c19
-2026-12-03 08:32 | 에너지데일리 | 대한전선, 기후변화 대응체계 및 국내·외 사업장 온실가스 관리 성과 인정받았다 | https://www.energydaily.co.kr/news/articleView.html?idxno=205744 | c13,c48,c49,c51
-2026-12-03 08:32 | 매일일보 | 조민훈 안성시의원 대표발의 '안성시 중대재해 예방 및 관리에 관한 조례안' 가결 | https://www.m-i.kr/news/articleView.html?idxno=2026435 | c20
-2026-12-03 08:30 | 서울경제TV | 대한전선, 글로벌 기후변화 평가서 최상위 '리더십' 등급 획득 | https://www.sentv.co.kr/article/view/sentv202612030013 | c13,c48,c49,c51
-2026-12-03 08:30 | 아주경제 | [2027 예산] 노동부 내년 예산 39조…청년일자리·산재예방 재원↑ | https://www.ajunews.com/view/20261203081448156 | c29
-2026-12-03 08:26 | 핀포인트뉴스 | 대한전선, CDP 기후변화 평가서 'A-' 획득…기후변화 대응 역량 인정 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=510659 | c13,c48,c49,c51
-2026-12-03 08:18 | 더벨 | [더벨][이사회 분석 / KCC] 정몽진 회장, 별도 위원회에서 보수 심의한다 | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611270200035120106033 | c36,c48
-2026-12-03 08:18 | 더벨 | [더벨][이슈 & 보드] 롯데렌탈, 특별위 결의 따라 이사회서 상폐 찬성 | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301323456400106950 | c36
-2026-12-03 08:18 | 더벨 | [더벨][이슈 & 보드] 엘오티베큠, 2세 경영 본격화 속 감사·이사회 충돌 | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301033242400101480 | c36
-2026-12-03 08:18 | 더벨 | [더벨][이슈 & 보드] STX, 3% 룰에 사내이사 찬성률 96.6%, 감사위원은 4... | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611300737422140103230 | c37
-2026-12-03 08:17 | ize.co.kr | '나인 투 식스' 박민영, 육성재에 "내 사람" 인증...시청률 소폭 상승 3.2% [종합] | https://www.ize.co.kr/news/articleView.html?idxno=83239 | c18
-2026-12-03 08:10 | 핀포인트뉴스 | 포스코 노사, 2026년 단체교섭 마무리…2일 조인식 개최 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=510651 | c19
-2026-12-03 08:04 | 이데일리 | 기후부, 내년도 예산 25조1986억원 확정…메가프로젝트·탄소중립 집중 | https://www.edaily.co.kr/News/Read?newsId=01790886645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c1,c5
-2026-12-03 08:02 | tfmedia.co.kr | [전문가 칼럼] 내년부터 자사주 매입도 '배당' 과세…비상장 오너가 올해 안에 점검할 것 | https://www.tfmedia.co.kr/news/article.html?no=209264 | c41
-2026-12-03 08:00 | 메트로신문 | 대구지방환경청, LG이노텍 등 4개 기관 생물다양성 증진 업무협약 체결 | http://www.metroseoul.co.kr/article/20261202500573 | c7
-2026-12-03 08:00 | 이뉴스투데이 | 주주환원 의지 없나···'자사주 매입' 증안대책 시험대 | http://www.enewstoday.co.kr/news/articleView.html?idxno=2499885 | c41
-2026-12-03 07:49 | imnews.imbc.com | 중대재해 '불기소'에 돌변?‥DL, 하청에 10억 소송 | https://imnews.imbc.com/replay/2026/nwtoday/article/6870553_37012.html | c20,c23
-2026-12-03 07:44 | globalepic.co.kr | 신현녀 용인특레시의원, “시민 안전과 탄소중립, 용인시 예산과 행정 전반에 반영해야” | https://www.globalepic.co.kr/view.php?ud=2026120212580493045f69d33b22_29 | c1
-2026-12-03 07:42 | ppss.kr | 용인특례시, 경기도 건축행정 평가 '대상'…주택행정 이어 2관왕 | https://www.ppss.kr/news/articleView.html?idxno=324516 | c15
-2026-12-03 07:32 | 딜사이트 | [코인거래소 지배구조 빅뱅] 자본 늘리라면서 지분은 줄여라…고팍스 정상화 딜레마 | https://dealsite.co.kr/articles/173886 | c35
-2026-12-03 07:30 | sports.donga.com | 박민영, 육성재에 “내 사람”…고수 등장 (나인 투 식스) | https://sports.donga.com/ent/article/all/20261203/135134448/1 | c18
-2026-12-03 07:30 | 비즈워치 | 제약바이오, 올들어 자사주 소각 활발…'상법 개정 영향' | https://news.bizwatch.co.kr/article/healthcare/2026/12/01/0048 | c41
-2026-12-03 07:04 | 딜사이트 | 3년간 40% 환원 한다더니…롯데렌탈, 상폐로 밸류업 소멸 | https://dealsite.co.kr/articles/173867 | c38
-2026-12-03 07:02 | newscj.com | 1139명 늘리고도 또 사망… 현대엔지니어링 안전대책 헛돌았나 | https://www.newscj.com/news/articleView.html?idxno=3454261 | c23
-2026-12-03 07:02 | 더벨 | [더벨]삼성증권 밸류업 전략, 무엇이 달라졌나 | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612011203191800104292 | c38
-2026-12-03 06:34 | 매일노동뉴스 | 노동자 죽음에 사과하겠다던 동군산병원, 두 달 만에 합의 번복 | https://www.labortoday.co.kr/news/articleView.html?idxno=238059 | c18,sw
-2026-12-03 06:34 | 매일노동뉴스 | 양대 노총 여성위 "ILO 190호 협약 비준하라" | https://www.labortoday.co.kr/news/articleView.html?idxno=238060 | c18,sw
-2026-12-03 06:34 | 매일노동뉴스 | 가본 적 없는 일의 세상으로 걸어갈 우리에게 | https://www.labortoday.co.kr/news/articleView.html?idxno=238068 | c18,sw
-2026-12-03 06:34 | 매일노동뉴스 | 대구가톨릭대의료원 8년 만에 파업 | https://www.labortoday.co.kr/news/articleView.html?idxno=238058 | c19,sw
-2026-12-03 06:34 | 매일노동뉴스 | 삼성전자 노조들 2027년 임단협 요구 | https://www.labortoday.co.kr/news/articleView.html?idxno=238061 | c19,sw
-2026-12-03 06:34 | 매일노동뉴스 | EU 회원국 플랫폼 입법지침 국내입법 '더듬더듬' | https://www.labortoday.co.kr/news/articleView.html?idxno=238053 | c19,sw
-2026-12-03 06:34 | 매일노동뉴스 | 정권이 아니라 노동자를 바라보는 노조를 | https://www.labortoday.co.kr/news/articleView.html?idxno=238066 | c19,sw
-2026-12-03 06:31 | Daily Trust | UNECA begins work on Africa-specific ESG framework | google:Daily Trust#c9d76f10 | cgb2
-2026-12-03 06:30 | 매일노동뉴스 | 노동부 우수 퇴직연금사업자 평가, 현장에선 ‘무쓸모’ | https://www.labortoday.co.kr/news/articleView.html?idxno=238067 | sw
-2026-12-03 06:30 | 매일노동뉴스 | 주요일정(12월3일) | https://www.labortoday.co.kr/news/articleView.html?idxno=238065 | sw
-2026-12-03 06:30 | 매일노동뉴스 | 전남광주시 반도체산단 ‘건설노동자 정주대책’ 착수 | https://www.labortoday.co.kr/news/articleView.html?idxno=238064 | sw
-2026-12-03 06:30 | 매일노동뉴스 | “방과후 용접 연습” 국가기술자격 19개 딴 학생 ‘최우수’ | https://www.labortoday.co.kr/news/articleView.html?idxno=238063 | sw
-2026-12-03 06:30 | 매일노동뉴스 | 야간노동 자율적 관리체계 구축 권고를 넘어 | https://www.labortoday.co.kr/news/articleView.html?idxno=238062 | sw
-2026-12-03 06:30 | 매일노동뉴스 | 반도체 노동자 절반 주 50시간 이상 일한다 | https://www.labortoday.co.kr/news/articleView.html?idxno=238057 | sw
-2026-12-03 06:30 | 매일노동뉴스 | [12·3 내란 2년] 시민사회 “사법적으로도 사회적으로도 ‘내란청산’ 요원” | https://www.labortoday.co.kr/news/articleView.html?idxno=238056 | sw
-2026-12-03 06:30 | 매일노동뉴스 | 공무원 정년도 65세로, 공노총 정년연장법 발의 촉구 | https://www.labortoday.co.kr/news/articleView.html?idxno=238055 | sw
-2026-12-03 06:30 | 매일노동뉴스 | ‘고용승계’ 빠진 휴게소 개혁, 시범사업장마다 ‘집단해고’ | https://www.labortoday.co.kr/news/articleView.html?idxno=238054 | sw
-2026-12-03 06:30 | 매일노동뉴스 | 같은 강사인데 누구는 ‘근로자’ 누구는 ‘프리랜서’ | https://www.labortoday.co.kr/news/articleView.html?idxno=238052 | sw
-2026-12-03 06:30 | 매일노동뉴스 | ‘규범적 판단’ 명문화 판결, 기아 노동자 피부근염 “산재” | https://www.labortoday.co.kr/news/articleView.html?idxno=238051 | sw
-2026-12-03 06:30 | 매일노동뉴스 | ‘정년연장’ 범정부 추진단 꾸린다 | https://www.labortoday.co.kr/news/articleView.html?idxno=238050 | sw
-2026-12-03 06:30 | 매일노동뉴스 | ‘재고용 원칙’ 허문 여당 정년연장법안 | https://www.labortoday.co.kr/news/articleView.html?idxno=238049 | sw
-2026-12-03 06:22 | 대한경제 | [비즈인사이트] ①38년 된 건물에 3개층 증축… MAP건축, ‘메가트러스... | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612021014289830602 | c15
-2026-12-03 06:10 | 뉴스1 | 美 CISA "AI 공격 프레임워크 관련 사고 다수"…'AOF' 보안 경고 | https://www.news1.kr/it-science/security-hacking/6373966 | c33
-2026-12-03 06:10 | it.chosun.com | 삼성전자 반도체 호실적 나비효과… 삼성생명·화재 밸류업 언제쯤 | https://it.chosun.com/news/articleView.html?idxno=3000000002417 | c38
-2026-12-03 06:05 | 세계일보 | 창단 1년도 안 돼 선수 임금체불… 파주 시민프로축구단 존립 위기 | https://www.segye.com/newsView/20261202520150?OutUrl=naver | c17
-2026-12-03 06:00 | 뉴스1 | 직원 400명 심야 소집한 DL 회장…직장 내 괴롭힘 판단 쟁점은 | https://www.news1.kr/economy/employment-labor/6373942 | c18
-2026-12-03 06:00 | pharmnews.com | 경남제약, 40억 실탄 확보...'지배구조 개편·경영 안정화' 시동 | https://www.pharmnews.com/news/articleView.html?idxno=308536 | c35
-2026-12-03 06:00 | kbanker.co.kr | [삼성증권 밸류업 분석]①이익만큼 늘던 배당, 이제 환원율로 | https://www.kbanker.co.kr/news/articleView.html?idxno=226597 | c38
-2026-12-03 06:00 | The Business Times | Haze prevention in South-east Asia: What banks and businesses can do | google:The Business Times#79f3d974 | cgb1
-2026-12-03 05:04 | 서울신문 | 친환경·AI·상생 품은 주거공간 돋보여… 미래 건설 방향 제시 [그린건설대상] | https://www.seoul.co.kr/news/economy/2026/12/03/20261203021001?wlog_tag3=naver | c15
-2026-12-03 05:04 | 서울신문 | 예술적 감성 설계… 친환경·스마트 기술 집약 [그린건설대상] | https://www.seoul.co.kr/news/economy/2026/12/03/20261203023003?wlog_tag3=naver | c15
-2026-12-03 04:25 | kpmg.com | Exempt from financial consolidation, but in scope for CSRD? | google:kpmg.com#f33f3662 | cgb2
-2026-12-03 04:24 | Legal 500 | Sustainability | google:Legal 500#abf856c9 | cgb2
-2026-12-03 04:24 | Legal 500 | Quarterly Listed Company Update – What's New And What's Next? | google:Legal 500#cee6ecb6 | cgb2
-2026-12-03 04:06 | ESG경제 | - ESG경제 | google:ESG경제#aea71851 | sw
-2026-12-03 02:46 | livesnews.com | 하나금융그룹, CDP 기후변화 대응 평가 최상위 '리더십 A' 획득 | https://www.livesnews.com/news/article.html?no=66613 | c13,c47,c51
-2026-12-03 02:41 | IndexBox | Indian Palm Oil Market To 2035: Food and Biodiesel Demand Drive Growth - News and Statistics | google:IndexBox#36a040ec | cgb1
-2026-12-03 00:44 | newsbrite.net | 포스코 노사, 올 단체교섭 타결… "상생-화합으로 철강위기 돌파" | http://www.newsbrite.net/news/articleView.html?idxno=201892 | c19
+2026-12-04 11:12 | 이데일리 | 반도체 예산 2.5배 늘었지만…中企 "인력·설비 지원 절실" | https://www.edaily.co.kr/News/Read?newsId=02624006645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c25
+2026-12-04 11:11 | 아시아경제 | 국립부경대생, 낙동강 하구 농업용수 AI 예측 ‘염분 신호등’ 개발 | https://view.asiae.co.kr/article/2026120411115149318 | c34
+2026-12-04 11:10 | dailypop.kr | 우리금융, CDP 최고등급·R&D 자금 관리...2050 탄소중립 향해 속내는 금융 | http://www.dailypop.kr/news/articleView.html?idxno=105369 | c1,c3,c51
+2026-12-04 11:10 | jeonmae.co.kr | [기획특집] 영등포구시설관리공단, 구민 행복 만드는 신뢰받는 최우수 공기업 도약 | https://www.jeonmae.co.kr/news/articleView.html?idxno=1319073 | c20
+2026-12-04 11:10 | 글로벌이코노믹 | 인력난 건설현장 ‘피지컬 AI’ 상용화 분수령...정부 첫 예산 565억 편성 | https://www.g-enews.com/view.php?ud=20261204104256111d6c92cbcc5_1 | c20
+2026-12-04 11:10 | wsobi.com | 금호석유화학, 백종훈 대표 IISRP ‘General Award’ 수상자 선정·‘2026 대한민국 지속가능성대회’ KRCA 수상 | https://www.wsobi.com/news/articleView.html?idxno=400154 | c46
+2026-12-04 11:10 | sejungilbo.com | 더존비즈온, 안전보건경영시스템 ISO 45001 획득·환경경영시스템 ISO 14001 재인증 | https://www.sejungilbo.com/news/articleView.html?idxno=61442 | c48,c49
+2026-12-04 11:09 | ESG경제 | 최태원 장녀 윤정씨, SK그룹 경영 전면에…세 자녀 승계 구도 주목 | https://www.esgeconomy.com/news/articleView.html?idxno=17646 | sw
+2026-12-04 11:08 | bizwnews.com | 동아제약, 지배구조 부문 성과 인정…한국ESG기준원 우수기업 선정 | http://www.bizwnews.com/news/articleView.html?idxno=154155 | c35,c44,c48,c49
+2026-12-04 11:06 | press9.kr | 일양약품, 서스틴베스트 ESG A등급...지배구조 개선 성과 | http://www.press9.kr/news/articleView.html?idxno=87699 | c35
+2026-12-04 11:06 | 토요경제 | NH농협금융, ESG 경영보고서 국제평가서 글로벌 종합 1위 등극 | https://sateconomy.co.kr/news/view/1065577946573138 | c51,c7
+2026-12-04 11:06 | thebigdata.co.kr | NH농협금융, 'ESG 경영' 글로벌평가서 연이어 최고 등급 획득...관심도 상승 | https://www.thebigdata.co.kr/view.php?ud=202612041036295023df3c2a17b7_23 | c51,c7
+2026-12-04 11:04 | boannews.com | 수동 대응에서 속도전으로... AI 시대 보안 운영, 현장 해법은? | https://www.boannews.com/news/articleView.html?idxno=147779 | c33
+2026-12-04 11:04 | futurechosun.com | [People&Planet] 낡은 건물에 새 쓸모를 입히다, ‘적응적 재사용’이 묻는 것 | https://futurechosun.com/?p=168699 | c15
+2026-12-04 11:04 | dream.kotra.or.kr | 중국 빙설경제의 부상, 겨울철 레저를 넘어 새로운 소비시장으로 | http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245441 | c16
+2026-12-04 11:04 | 매일일보 | 대구도시개발공사, 사장 주관 겨울철 건설현장 안전점검 | https://www.m-i.kr/news/articleView.html?idxno=2027194 | c20
+2026-12-04 11:02 | pressman.kr | ESG·윤리경영 성과 낸 금융권... 청년 지원 병행 | https://www.pressman.kr/news/articleView.html?idxno=104827 | c51,c7
+2026-12-04 11:01 | 전자신문 | [2026 경남 디지털 혁신기술 사업화 프로젝트] 매트론, 전력·산업 인프... | https://www.etnews.com/20261204000052 | c16
+2026-12-04 11:00 | rapportian.com | 고영테크놀로지, CDP 기후변화 평가 최고 등급 'A' 획득 | https://www.rapportian.com/news/articleView.html?idxno=243265 | c13,c3,c45,c51,c7
+2026-12-04 11:00 | 뉴스락 | NH농협금융, 美 LACP 어워즈 '글로벌 1위'…CDP 최고등급 쾌거 | http://www.newslock.co.kr/news/articleView.html?idxno=141768 | c51,c7
+2026-12-04 11:00 | 스트레이트뉴스 | [인터뷰] 중앙대 윤지연 "보험, 연금·요양으로 돌파구 찾아야" | https://www.straightnews.co.kr/news/articleView.html?idxno=316956 | c30
+2026-12-04 10:58 | 팝콘뉴스 | 이사회 운영·경영 인프라 개선 성과...일양약품, 서스틴베스트 ESG 평가 ‘A등급’ | http://www.popcornnews.net/news/articleView.html?idxno=142827 | c36
+2026-12-04 10:58 | todayenergy.kr | 기후부, CCUS·CDR 실적 배출권거래 활용 추진 | https://www.todayenergy.kr/news/articleView.html?idxno=306495 | c2,c7
+2026-12-04 10:58 | 한스경제 | SK오션플랜트, 3년 연속 ESG A등급 이상…수자원 관리도 A- | http://www.hansbiz.co.kr/news/articleView.html?idxno=890476 | c48,c49,c51
+2026-12-04 10:57 | Đại học Kinh tế TP. Hồ Chí Minh | UEH Sustainability Report 2025: 17 Goals in the Classroom and Community Life | google:Đại học Kinh tế TP. Hồ Chí Minh#e5b5b078 | cgb2
+2026-12-04 10:56 | 뉴시스 | "온실가스 배출량 5%↓"…고영, 환경평가 A등급 | https://www.newsis.com/view/NISX20261204_0003895623 | c3,c51
+2026-12-04 10:56 | 메디컬투데이 | 일양약품, 서스틴베스트 ESG 평가 A등급…지배구조 부문 호평 | https://www.mdtoday.co.kr/news/articleView.html?idxno=629488 | c35
+2026-12-04 10:56 | wikileaks-kr.org | [한국 건설, 80년의 기록]㉖ 만도 되찾고 다시 만도에 기댔다…HL D&I한라의 굴곡진 46년 | https://www.wikileaks-kr.org/news/articleView.html?idxno=195724 | c20
+2026-12-04 10:56 | 쿠키뉴스 | 대구대공원 건설현장 찾은 이재용 사장…한파·화재 동절기 안전점검 | https://www.kukinews.com/article/view/kuk202612040055 | c20
+2026-12-04 10:54 | tjb.co.kr | 알테오젠, 기후변화 대응 평가서 '상위 3%' 최고등급 획득 | https://www.tjb.co.kr/news05/bodo/view/id/106907 | c13,c3,c48,c51
+2026-12-04 10:54 | newsfreezone.co.kr | 충남도의회 기경위, 내년 기조실 예산 33억여원 재조정 | https://www.newsfreezone.co.kr/news/articleView.html?idxno=722886 | c16
+2026-12-04 10:54 | gokorea.kr | SK오션플랜트, 국내외 ESG 평가 잇단 성과…지속가능 경쟁력 입증 | https://www.gokorea.kr/news/articleView.html?idxno=888116 | c48,c49,c51
+2026-12-04 10:54 | 아시아투데이 | [사고]‘빈집 활용과 사회연대경제’ 국회 정책 포럼 7일 개최 | https://www.asiatoday.co.kr/kn/view.php?key=20261204010001798 | c5?
+2026-12-04 10:52 | 임팩트온 | 영국 냇웨스트, 전환대출 원칙 첫 적용...기업 탈탄소 전략이 대출조건 | https://www.impacton.net/news/articleView.html?idxno=30982 | c3,sw
+2026-12-04 10:52 | 중기이코노미 | CJ대한통운, 13년 묵은 자사주 40% 주주 몫으로…남은 172만주 시한은 내년 9월 | https://www.junggi.co.kr/news/articleView.html?idxno=38774 | c41
+2026-12-04 10:52 | widedaily.com | NH농협금융, 글로벌 ESG 평가 연이은 쾌거…미 LACP 종합 1위·CDP 최고등급 달성 | https://www.widedaily.com/news/articleView.html?idxno=305630 | c51
+2026-12-04 10:52 | 포쓰저널 | [경제소식] 우리금융, 3500억원 규모 글로벌 사모대출 펀드 조성 | http://www.4th.kr/news/articleView.html?idxno=2123400 | c3,c51
+2026-12-04 10:52 | 데일리환경 | 기후부 내년 예산 25조1986억원 확정…에너지 96%↑, 자연환경자원순환은 뒷걸음 | https://www.dailyt.co.kr/newsView/dlt202612040009 | c3
+2026-12-04 10:52 | dream.kotra.or.kr | ﻿페루, 반덤핑 조치 확대 및 미국의 12.5% 추가관세 대응 | http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=90&CONTENTS_NO=1&bbsGbn=244&bbsSn=244&pNttSn=245346 | c26
+2026-12-04 10:52 | news2day.co.kr | [N2 포커스] KB·신한·하나, 은행 수장 교체…2027년 성장전략 새판 짠다 | https://www.news2day.co.kr/article/20261203500363 | c30
+2026-12-04 10:52 | 블로터 | 은행장 교체에 담긴 5대 금융의 차기 회장 승계 전략 | https://www.bloter.net/news/articleView.html?idxno=680463 | c45
+2026-12-04 10:52 | epj.co.kr | SK오션플랜트, 국내외 ESG 평가서 경영역량 인정받아 | http://www.epj.co.kr/news/articleView.html?idxno=39941 | c48,c49,c51
+2026-12-04 10:50 | Eco-Business | Half of Asia-Pacific's top firms see nature as a business issue, but one in five makes it a priority: NUS | google:Eco-Business#58e33281 | cgb2
+2026-12-04 10:50 | 00news.co.kr | 진옥동 2기 신한금융, 자본시장에 꽂힌 승부수 | http://www.00news.co.kr/news/articleView.html?idxno=108619 | c30
+2026-12-04 10:48 | ddaily.co.kr | NH투자증권, 온실가스 배출량 12.5% 줄였다…기후대응 평가 2년 연속 최고 등급 | https://www.ddaily.co.kr/page/view/2026120409380697189 | c51
+2026-12-04 10:46 | newstnt.com | NH투자증권, 2026 CDP 기후변화 평가 '리더십 A' 2년 연속 획득 | https://www.newstnt.com/news/articleView.html?idxno=732325 | c13,c3,c51
+2026-12-04 10:46 | kyosu.net | 협성대 김창성 교수, 제22회 대한민국 건축의 날 대통령 표창 수상 | https://www.kyosu.net/news/articleView.html?idxno=213203 | c15
+2026-12-04 10:46 | queen.co.kr | SK하이닉스 경영진 잇단 자사주 매입…주주환원 강화에 책임경영 행보도... | http://www.queen.co.kr/news/articleView.html?idxno=467392 | c41
+2026-12-04 10:46 | news.dealsitetv.com | [금융 B-Side] [JB금융] 준법감시 인력 제자리인 이광호 체제 | https://news.dealsitetv.com/articles/179408 | c42
+2026-12-04 10:46 | dailylog.co.kr | LX판토스, '안전문화혁신대상' 우수상 수상 | http://www.dailylog.co.kr/news/articleView.html?idxno=26942 | c20
+2026-12-04 10:45 | sportsseoul.com | 김덕호 이사장 “K-푸드 글로벌 경쟁력 강화, 적극 지원” | https://www.sportsseoul.com/news/read/1654321?ref=naver | c5
+2026-12-04 10:44 | 에너지데일리 | [분석] 기후부 25조원 시대…에너지 대전환·탄소중립·K-GX 실현 본격화 | https://www.energydaily.co.kr/news/articleView.html?idxno=205814 | c1,c16,c5
+2026-12-04 10:44 | news2day.co.kr | [N2기획 : 경천섬③] 경북의 숨겨진 보물 '경천섬'…안재민 시장의 상주 대전환 | https://www.news2day.co.kr/article/20261204500151 | c7
+2026-12-04 10:44 | kmaeil.com | 군포시, '공공하수도 운영·관리 실태평가' 우수기관 선정 | https://www.kmaeil.com/news/articleView.html?idxno=660998 | c16
+2026-12-04 10:42 | 브레이크뉴스 | 푸른아시아, GHG 프로토콜 Scope 3 배출량 계산 ‘한국어 공식 번역본’공개:브레이크뉴스 | http://www.breaknews.com/1256722 | c12
+2026-12-04 10:42 | 데일리한국 | 은행·증권 경계 허무는 신한·하나금융…CEO 교차 인사로 시너지 극대화 | https://daily.hankooki.com/news/articleView.html?idxno=1432257 | c30
+2026-12-04 10:40 | thefairnews.co.kr | 전남광주 남구, 온실가스 감축 목표 전년 대비 189% 확대 | https://www.thefairnews.co.kr/news/articleView.html?idxno=96543 | c3
+2026-12-04 10:40 | 브릿지경제 | 강원 양구·고성, 2027년 농어촌기본소득 시범사업 최종 선정 | https://www.viva100.com/article/20261204500247 | c5
+2026-12-04 10:38 | 비즈니스포스트 | 캐나다 2030년 온실가스 감축목표 사실상 포기, 석유와 가스 생산 늘리... | https://www.businesspost.co.kr/BP?command=article_view&num=453690 | c3
+2026-12-04 10:38 | news.bbsi.co.kr | 제주도, 8일부터 '지방노동감독' 본격 시행…30인 미만 사업장 집중 점검 | https://news.bbsi.co.kr/news/articleView.html?idxno=4122814 | c20
+2026-12-04 10:36 | pointdaily.co.kr | 신한은행, 기후테크 R&D 전담은행 맡는다…탄소중립 산업 금융지원 | https://www.pointdaily.co.kr/news/articleView.html?idxno=328724 | c1
+2026-12-04 10:36 | 임팩트온 | 한국·일본 기업 TNFD 적용률 72%로 공동 1위…아태기업 자연 위험관리 지표 공시는 17% | https://www.impacton.net/news/articleView.html?idxno=30983 | c7,sw
+2026-12-04 10:36 | thefairnews.co.kr | [증시 오늘(4일) 주요 특징주] 전력기기·반도체 대형주 상승세 두드러져…장중 주요 업종별 특징주 흐름 | https://www.thefairnews.co.kr/news/articleView.html?idxno=96541 | c38
+2026-12-04 10:35 | 뉴스1 | 제주도, 8일부터 노동감독 직접 나선다…30인 미만 사업장 대상 | https://www.news1.kr/local/jeju/6376118 | c20,c21
+2026-12-04 10:34 | smedaily.co.kr | K-배터리 수익성 높은 ESS로 | http://www.smedaily.co.kr/news/articleView.html?idxno=367059 | c16
+2026-12-04 10:34 | kdfnews.com | 수사는 사흘 만에, 사과는 아직…이해욱 사건 강력팀 손에 [KDF 시선] | http://www.kdfnews.com/news/articleView.html?idxno=191809 | c18,c20
+2026-12-04 10:32 | 국제뉴스 | 문경시, 오미자 부산물 활용 프리미엄 계란 '오미에그' 산업화 모색 | https://www.gukjenews.com/news/articleView.html?idxno=3772203 | c5
+2026-12-04 10:32 | tokenpost.kr | 디파이 TVL 639억 달러 전주比 6.3% 감소…잉크·스카이 증가세 | https://www.tokenpost.kr/news/insights/449000 | c51
+2026-12-04 10:31 | Ecobiz Asia | EUDR: Is Europe Ready to Enforce What It Demands? | google:Ecobiz Asia#c19a03a4 | cgb1
+2026-12-04 10:30 | mtnews.net | 조달청, 내주 시설공사 99건·4,974억 원 규모 입찰 집행… ‘하안동 도시침수대응사업’ 등 발주 | https://www.mtnews.net/news/articleView.html?idxno=26743 | c15,c2
+2026-12-04 10:30 | 페로타임즈 | 세아제강·대한제강, 경총 안전문화혁신대상 '대상·우수상' 영예 | http://www.ferrotimes.com/news/articleView.html?idxno=51886 | c20
+2026-12-04 10:30 | mediajeju.com | 제주도청 공무원이 사업장 노동감독 나선다, 달라지는 건? | https://www.mediajeju.com/news/articleView.html?idxno=367705 | c20,c21
+2026-12-04 10:26 | 브레이크뉴스 | SK디스커버리, 한국ESG기준원 ESG 우수기업 '우수' 선정 | http://www.breaknews.com/1256716 | c44,c48,c49
+2026-12-04 10:26 | 서울파이낸스 | [증권브리핑] 한투증권, 주간거래에도 나스닥 최대 200호가 제공 외 | https://www.seoulfn.com/news/articleView.html?idxno=644936 | c3,c51
+2026-12-04 10:26 | e-platform.net | ﻿슈나이더 일렉트릭, '마켓 셰이퍼'로 선정…피지컬 AI 확산 기여 | http://www.e-platform.net/news/articleView.html?idxno=107603 | c16
+2026-12-04 10:26 | 핀포인트뉴스 | 석유공사, 내부감사 우수기관 4년 연속 선정 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=511135 | c42
+2026-12-04 10:26 | ikld.kr | SK오션플랜트, 국내 ESG 평가기관 2곳서 종합 A등급 | http://www.ikld.kr/news/articleView.html?idxno=345432 | c48,c49,c51
+2026-12-04 10:25 | magazine.hankyung.com | SK오션플랜트, 국내외 주요 ESG 평가서 우수 평가 | https://magazine.hankyung.com/business/article/202612049341b | c48,c49,c51
+2026-12-04 10:24 | econotelling.com | [차지혁 캡틴, 대한민국의 운명을 다시 설계하다] 국가혁신 회로도 (9) K-숟가락 ㊥…고령화는 그늘이 아니다 | http://www.econotelling.com/news/articleView.html?idxno=21809 | c30
+2026-12-04 10:23 | Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI) | Carbon Credits in Palm Oil: Mechanisms, Deforestation, and Opportunities | google:Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI)#50073582 | cgb1
+2026-12-04 10:21 | dream.kotra.or.kr | 관세·통관 규제 강화에 운임 변동성까지, 2027년 미국 물류 시장 전망 | http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245475 | c26
+2026-12-04 10:20 | 핀포인트뉴스 | 가스안전공사, 준법감시 기관대상…2년 연속 수상 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=511132 | c42
+2026-12-04 10:18 | new.dailypharm.com | 고영테크놀러지, CDP 기후변화 평가서 SME A 등급 획득 | https://new.dailypharm.com/user/news/345369?REFERER=NP | c13,c3,c51
+2026-12-04 10:18 | redian.org | SK오션플랜트, 국내외 ESG 평가서 성과…한국ESG기준원·서스틴베스트 A등급 획득 | https://www.redian.org/news/articleView.html?idxno=257768 | c48,c49,c51
+2026-12-04 10:16 | imwood.co.kr | 공간제작소, 중층 목조 모듈러 건축 실현 위한 기술적 기반 마련 | https://www.imwood.co.kr/news/articleView.html?idxno=42583 | c15
+2026-12-04 10:16 | 뷰어스 | 경량목구조 내화성능 2시간 인정…중층 목조건축 시장 확대 기대 | https://theviewers.co.kr/View.aspx?No=4343224 | c15
+2026-12-04 10:16 | newsmap.co.kr | [K-리더 MAP] 김정남의 혁신 리더십…신한은행의 더 큰 성장판 연다 | https://www.newsmap.co.kr/news/articleView.html?idxno=6278 | c30
+2026-12-04 10:16 | ikld.kr | 한국승강기안전공단, ‘내부감사’ 최우수기관·‘자랑스러운 감사인상’ 최우수상… 3년 연속 수상 | http://www.ikld.kr/news/articleView.html?idxno=345434 | c42
+2026-12-04 10:16 | newsquest.co.kr | SK오션플랜트, 국내외 ESG 평가서 종합 A등급…수자원 A- | https://www.newsquest.co.kr/news/articleView.html?idxno=306526 | c48,c49,c51
+2026-12-04 10:14 | choicenews.co.kr | NH투자증권, CDP 기후변화 대응 평가 '리더십A' 획득...녹색경영 확산 | http://www.choicenews.co.kr/news/articleView.html?idxno=173776 | c13,c3,c51
+2026-12-04 10:12 | koreareport.co.kr | [리스크 인사이드 ⑫] 이해욱 DL그룹 회장 상여금 68억…누가 어떻게 정했나 | https://www.koreareport.co.kr/news/articleView.html?idxno=55535 | c20
+2026-12-04 10:12 | 이투데이 | 더존비즈온, 안전보건경영 국제표준 신규 인증…환경경영 재인증도 획득 | https://www.etoday.co.kr/news/view/2656886 | c48,c49
+2026-12-04 10:10 | newsway.co.kr | 기관투자자 의견 반영한 삼성증권…자사주 소각으로 저평가 해소 나선다 | https://www.newsway.co.kr/news/view?ud=2026120409412030792 | c41
+2026-12-04 10:10 | RTK뉴스 | [남기두의 눈] 코스닥 첫 ESG 대상…영예만큼 무거워진 책임 | http://www.rightknow.co.kr/news/articleView.html?idxno=35520 | c25,c48
+2026-12-04 10:08 | 글로벌이코노믹 | [특징주] 삼성에스디에스, 자사주 소각·AI 사업 기대.. '강세' | https://www.g-enews.com/view.php?ud=20261204100229382844093b5d4e_1 | c41
+2026-12-04 10:08 | widedaily.com | [특징주] DS단석, EU 폐배터리 원료 수출 규제 추진에 10%대 강세…국내 전처리 설비 부각 | https://www.widedaily.com/news/articleView.html?idxno=305607 | c5
+2026-12-04 10:06 | 파이낸셜뉴스 | 농협금융, ESG 글로벌 평가서 잇단 최고등급 | https://www.fnnews.com/news/202612040936079268 | c51,c7
+2026-12-04 10:06 | YTN | 젠슨 황 3시간 청문회..."사랑하는 사이 아니었다" [뉴스퀘어10] | https://www.ytn.co.kr/_ln/0104_202612041006501924 | c18
+2026-12-04 10:06 | 뉴스1 | SK Biopharmaceuticals Named Best Corporate Governance Company, Wins Award... | https://www.news1.kr/bio/pharmaceutical-bio/6376034 | c47
+2026-12-04 10:04 | 연합인포맥스 | [기업 이모저모] 현대모비스 램프 매각 키 쥔 국민연금…2008년 '데자뷔' < 기업 이모저모 < 현장에서 < 칼럼/이슈 < 기사본문 | https://news.einfomax.co.kr/news/articleView.html?idxno=4448041 | c40
+2026-12-04 10:04 | 매일일보 | SK오션플랜트, 한국ESG기준원 3년 연속 상위등급 | https://www.m-i.kr/news/articleView.html?idxno=2027162 | c48,c49,c51
+2026-12-04 10:04 | gokorea.kr | 제주 노동감독, 30인 미만 사업장 최저임금·안전 집중 점검 | https://www.gokorea.kr/news/articleView.html?idxno=888089 | c20,c21
+2026-12-04 10:04 | jejudomin.co.kr | 제주 30인 미만 소규모 사업장 감독 본격화 | https://www.jejudomin.co.kr/news/articleView.html?idxno=403071 | c20,c21
+2026-12-04 10:04 | 뉴시스 | NH농협금융, 글로벌 ESG 평가서 쾌거…이찬우 회장 "농협 자체가 ESG" | https://www.newsis.com/view/NISX20261204_0003895628 | c51
+2026-12-04 10:02 | 글로벌이코노믹 | 밀양에 650억원 그린메탄올 공장 세운다…글로벌 선박연료 시장 진출 | https://www.g-enews.com/view.php?ud=202612040905393887d9ce08d08_1 | c15
+2026-12-04 10:00 | weeklytoday.com | [금융권 소식] 우리은행ㆍNH농협금융ㆍIBK저축은행(12.4) | http://www.weeklytoday.com/news/articleView.html?idxno=804533 | c51,c7
+2026-12-04 10:00 | 현대경제신문 | NH농협금융, ESG 경영보고서 글로벌 평가 종합 1위 | http://www.finomy.com/news/articleView.html?idxno=268910 | c51,c7
+2026-12-04 10:00 | 한스경제 | "30년 만에 돌아왔다"...현대차, 울산EV공장 준공식 개최 | http://www.hansbiz.co.kr/news/articleView.html?idxno=890253 | c15
+2026-12-04 10:00 | 데일리안 | 한국인 유전정보가 中 NGS 장비 기업으로?…미국은 中 기업 규제 강화 | https://www.dailian.co.kr/news/view/1723269/?sc=Naver | c26
+2026-12-04 10:00 | weeklytoday.com | [위클리오늘] 산업일반 소식_동아제약, 대원제약(12.4) | http://www.weeklytoday.com/news/articleView.html?idxno=804488 | c44,c48,c49
+2026-12-04 10:00 | weeklytoday.com | [위클리오늘] 산업일반 소식_SK네트웍스, SK오션플랜트(12.4) | http://www.weeklytoday.com/news/articleView.html?idxno=804525 | c48,c49,c51
+2026-12-04 09:59 | Mynewsdesk | Breadth of climate disclosures is in place among Singapore's largest companies, but there are opportunities to improve the depth of disclosures: PwC Singapore's Sustainability Counts IV | google:Mynewsdesk#a76f93ba | cgb2
+2026-12-04 09:58 | thefairnews.co.kr | 탄소중립·기후테크 연구개발(R&D) 금융 인프라 구축…신한은행, 기후에너지환경기술 자금 전담은행 협약 | https://www.thefairnews.co.kr/news/articleView.html?idxno=96525 | c1
+2026-12-04 09:57 | jibs.co.kr | 73년 만에 지방정부도 노동감독.. 제주 첫 지방노동감독관 9명 임명 | https://www.jibs.co.kr/news/articles/articlesDetail/68252?feed=na | c20
+2026-12-04 09:56 | medicaltimes.com | 고영테크놀러지 CDP 기후변화 평가서 중소기업 최고등급 | https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172331&ref=naverpc | c13,c3,c51
+2026-12-04 09:56 | 파이낸셜포스트 | NH투자증권, 2년 연속 CDP 기후변화 평가 A등급 획득 | https://www.financialpost.co.kr/news/articleView.html?idxno=304967 | c13,c3,c51
+2026-12-04 09:56 | newsian.co.kr | [초점] 횡령 경영자 복귀 막고 기관 의결권 풀고…지배주주 견제론 확산 | https://www.newsian.co.kr/news/articleView.html?idxno=102616 | c40
+2026-12-04 09:56 | 서울경제TV | 제이케이시냅스, 호주 하이칠 자연냉매 국내 독점 판매 계약 | https://www.sentv.co.kr/article/view/sentv202612040050 | c15
+2026-12-04 09:54 | lcnews.co.kr | 자본시장 대전환위원회 출범…김용범 위원장 “대주주·일반주주 1주 가치 같아야” | https://www.lcnews.co.kr/news/articleView.html?idxno=212557 | c38
+2026-12-04 09:53 | 임팩트온 | 【ESG Deal】오리카, 재생수소 생산 자금 확보·中 인궁테크놀로지, 나트륨이온 배터리 양산 투자 유치·오션 아토믹스, 해상 원전 개발 자금 조달 | google:임팩트온#e0e8326f | sw
+2026-12-04 09:50 | 파이낸셜투데이 | 고영테크놀러지, 글로벌 환경정보 공개 평가 ‘CDP’ 기후변화 부문 최고 등급 ‘SME A’ 획득 | http://www.ftoday.co.kr/news/articleView.html?idxno=371259 | c13,c3,c45,c51,c7
+2026-12-04 09:50 | 서울경제TV | 더존비즈온, 환경·안전보건 국제표준 인증…ESG 경영 강화 | https://www.sentv.co.kr/article/view/sentv202612040049 | c48,c49
+2026-12-04 09:50 | worktoday.co.kr | SK오션플랜트, 국내외 ESG 평가서 잇단 A등급 … 지속가능경영 경쟁력 입증 | http://www.worktoday.co.kr/news/articleView.html?idxno=93185 | c48,c49,c51
+2026-12-04 09:49 | 업코리아 | TYM, 부채비율 82%로 낮추고 자사주 100억원 추가 취득 결정…성장투자·주주환원 병행 | https://www.upkoreanews.kr/news/articleView.html?idxno=101535 | c41
+2026-12-04 09:48 | ziksir.com | NH농협금융, 글로벌 ESG 평가서 잇단 최고 등급…CDP 'A리스트' 첫 진입 | https://www.ziksir.com/news/articleView.html?idxno=155756 | c51,c7
+2026-12-04 09:46 | 임팩트온 | 【데일리 ESG 정책 브리핑】녹색채권 발행 확대·에너지효율 우수기업 진단의무 면제 추진 | https://www.impacton.net/news/articleView.html?idxno=30978 | c5,sw
+2026-12-04 09:46 | 한국경제 | 포스코 노사, 5개월 만에 단체교섭 마무리…"상생·화합으로 철강위기 돌파" | https://www.hankyung.com/article/202612025356i | c19
+2026-12-04 09:45 | 연합뉴스 | 제주도, 30인 미만 소규모 사업장 최저임금·안전 점검 | https://www.yna.co.kr/view/AKR20261204046900056?input=1195m | c20,c21
+2026-12-04 09:44 | 비건뉴스 | 강원 산촌생태마을, 기후변화 대응 논의…12월 7~8일 평창서 워크숍 | https://www.vegannews.co.kr/news/article.html?no=416060 | c13
+2026-12-04 09:44 | 데일리한국 | 대전 중구, '헌법친화도시 조례' 본회의 통과 환영 | https://daily.hankooki.com/news/articleView.html?idxno=1432099 | c5
+2026-12-04 09:43 | 부산일보 | SK오션플랜트, 국내외 ESG 평가서 지속가능경영 역량 입증 | https://www.busan.com/view/busan/view.php?code=2026120409424071518 | c30,c48,c49,c51
+2026-12-04 09:42 | 브릿지경제 | [특징주] 삼성에스디에스, 자사주 소각 기대에 7%↑…클라우드 성장 주목 | https://www.viva100.com/article/20261204500149 | c41
+2026-12-04 09:42 | businessplus.kr | [금융권 이모저모]토스증권, 연금저축 순입금액 1%씩 3년간 지원 外 | https://www.businessplus.kr/news/articleView.html?idxno=120942 | c3,c51,c7
+2026-12-04 09:38 | 이투데이 | 여수국가산단 내 '금호석유화학' 자회사 또 참변...안전위반 5년만에 117건 적발 | https://www.etoday.co.kr/news/view/2656851 | c20,c21
+2026-12-04 09:36 | 아시아타임즈 | 불황에도 흑자 지킨 금호석화 백종훈 대표…세계합성고무협회 'General Award' 받는다 | https://www.asiatime.co.kr/article/20261204500063 | c47
+2026-12-04 09:34 | widedaily.com | [특징주] 삼성에스디에스, 자사주 소각·AI 데이터센터 기대감에 13%대 급등…후속 상승 지속 | https://www.widedaily.com/news/articleView.html?idxno=305591 | c41
+2026-12-04 09:34 | ksilbo.co.kr | 울산시, '소규모 하수도' 우수 선정 | https://www.ksilbo.co.kr/news/articleView.html?idxno=1074379 | c16
+2026-12-04 09:32 | Bloomberg | APAC derivatives reporting: Key regulatory reporting requirements and changes | google:Bloomberg#25df7dbd | cgb2
+2026-12-04 09:32 | m-economynews.com | 한난, 동탄~평택 열수송관 준공...파주~평택 120㎞ 열공급망 완성 | https://www.m-economynews.com/news/article.html?no=73978 | c20
+2026-12-04 09:30 | tenasia.co.kr | '나혼산' 팜유 빈자리 채우더니…결국 몸무게 세자릿수 돌파, "금연으로 살쪄" | https://www.tenasia.co.kr/article/2026120487594 | c9
+2026-12-04 09:30 | thefairnews.co.kr | 농어촌 기본소득 36개 군으로 확대…전남 담양·고흥·장흥·완도, 전북 고창 등 신규 합류 | https://www.thefairnews.co.kr/news/articleView.html?idxno=96502 | c5
+2026-12-04 09:28 | ESG경제 | ESG 실무 바꾸는 AI 에이전트…탄소배출 관리부터 공시까지 '척척' | https://www.esgeconomy.com/news/articleView.html?idxno=17645 | c51,sw
+2026-12-04 09:28 | 이로운넷 | 군포시, '2026 공공하수도 운영·관리 실태평가' 우수상 영예 | https://www.eroun.net/news/articleView.html?idxno=97538 | c16
+2026-12-04 09:26 | 에너지데일리 | 가스안전공사, 사후 적발 넘어 선제적 위험관리…준법감시 역량 대외 인정 | https://www.energydaily.co.kr/news/articleView.html?idxno=205813 | c42
+2026-12-04 09:26 | 더구루 | CJ제일제당 ‘CJ셀렉타’, 브라질서 대두 당밀 에탄올로 ESG 은상 | https://www.theguru.co.kr/news/article.html?no=110617 | c5
+2026-12-04 09:26 | 문화일보 | ‘위헌·이해충돌’ 논란 이임성… ‘직원 심야소집’ 물의 이해욱[금주의 인물] | https://www.munhwa.com/article/11636197?ref=naver | c44
+2026-12-04 09:24 | ttlnews.com | NH농협금융, LACP 대상·글로벌 종합 1위 및 CDP 최고등급 선정 | http://www.ttlnews.com/news/articleView.html?idxno=3169321 | c51,c7
+2026-12-04 09:24 | newswatch.kr | [초점] '산업부 차관 출신' 효성중공업 우태희, 실적 올렸지만…노사분쟁 대응은 '글쎄'① | http://www.newswatch.kr/news/articleView.html?idxno=82223 | c32
+2026-12-04 09:23 | ddaily.co.kr | [종합] “엔비디아 이사회는 F학점”…美 여야 한목소리 질타에 젠슨 황 ‘휴대전화 압수·위증 조사’ 위기 | https://www.ddaily.co.kr/page/view/2026120409213944973 | c25
+2026-12-04 09:22 | ESG경제 | [해외브리핑] CDP, 글로벌 기업 환경정보 평가 'A등급' 18% 증가 | https://www.esgeconomy.com/news/articleView.html?idxno=17644 | c3,c51,sw
+2026-12-04 09:21 | KBS | 철도노조 순천지구, 파업 전 결의대회 | https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730037&ref=A | c19
+2026-12-04 09:20 | klnews.co.kr | LX판토스, 현장 중심 안전경영 성과 인정…안전문화혁신대상 수상 | https://www.klnews.co.kr/news/articleView.html?idxno=323879 | c20
+2026-12-04 09:20 | withinnews.co.kr | [인터뷰] 김현탁 연출, 우리가 선 빛의 뒤에는 누가 가려져 있는가…연... | http://www.withinnews.co.kr/news/view.html?section=134&category=138&item=&no=41166 | c28,c29
+2026-12-04 09:20 | 제민일보 | 엔비디아, 美 의회 수출통제 추궁에 이틀째 하락…반도체 업종 상승세와 엇갈려 | https://www.jemin.com/news/articleView.html?idxno=849802 | c42
+2026-12-04 09:18 | 헤럴드경제 | NH농협금융, CDP 기후변화 평가 첫 A등급…ESG 보고서도 세계 1위 | https://biz.heraldcorp.com/article/10958881?ref=naver | c13,c51,c7
+2026-12-04 09:18 | 내일신문 | 코이카, 아시아 개발협력 우수사업 5건 선정 | https://www.naeil.com/news/read/611137?ref=naver | c3?
+2026-12-04 09:16 | 지디넷코리아 | 기후부, 새해 예산·기금 15.8% 증가한 25조 1986억원 확정 | https://zdnet.co.kr/view/?no=20261204091601 | c5
+2026-12-04 09:14 | newsworker.co.kr | 콘진원, '기관 맞춤형 내부통제 체계 구축'... 준법감시부문 '우수상' 수상 | https://www.newsworker.co.kr/news/articleView.html?idxno=517874 | c42
+2026-12-04 09:14 | 이뉴스투데이 | 농협금융, LACP 주관 ESG 평가서 대상 선정 | http://www.enewstoday.co.kr/news/articleView.html?idxno=2500668 | c51,c7
+2026-12-04 09:14 | 데일리안 | 석유공사, '2026 한국감사인대회' 내부감사 부문 '우수 기관상·우수 감사인상' 수상 | https://www.dailian.co.kr/news/view/1723388/?sc=Naver | c42
+2026-12-04 09:13 | dream.kotra.or.kr | AI로 진화하는 제조 현장, 2026 세계 스마트제조 박람회 참관기 | http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=110&CONTENTS_NO=1&bbsGbn=245&bbsSn=245&pNttSn=245521 | c16
+2026-12-04 09:12 | 글로벌이코노믹 | 2030년 237억 달러 LNG선 시장, 발주 주기 따라 등락 | https://www.g-enews.com/view.php?ud=20261204090508331fbbec65dfb_1 | c2
+2026-12-04 09:12 | kmaeil.com | 안양시, 공직 학습동아리 활동 마무리...AI 행정 활용 방안 연구 | https://www.kmaeil.com/news/articleView.html?idxno=660979 | c16
+2026-12-04 09:12 | epnc.co.kr | 슈나이더 일렉트릭, 가트너가 인정한 피지컬 AI 선도기업 선정 | https://www.epnc.co.kr/news/articleView.html?idxno=410721 | c16
+2026-12-04 09:11 | KBC뉴스 | 석탄 더미 무너져 근로자 사망 금호티앤엘, 2018년부터 사망사고 잇따라 | https://www.ikbc.co.kr/article/view/kbc202612040012 | c20
+2026-12-04 09:11 | 뉴스핌 | 호반에 최대주주 뺏긴 조원태…'LCC 부산행'으로 산은 표심 잡나 | https://www.newspim.com/news/view/20261203000849 | c40
+2026-12-04 09:10 | jasm.co.kr | NH투자증권, 2년 연속 기후변화 대응 최고 등급 획득 | https://www.jasm.co.kr/news/view/327378/?sc=Naver | c13,c51
+2026-12-04 09:10 | safetynews.co.kr | 한수원·현대제철, 이산화탄소 포집·활용 기술 공동개발 | https://www.safetynews.co.kr/news/articleView.html?idxno=251953 | c3
+2026-12-04 09:10 | handmk.com | 신한라이프, ESG 지배구조 평가 A+ 받아 | https://www.handmk.com/news/articleView.html?idxno=45761 | c44,c48
+2026-12-04 09:09 | joseilbo.com | 우리금융, CDP 기후변화 평가 최고등급 'A' 획득 | http://www.joseilbo.com/news/news_read.php?uid=581082&class=18&grp= | c13,c51
+2026-12-04 09:08 | ESG경제 | [정책브리핑] 기후부, 한국형 녹색채권 지침서 개정...내년부터 시행 | https://www.esgeconomy.com/news/articleView.html?idxno=17643 | sw
+2026-12-04 09:08 | 이데일리 | "강원도 별장가서 개밥 주고 와" 여전한 굴욕적 갑질 | https://www.edaily.co.kr/News/Read?newsId=02050006645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c18
+2026-12-04 09:06 | cbci.co.kr | 영암군, 제3회 전남광주 ESG 시민대상 '지속가능 지역 대상' 수상 | https://www.cbci.co.kr/news/articleView.html?idxno=632916 | c5
+2026-12-04 09:06 | 미디어펜 | [미르의 글로벌 레이더]수출입은행, 중남미 핵심광물 확보에 7250억원 공동금융 추진 | https://www.mediapen.com/news/view/1142344 | c25
+2026-12-04 09:04 | ccreview.co.kr | 기후재난 시대, 환경교육은 생존 위한 권리 | https://www.ccreview.co.kr/news/articleView.html?idxno=364422 | c7
+2026-12-04 09:02 | 중앙이코노미뉴스 | 농협금융, ESG보고서 글로벌 1위…CDP 기후평가 첫 A등급 | https://www.joongangenews.com/news/articleView.html?idxno=568790 | c51,c7
+2026-12-04 09:02 | 파이낸셜투데이 | 대한항공, 역대 최대 매출로 통합 메가 캐리어 출범…글로벌 경쟁력 강화 | http://www.ftoday.co.kr/news/articleView.html?idxno=371236 | c14
+2026-12-04 09:02 | 대한경제 | [부산ㆍ경남 대학 브리핑 모음(12월4일)] 인제대, 지속가능발전 목표 17... | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031905396810943 | c15
+2026-12-04 09:02 | 대한경제 | [경남 브리핑 모음(12월4일)] 밀양시, 지방소멸대응기금 120억원 확보…... | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612032213326750953 | c15
+2026-12-04 09:02 | moneystorm.kr | DL 회장 갑질 논란, 이사회 쇄신책에도 노조 반발…경찰 수사 본격화 | https://www.moneystorm.kr/news/articleView.html?idxno=9200 | c18
+2026-12-04 09:02 | 대한경제 | [부산 브리핑 모음(12월4일)] 부산항만공사, 피지컬 AI 기반 스마트항만... | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612032033586820948 | c34
+2026-12-04 09:02 | doctorstimes.com | 일차의료의 현장, 모세혈관 역할에 주목할 때 | http://www.doctorstimes.com/news/articleView.html?idxno=241397 | c34
+2026-12-04 09:01 | 전자신문 | 제주 브랭섬홀 아시아 “초등부터 고등까지 단계별 STEM 교육으로 미래... | https://www.etnews.com/20261202000510 | c5
+2026-12-04 09:01 | 이데일리 | 제주 국제학교 브랭섬홀 아시아, 코딩과 로보틱스 연계한 STEM 교육 운영 | https://www.edaily.co.kr/News/Read?newsId=02017206645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c5
+2026-12-04 09:01 | 지디넷코리아 | 한 시간 넘게 말한 머스크…스페이스X 합병엔 침묵 | https://zdnet.co.kr/view/?no=20261204085458 | c44
+2026-12-04 09:00 | epnc.co.kr | 현대차, 울산EV공장 준공…GV90 시작으로 전동화 생산체계 구축 | https://www.epnc.co.kr/news/articleView.html?idxno=410717 | c15
+2026-12-04 09:00 | 연합뉴스 | [글로벌 코리안] 2년만의 리턴매치서 승리…美조지아주 하원의원 미셸강 | https://www.yna.co.kr/view/AKR20261204001100371?input=1195m | c34
+2026-12-04 08:59 | 뉴스핌 | 동부건설, 국립완도난대수목원 착공…2031년 개원 목표 | https://www.newspim.com/news/view/20261204000134 | c15
+2026-12-04 08:58 | ikld.kr | 환경산업기술원, 그린워싱 피해예방…공정위 단체표창 수상 | http://www.ikld.kr/news/articleView.html?idxno=345416 | c12
+2026-12-04 08:58 | 브릿지경제 | 수질을 지키는 일상, 용인 ‘공공 폐수처리시설 운영' 2년 연속 최우수 | https://www.viva100.com/article/20261204500024 | c16
+2026-12-04 08:58 | 신아일보 | 홍천군, 청소년 고용 우수 사업장 3곳 선정 | https://www.shinailbo.co.kr/news/articleView.html?idxno=5091258 | c32
+2026-12-04 08:57 | starnewskorea.com | 2조 6천억 원 투입·SDF 적용… GV90 양산 시작한 울산 EV 전용공장 준공 | https://www.starnewskorea.com/business-life/2026/12/04/2026120408554343106 | c15
+2026-12-04 08:56 | smarttoday.co.kr | 내부통제 다시 설계한 콘진원…준법감시부문 우수상 | https://www.smarttoday.co.kr/ko-kr/articles/114321 | c42
+2026-12-04 08:56 | newsprime.co.kr | 손훈모 순천시장 큰딸 서울대 로스쿨 합격…"자랑스럽고 감사하다" | http://www.newsprime.co.kr/news/article.html?no=757777 | c7
+2026-12-04 08:56 | headlinejeju.co.kr | 2025년 12월10일 선포 '제주평화인권헌장' 전문 | https://www.headlinejeju.co.kr/news/articleView.html?idxno=603251 | c27?
+2026-12-04 08:54 | thefairnews.co.kr | 글로벌 기후위기 대응 역량·정보 투명성 입증…NH투자증권, CDP 평가 2년 연속 최고 등급 | https://www.thefairnews.co.kr/news/articleView.html?idxno=96495 | c3,c51
+2026-12-04 08:54 | lkp.news | 포스코 노사, 파업 진통 끝 2026년 임단협 최종 타결…수익성 개선 과제... | http://www.lkp.news/news/articleView.html?idxno=86768 | c19
+2026-12-04 08:50 | sidae.com | 네팔, 대홍수 실종자 3915명 사망 인정…한국인 9명 포함 | https://www.sidae.com/article/2026120408475746389 | c23
+2026-12-04 08:50 | 뉴스톱 | 키스톤PE, 아시아경제 최대주주 도약…지분 42% 돌파 | https://www.newstopkorea.com/ko-kr/articles/49511 | c38
+2026-12-04 08:49 | 녹색경제신문 | 삼성생명, 금융배출량 관리체계 정비…석탄 보유채권 단계적 축소 | https://www.greened.kr/news/articleView.html?idxno=356409 | c3,c46
+2026-12-04 08:49 | ddaily.co.kr | 젠슨 황 청문회 여진…백악관·의회 충돌에 엔비디아 신용등급·회계 리스크 산적 | https://www.ddaily.co.kr/page/view/2026120408483140813 | c25
+2026-12-04 08:48 | kado.net | [김명섭 교수의 커피이야기 시즌Ⅱ] 60. 에티오피아, 카파 커피 ⑨ | https://www.kado.net/news/articleView.html?idxno=2089221 | c7
+2026-12-04 08:48 | kfenews.co.kr | [기획] 이지스자산운용, 경쟁사 적자 속 흑자 선방 | https://www.kfenews.co.kr/news/articleView.html?idxno=669219 | c15
+2026-12-04 08:46 | 뉴시스 | NH證, CDP 기후변화 대응 평가 2년 연속 최고 등급 | https://www.newsis.com/view/NISX20261204_0003895416 | c13,c51
+2026-12-04 08:46 | fortunekorea.co.kr | 중국에 남아도 떠나도 손해…진퇴양난 美 기업들 | https://www.fortunekorea.co.kr/news/articleView.html?idxno=54986 | c26
+2026-12-04 08:44 | 글로벌이코노믹 | NH농협금융, 글로벌 ESG 최고 등급…'美 커뮤니케이션 연맹' 대상 | https://www.g-enews.com/view.php?ud=202612040820532074bb91c46fcd_1 | c51,c7
+2026-12-04 08:44 | pointe.co.kr | NH농협금융, 미 LACP '스포트라이트 어워즈' 대상·글로벌 종합 1위 석권 | https://www.pointe.co.kr/news/articleView.html?idxno=88867 | c51,c7
+2026-12-04 08:42 | 딜사이트 | [지배구조 분석] 미래에셋 IB 독립사업부 구상, 1년 만에 접었다 | https://dealsite.co.kr/articles/174013 | c35
+2026-12-04 08:41 | 이데일리 | 제이케이시냅스, 냉동·공조용 '자연냉매' 국내 독점 공급…전력 최대 54% 절감 | https://www.edaily.co.kr/News/Read?newsId=01968006645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c15
+2026-12-04 08:40 | 파이낸셜투데이 | GS칼텍스, 정유로 벌고 SAF로 미래 연다…지역 상생도 20년 | http://www.ftoday.co.kr/news/articleView.html?idxno=371170 | c14,c3,c5
+2026-12-04 08:39 | SBS Biz | [기업이슈] 방산주, 연말 수주확대 기대감에 강세 | https://biz.sbs.co.kr/article_hub/20000350794?division=NAVER | c16
+2026-12-04 08:36 | 연합인포맥스 | 韓 선대 가치 세계 7위로 두 계단 상승…中 조선 독주 속 '고부가'로 버텼다 | https://news.einfomax.co.kr/news/articleView.html?idxno=4448013 | c2
+2026-12-04 08:36 | jeonmae.co.kr | SH, 환경정보공개 우수기업 선정…기후에너지환경부장관상 수상 | https://www.jeonmae.co.kr/news/articleView.html?idxno=1319014 | c7
+2026-12-04 08:35 | ddaily.co.kr | “고객의 고객까지 뚫렸다”…엔비디아, 칩 위치 추적 기술로 우회 반입 막을까 | https://www.ddaily.co.kr/page/view/2026120408334227838 | c25
+2026-12-04 08:31 | YTN | 젠슨 황, 첨단칩 우회 유출 인정...휴대전화도 맡겼다? [뉴스UP] | https://www.ytn.co.kr/_ln/0104_202612040831281492 | c18
+2026-12-04 08:30 | 이투데이 | 제이케이시냅스, 호주 하이칠 자연냉매 국내 독점판매…연말 공급 본격화 | https://www.etoday.co.kr/news/view/2656779 | c15
+2026-12-04 08:24 | the-biz.co.kr | LG화학, '환경안전 Partner's Day' 첫 개최… 협력사와 상생 | http://www.the-biz.co.kr/news/articleView.html?idxno=732769 | c20
+2026-12-04 08:24 | ddaily.co.kr | 젠슨 황 엔비디아 CEO, 美 상원 청문회서 AI 칩 대중 밀반입 가능성 인정 | https://www.ddaily.co.kr/page/view/2026120408232102964 | c25
+2026-12-04 08:20 | newsquest.co.kr | [박정식의 국내 주식시황] 美 반도체 반등에 코스피 5500선 돌파…다음 목표는 5870선 | https://www.newsquest.co.kr/news/articleView.html?idxno=306500 | c16
+2026-12-04 08:18 | 핀포인트뉴스 | WS, 데이터센터 전력 용량 750㎿ 추가 확보…국내 전력기기주 어디까지 수혜? | https://www.pinpointnews.co.kr/news/articleView.html?idxno=511058 | c16
+2026-12-04 08:18 | paxetv.com | [리포트] 겹겹이 쌓이는 건설 제재…건설업계, ‘차등 제재·공사비 현실화’ 한목소리 | http://www.paxetv.com/news/articleView.html?idxno=288632 | c20
+2026-12-04 08:18 | 포쓰저널 | 스페이스X·테슬라 '머스크 제국' 통합 가시권 | http://www.4th.kr/news/articleView.html?idxno=2123397 | c44
+2026-12-04 08:16 | 더 투데이 | 진옥동의 선택은 호남 출신 김정남···이재명 정권 눈치만 '살살' | https://www.the-today.com/news/articleView.html?idxno=94534 | c44
+2026-12-04 08:13 | 아시아경제 | 콘진원, 기관대상 준법감시 부문 우수상 | https://view.asiae.co.kr/article/2026120408133374961 | c42
+2026-12-04 08:13 | 이데일리 | 트럼프 10% 글로벌 관세 환급 집단소송…310억달러 규모 | https://www.edaily.co.kr/News/Read?newsId=01892566645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c26
+2026-12-04 08:12 | 더벨 | [더벨][CFO 인사 코드] LG전자, 이노텍 CFO가 등용문…지배구조·사업 고려 | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612011147291160106862 | c35
+2026-12-04 08:06 | kwangju.co.kr | 현장 따로, 정책 따로…부실 조사가 부실 정책 낳았다 | http://www.kwangju.co.kr/article.php?aid=1796338800806019006 | c26?,c27
+2026-12-04 08:02 | 딜사이트 | 티이엠씨씨엔에스, 자사주 10.6%로 늘었지만…주주환원 '안갯속' | https://dealsite.co.kr/articles/173883 | c41
+2026-12-04 08:02 | 청년일보 | 샴푸 값 인상도 "무용지물"…아모레퍼시픽, 헤어앤뷰티 부문 영업이익 "반토막" | https://www.youthdaily.co.kr/news/article.html?no=230725 | c9
+2026-12-04 08:02 | ziksir.com | [이슈 직썰] 젠슨 황, AI칩 대중 밀반입 첫 시인…미 의회, 초당적 압박 | https://www.ziksir.com/news/articleView.html?idxno=155746 | c25
+2026-12-04 08:02 | 파이낸셜투데이 | '187만 직선제·외부 감사' 코앞…본회의 표류하는 농협법, 연말 셈법은 | http://www.ftoday.co.kr/news/articleView.html?idxno=371233 | c37?,c42
+2026-12-04 08:01 | 이코노미스트 | 윤호영 6연임·최우형 두 번째 연임하나…재신임 가를 변수는? | https://economist.co.kr/article/view/ecn202612010053 | c44
+2026-12-04 08:00 | datasom.co.kr | [분석] 중국에 안방 내주나 ··· 골든타임 놓친 K전기차 | https://www.datasom.co.kr/news/articleView.html?idxno=211122 | c16
+2026-12-04 07:58 | 이데일리 | 트럼프 "워시가 전화했다"…금리인상 앞두고 "내려라" | https://www.edaily.co.kr/News/Read?newsId=01823686645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | c44
+2026-12-04 07:56 | startuptoday.co.kr | "품질·친환경 다 잡았다" KCC·실리콘·글라스·신한벽지, KS-QEI 11관왕 ... | https://www.startuptoday.co.kr/news/articleView.html?idxno=820953 | c15
+2026-12-04 07:56 | KPI뉴스 | 화성시, 특례시 최초 획득 국제표준 안전경영시스템 현장 실효성 입증 | https://www.kpinews.kr/newsView/1065564421584484 | c20
+2026-12-04 07:52 | 메트로신문 | 고양시, 사회연대경제박람회 성료…45개 포럼·6개국 국제교류 | http://www.metroseoul.co.kr/article/20261203500411 | c5
+2026-12-04 07:48 | tournews21.com | 용인시특레시, 공공폐수처리시설 운영관리 3년 연속 수상…환경행정 성과 입증 | https://www.tournews21.com/news/articleView.html?idxno=149859 | c16
+2026-12-04 07:48 | tournews21.com | 신창열 원장, 축제·행사 안전관리 전문서 펴낸다 | https://www.tournews21.com/news/articleView.html?idxno=149856 | c20
+2026-12-04 07:45 | imaeil.com | "올해 초까지 앨리스와 성관계" 사생활까지 낱낱이 답한 젠슨 황의 굴욕 | https://www.imaeil.com/page/view/2026120407443022457 | c25
+2026-12-04 07:40 | newsroad.co.kr | “독립이사·감사위 중심 지배구조 인정”…동아제약, KCGS 우수기업에 선정 | http://www.newsroad.co.kr/news/articleView.html?idxno=68920 | c44,c48,c49
+2026-12-04 07:39 | yonhapnewstv.co.kr | 젠슨 황, 엔비디아칩 중국 밀반입 인정…의혹 대부분은 부인 | http://www.yonhapnewstv.co.kr/news/MYH20261204073827IhA | c25
+2026-12-04 07:36 | newsverse.kr | [단독] 삼성전자 美 자회사 하만, 글로벌 ESG 평가 상위 5%...에코바디스 '골드' 획득 | https://www.newsverse.kr/news/articleView.html?idxno=12124 | c25
+2026-12-04 06:16 | EY | EY Scout: Insights on International Accounting / EY - Switzerland | google:EY#4b059a2b | cgb2
+2026-12-04 06:06 | AgriBusiness Global | Building a Winning Strategy for Asia’s Crop Protection and Biological Markets | google:AgriBusiness Global#f9207eb0 | cgb1
+2026-12-04 05:06 | ESG Today | SEC Says Investment Advisers Not Required to Vote Proxies if Clients Agree | google:ESG Today#a7389bd1 | cgb2
+2026-12-04 05:00 | 이투데이 | 790조원의 허점… 감사원, 금융위 들여다본다 [기후금융의 빈칸] | https://www.etoday.co.kr/news/view/2655027 | c3?
+2026-12-04 04:20 | Il Sole 24 ORE | The Green Deal is stalling, with bills being blocked or withdrawn and regulations being relaxed | google:Il Sole 24 ORE#cdbe4592 | cgb2
+2026-12-04 02:16 | InfotechLead | Top Enterprise ESG Reporting Software Platforms in 2027: AI, Compliance and Sustainability Disclosures | google:InfotechLead#d86d18b5 | cgb2
+2026-12-04 00:12 | The Eastleigh Voice | Bard Santner secures full share allocation for Zimbabweans in Sh260 billion Dangote refinery IPO | google:The Eastleigh Voice#afc98e49 | cgb2

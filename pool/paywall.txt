@@ -1,14 +1,9 @@
 # 임팩트온 유료(구독자 전용) 기사 제외 결과 — 수집기가 자동으로 만든다(루틴은 읽지 않고 /check 가 읽는다)
-collected: 2026-12-04 07:30 KST
+collected: 2026-12-07 07:30 KST
 mode: on
 status: ok
-checked: 21 (유료 5 · 무료 16 · 판정불가 0)
-excluded: 5건 (세트별 a 0 · b 5 · c 5 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
-reasons: free 16, paid 5
+checked: 0 (유료 0 · 무료 0 · 판정불가 0 · 시간/상한으로 확인 못 함 7)
+excluded: 0건 (세트별 a 0 · b 0 · c 0 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
+reasons: 시간 초과 2
 
 # 제외한 기사(매체 | 제목 | 주소 | 세트)
-임팩트온 | 베올리아 CEO "AI 시대, 물은 석유만큼 중요해졌다"…반도체·데이터센터 수처리 시장 공략 | https://www.impacton.net/news/articleView.html?idxno=30969 | bc
-임팩트온 | CDP A리스트에 한국 기업 55곳…기후변화 A등급 받으려면 스코프3 70% 검증해야 | https://www.impacton.net/news/articleView.html?idxno=30957 | bc
-임팩트온 | EU ESPR 첫 공시 분석…미판매 재고, 폐기 사유부터 처리경로까지 입증해야 | https://www.impacton.net/news/articleView.html?idxno=30971 | bc
-임팩트온 | 탄소 크레딧도 토큰화 시대…홍콩거래소, 블록체인 기반 거래 결제 실증 | https://www.impacton.net/news/articleView.html?idxno=30959 | bc
-임팩트온 | 【ESG Deal】라이온볼트, 흑연 대체 배터리 자금 조달·액티브 서피시스, 초경량 태양광 모듈 투자 유치·서모스피어, 건물 에너지 자동제어에 투자유치 | https://www.impacton.net/news/articleView.html?idxno=30952 | bc
