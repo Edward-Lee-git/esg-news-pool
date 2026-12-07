@@ -1,9 +1,14 @@
 # 임팩트온 유료(구독자 전용) 기사 제외 결과 — 수집기가 자동으로 만든다(루틴은 읽지 않고 /check 가 읽는다)
-collected: 2026-12-07 07:30 KST
+collected: 2026-12-08 07:30 KST
 mode: on
 status: ok
-checked: 0 (유료 0 · 무료 0 · 판정불가 0 · 시간/상한으로 확인 못 함 7)
-excluded: 0건 (세트별 a 0 · b 0 · c 0 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
-reasons: 시간 초과 2
+checked: 15 (유료 5 · 무료 10 · 판정불가 0)
+excluded: 5건 (세트별 a 0 · b 5 · c 5 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
+reasons: free 10, paid 5
 
 # 제외한 기사(매체 | 제목 | 주소 | 세트)
+임팩트온 | 재생에너지·석유·가스업계 모두 환영한 美 인허가 개혁법…무엇이 달라지나 | https://www.impacton.net/news/articleView.html?idxno=31007 | bc
+임팩트온 | 美도 해운업계 요구에 입장 변화…IMO 탄소규제, 2030년으로 늦춰질 전망? | https://www.impacton.net/news/articleView.html?idxno=31005 | bc
+임팩트온 | 美 데이터센터 소음에 고객사 MS까지 피소…22조원대 AI 공급계약도 일정 차질 | https://www.impacton.net/news/articleView.html?idxno=31003 | bc
+임팩트온 | FSC, 독자 산림 탄소크레딧 인증 추진…산불·벌목 위험 높을수록 판매 가능 물량 감소 | https://www.impacton.net/news/articleView.html?idxno=31000 | bc
+임팩트온 | 【ESG Deal】판탈라사, 해상 AI 데이터센터 투자 조달·테라웨이브, 레이저 지열 굴착기술 투자 유치·노르덱스·RWE, 재활용 풍력 블레이드 개발 | https://www.impacton.net/news/articleView.html?idxno=30996 | bc
