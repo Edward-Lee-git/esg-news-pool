@@ -1,15 +1,14 @@
 # 임팩트온 유료(구독자 전용) 기사 제외 결과 — 수집기가 자동으로 만든다(루틴은 읽지 않고 /check 가 읽는다)
-collected: 2026-12-09 07:30 KST
+collected: 2026-12-10 07:30 KST
 mode: on
 status: ok
-checked: 18 (유료 6 · 무료 12 · 판정불가 0)
-excluded: 6건 (세트별 a 0 · b 6 · c 6 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
-reasons: free 12, paid 6
+checked: 14 (유료 5 · 무료 9 · 판정불가 0)
+excluded: 5건 (세트별 a 0 · b 5 · c 5 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
+reasons: free 9, paid 5
 
 # 제외한 기사(매체 | 제목 | 주소 | 세트)
-임팩트온 | 린데·BASF·다우 등 글로벌 화학기업 6곳 분석… ‘스코프4’ 산정 기준 도마 위 | https://www.impacton.net/news/articleView.html?idxno=31026 | bc
-임팩트온 | 중국 해상풍력 50GW 돌파…2030년까지 138조원 투자 유도, 심해로 진출 | https://www.impacton.net/news/articleView.html?idxno=31019 | bc
-임팩트온 | 앤트로픽, ESG 고위험에도 나스닥100·러셀 잇단 편입…연기금·운용사의 대응은 | https://www.impacton.net/news/articleView.html?idxno=31023 | bc
-임팩트온 | 재생에너지 100% 달성한 아마존, 과학기반 전력 탄소집약도 방법론 공개 | https://www.impacton.net/news/articleView.html?idxno=31011 | bc
-임팩트온 | 네슬레·번지, EUDR 시행 앞두고 제유소 추적률 100% 팜유 공급사 거래 중단 | https://www.impacton.net/news/articleView.html?idxno=31015 | bc
-임팩트온 | 【ESG Deal】일렉트로제노스, 저비용 수전해 설비 상용화·마이사, 가상발전소 사업 확대·퓨전원, 폐타이어 재활용 시설 구축 | https://www.impacton.net/news/articleView.html?idxno=31013 | bc
+임팩트온 | 일본은 2조원대 수소 사업 철수, 한국은 암모니아 혼소 제외…청정수소 사업의 달라진 투자 조건 | https://www.impacton.net/news/articleView.html?idxno=31046 | bc
+임팩트온 | 스미토모화학·도레이 등 日 기업 23곳, 자율주행차에 재생디젤 도입…연료 증서 거래 추진 | https://www.impacton.net/news/articleView.html?idxno=31043 | bc
+임팩트온 | ESG 공시 2년 먼저 해본 유럽 기업들…“데이터 책임자 정하는 게 악몽이었다” | https://www.impacton.net/news/articleView.html?idxno=31035 | bc
+임팩트온 | 【ESG Deal】체인크래프트, 친환경 화학원료 생산 투자유치·어스엔, 산업폐열 저장 기술 상용화·포테닉스, 바이오메탄 생산효율 개선 자금 조달 | https://www.impacton.net/news/articleView.html?idxno=31036 | bc
+임팩트온 | HSBC·맥킨지는 감축재원으로 쓰는 내부탄소가격제…국내 기업 99곳 분석해보니 | https://www.impacton.net/news/articleView.html?idxno=31034 | bc
