@@ -1,121 +1,210 @@
-# collected: 2026-12-10 07:30 KST
-# window: 2026-12-09 00:00 ~ 2026-12-10 07:30 KST
-# part 1 of 1, lines: 115
+# collected: 2026-12-11 07:30 KST
+# window: 2026-12-10 00:00 ~ 2026-12-11 07:30 KST
+# part 1 of 1, lines: 204
 # format: date | media | title | url | tags
 # note: 직전 날짜 정기 수집본에 이미 실린 기사는 이 목록에서 제외되어 있음
 
-2026-12-10 07:00 | 서울경제 | 삼성에피스, 유럽서 임랄디 고용량 추가 확대…K바이오시밀러 ‘처방 확장’ 경쟁 | https://www.sedaily.com/article/20124677?ref=naver | ax3
-2026-12-10 06:18 | 더투데이 | [투데이온] 베트남 붕앙 LNG기지 EPC 6파전…삼성물산·포스코이앤씨 vs 중국 4개 진영 | https://www.the-today.com/news/articleView.html?idxno=94864 | a1
-2026-12-10 06:15 | Tri-State Alert | MD Governor Announces New Maryland Department of Economic Growth | google:Tri-State Alert#266caa38 | aen3
-2026-12-10 06:07 | Seoul Economic Daily | Prosecutors Again Seek Death Penalty for Motel Serial Killer Kim So-young | google:Seoul Economic Daily#2d8d7547 | aen2
-2026-12-10 05:25 | Big News Network.com | Maryland Lt Governor Aruna Miller to lead international investment and trade mission to India from Dec 13-18 | google:Big News Network.com#eb5d3bd5 | aen3
-2026-12-10 03:50 | 글로벌이코노믹 | 포스코이앤씨·삼성물산, 베트남 LNG 터미널 입찰 참전 | https://www.g-enews.com/view.php?ud=2026120923231595608c1ed9d56c_1 | a1
-2026-12-10 02:28 | 비건뉴스 | 삼성물산 외국인 175.7억원 팔 때 기관은 115.7억원 매수 | https://www.vegannews.co.kr/news/article.html?no=419429 | a1
-2026-12-10 00:26 | cbci.co.kr | 코스피 1.27% 하락 5,260…삼성바이오로직스 4.5% 상승·SK스퀘어 4.6% 하락 | https://www.cbci.co.kr/news/articleView.html?idxno=634887 | a7,ax2
-2026-12-10 00:01 | Seoul Economic Daily | Samsung's Record 19 Trillion Won Deal Must Build Growth Beyond Chips | google:Seoul Economic Daily#3ad579cb | aen3
-2026-12-09 23:02 | Yahoo Finance | Zydus and Polpharma Biologics sign exclusive license, supply and commercialization agreement for proposed guselkumab biosimilar in the US and Canada | google:Yahoo Finance#472edb35 | aen4
-2026-12-09 21:30 | econonews.co.kr | 코스피, 1%대 낙폭에 5300선 밑으로...삼성바이오로직스, LG에너지솔루션 등 상승 | http://www.econonews.co.kr/news/articleView.html?idxno=448421 | a7,ax2
-2026-12-09 21:10 | ad-hoc-news.de | KOSPI Closes 1.27% Lower at 5,260.88 as Chips Slide Ahead of Fed | google:ad-hoc-news.de#041667ad | aen3
-2026-12-09 20:47 | openPR.com | Biological API Drug Manufacturing Market to Reach USD 136.9 | google:openPR.com#8314bbe5 | aen3
-2026-12-09 20:44 | Dealroom | Mérieux takes stake in European biologics maker 3PBIOVIAN | google:Dealroom#1a80184e | aen3
-2026-12-09 20:13 | SabangMeraukeNEWS | Pemkab Kuansing Perjuangkan Pengembalian Hak Kelola Tanah Ulayat dari Penguasaan Satgas PKH | google:SabangMeraukeNEWS#896d6763 | aid9
-2026-12-09 19:51 | oEnergetice.cz | South Korean nuclear companies join forces over Czech Dukovany project as Havlíček heads to Seoul | google:oEnergetice.cz#7f86a3f3 | aen1
-2026-12-09 19:28 | METRORIAU.COM | PT Gandaerah Hendana Laksanakan Budidaya Ikan Keramba Apung Jadi Peluang Ekonomi Baru Masyarakat | google:METRORIAU.COM#d229b94c | aid1
-2026-12-09 19:22 | insidevina.com | [베트남發] 포스코이앤씨·삼성물산 vs 시노펙·파워차이나…1.2조원 베트남 LNG기지 수주전 | https://www.insidevina.com/news/articleView.html?idxno=44710 | a1
-2026-12-09 19:15 | Riau Online | Banjir Sungai Kampar Bawa Berkah, Warga Sungai Ara Panen Ikan di Kebun Sawit | google:Riau Online#4b2ca6b0 | aid6
-2026-12-09 18:45 | Theinvestor | Chinese, S Korean firms vie for $922 mln LNG terminal package in central Vietnam | google:Theinvestor#6c45b5eb | aen1
-2026-12-09 18:32 | Chosunbiz | Kim Kap-yu receives civil merit medal for representing Korea in disputes | google:Chosunbiz#ef48632b | aen1,aen2
-2026-12-09 18:24 | 비즈니스포스트 | 삼성물산 패션부문 에잇세컨즈 연말 행사, 겨울 신상품 최대 50% 할인 | https://www.businesspost.co.kr/BP?command=article_view&num=454040 | a1,a5
-2026-12-09 18:20 | MLQ.ai | Tokyo Electron sinks 8% as Asian stocks close lower before the Fed | google:MLQ.ai#2a55e6c6 | aen3
-2026-12-09 18:19 | Seoul Economic Daily | Regulator Refers Ex-CEO of Sunshine Food to Serious Crimes Investigation Agency Over Sham Share Sale | google:Seoul Economic Daily#59dbee66 | aen2
-2026-12-09 18:16 | 매일경제 | ‘론스타 배상판정 취소 공로’…김갑유 피터앤김 대표 국민포장 | https://www.mk.co.kr/article/12230263 | a1
-2026-12-09 17:54 | Seoul Economic Daily | 377 Firms' Combined Security Spending Falls Short of Samsung Alone | google:Seoul Economic Daily#af0d956c | aen1
-2026-12-09 17:52 | 뉴스웍스 | KOSPI retreats to 5,200 ahead of the U.S. FOMC…Foreigners and institutions sell together | google:뉴스웍스#010f3c89 | aen3
-2026-12-09 17:52 | 삼성물산 뉴스룸 | Fashion Meets Music in BEAKER’s “Somewhere Warm” Holiday Campaign | google:삼성물산 뉴스룸#628865f5 | aen1
-2026-12-09 17:24 | sisajournal-e.com | 삼성바이오로직스, 잦은 품질 수장 교체···글로벌 품질관리 역량 시험대 | https://www.sisajournal-e.com/news/articleView.html?idxno=425682 | a7,ax2
-2026-12-09 17:12 | 뉴스락 | 삼성물산, 공사비 1조2600억 반포미도1차 재건축 수주 청신호 | http://www.newslock.co.kr/news/articleView.html?idxno=142170 | a1
-2026-12-09 16:57 | Korea Biomedical Review | Organon Korea to launch latex-free Orgalutran syringe for fertility treatment | google:Korea Biomedical Review#3dd59048 | aen4
-2026-12-09 16:56 | 핀포인트뉴스 | KT&G 3600억 자사주 소각…SK·삼성물산·금융주도 주주환원 경쟁 '후끈' < 증권·IB < 금융·증권 < 기사본문 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=512666 | a1
-2026-12-09 16:53 | Riau Pos | Banjir Landa 8 Kabupaten/Kota di Riau, 5.826 KK Terdampak | google:Riau Pos#3f308e00 | aid6
-2026-12-09 16:50 | 핀포인트뉴스 | PBR 0.8배 미만 기업 겨냥… SK·삼성물산 주주환원 확대 기대 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=512659 | a1
-2026-12-09 16:42 | Kotak Neo | South Korea Stock Market Today: KOSPI Falls as Samsung Electronics and SK Hynix Shares Decline Ahead of US Fed Rate Decision | google:Kotak Neo#69928b3e | aen3
-2026-12-09 16:31 | The Korea Times | Korean stocks slide 1.2% on Fed caution, AI jitters | google:The Korea Times#e3010575 | aen3
-2026-12-09 16:14 | 파이낸셜뉴스 | Ahead of U.S. Interest Rate Decision, Foreign Investors Sell 1 Trillion Won; KOSPI Retreats to 5,260 [fn Market Close] | google:파이낸셜뉴스#bcc6e1b7 | aen3
-2026-12-09 16:14 | 아시아경제 | KOSPI Retreats to 5,260 as AI Investment Sentiment Weakens and FOMC Caution Grows; KOSDAQ Also Falls | google:아시아경제#aa6bcc17 | aen1
-2026-12-09 16:13 | 머니투데이 | KOSPI falls over 1% as foreign and institutional investors sell, Samsung and SK hynix drop 2 to 3% | google:머니투데이#10c06d75 | aen1,aen3
-2026-12-09 16:12 | 뉴스1 | KOSPI Falls 1.27% on FOMC Caution and Semiconductor Weakness, Trading Value Hits Yearly Low | google:뉴스1#c90c49ad | aen3
-2026-12-09 16:02 | 핀포인트뉴스 | [거래소 외국인] SK스퀘어·LS ELECTRIC 사고 SK하이닉스 대거 팔았다 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=512611 | a1,a7,ax2
-2026-12-09 15:56 | 매일경제 | KOSPI Gives Up 5,300 Mark Amid 'Super Thursday' Jitters; Samsung Electronics and SK hynix Weaken | google:매일경제#459e2e79 | aen3
-2026-12-09 15:38 | Business Recorder | South Korea shares decline ahead of FOMC; won gains | google:Business Recorder#5e031bbb | aen3
-2026-12-09 15:26 | BigGo Finance | South Korea's KOSPI Retreats to 5,260 Ahead of 'Super Thursday'; Trading Value Hits Year's Low | google:BigGo Finance#9199368d | aen3
-2026-12-09 15:26 | SR타임스 | LF·삼성물산 패션, 한정판 컬렉션부터 겨울 할인·전시까지 | http://www.srtimes.kr/news/articleView.html?idxno=219884 | a1
-2026-12-09 15:02 | 뉴시스 | 반포에 또 '래미안' 깃발…미도1차 현설 삼성물산만 참석 | https://www.newsis.com/view/NISX20261209_0003901860 | a1
-2026-12-09 14:51 | 뉴스1 | Foreign and Institutional Investors Sell 1.2 Trillion KRW, KOSPI Losses Widen Around 5,250 | google:뉴스1#e415035a | aen3
-2026-12-09 14:34 | Korea Biomedical Review | Daewoong secures licensing option for US biotech Qymune’s bispecific cancer drug | google:Korea Biomedical Review#3f2881e6 | aen4
-2026-12-09 14:34 | newstomato.com | (인터뷰)김종필 삼성카드 초대 노조위원장 "소액주주·노동자 공정한 성과 배분" | http://www.newstomato.com/ReadNews.aspx?no=1323548&inflow=N | a1?
-2026-12-09 14:05 | 파이낸셜뉴스 | Foreign Investors and Institutions Sell More Than 1 Trillion Won... KOSPI Fluctuates Around 5,270 [Financial News Afternoon Market] | google:파이낸셜뉴스#78542e1a | aen3
-2026-12-09 14:01 | 인사이트코리아 | Lee Seok-koo Takes Charge of Shinsegae’s New Management Framework as Duty-Free Risks Mount | google:인사이트코리아#5f4b5036 | aen2
-2026-12-09 13:46 | 포쓰저널 | 현대건설·삼성물산, 해외 원전 발굴·실증부터 참여한다 | http://www.4th.kr/news/articleView.html?idxno=2123796 | a1
-2026-12-09 13:44 | 신아일보 | 삼성물산 에잇세컨즈,'슈퍼세일'로 겨울 스타일링 제안 | https://www.shinailbo.co.kr/news/articleView.html?idxno=5093104 | a1
-2026-12-09 13:44 | 잡포스트 | 삼성바이오로직스 142만7,000원…5공장·미국 록빌 매출 반영 | https://www.job-post.co.kr/news/articleView.html?idxno=244103 | a7,ax2
-2026-12-09 13:40 | kompas1net | AMA RIAU DESAK KEJAGUNG RI DAN KLH/BPLH TURUN TANGAN!Usut PT Bumi Sawit Perkasa di Kampar dan PT Surya Intisari Raya di Pekanbaru | google:kompas1net#343d0eb6 | aid9
-2026-12-09 13:31 | ANTARA News | ATLATL Names InnoTar Therapeutics Grand Prize Winner of Samsung Bioepis Innovation Prize C-Lab Outside | google:ANTARA News#bacdb629 | aen4
-2026-12-09 13:18 | 핀포인트뉴스 | [핀포인트 줌인] 5년 연속 2조원 눈앞…삼성물산 패션의 저력 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=512461 | a1
-2026-12-09 13:15 | The Economic Times | South Korean shares fall ahead of Fed rate decision; Samsung, SK Hynix decline | google:The Economic Times#a3aeb293 | aen3
-2026-12-09 13:10 | 신아일보 | 인력난·원가 부담 커진 급식업계…삼성웰스토리, 운영 해법 제시 | https://www.shinailbo.co.kr/news/articleView.html?idxno=5092760 | a12,ax6
-2026-12-09 12:52 | 쿠키뉴스 | 5공장 가동에 펩타이드 더한 삼성바이오로직스…“내년 수주 회복 주목... | https://www.kukinews.com/article/view/kuk202612090065?mtm_campaign=naver | a7,ax2
-2026-12-09 12:14 | arunews.com | 반포미도1차, 재건축 시공자 2차 현설에 삼성물산만 | https://www.arunews.com/news/articleView.html?idxno=70512 | a1
-2026-12-09 12:06 | 아주경제 | 반포미도1차, '래미안' 간판 달까… 재입찰 현설 삼성물산만 참석 | https://www.ajunews.com/view/20261209115847465 | a1
-2026-12-09 12:01 | Seoul Economic Daily | Nine in 10 Gym PT Complaints Involve Refunds, Penalty Fees | google:Seoul Economic Daily#82f9abd7 | aen2
-2026-12-09 12:01 | Chosunbiz | KOSPI falls over 1% as foreign and institutional investors sell | google:Chosunbiz#b9798739 | aen3
-2026-12-09 11:56 | medipana.com | 삼성바이오로직스, 5공장 생산 확대…내년 매출 6.2조 전망 | https://www.medipana.com/news/articleView.html?idxno=423754 | a7,ax2
-2026-12-09 11:50 | CNB뉴스 | 李대통령, '조작기소 특검보' 7명 임명···검-경 출신 각 2명 | https://www.cnbnews.com/news/articleView.html?idxno=1027310 | a1
-2026-12-09 11:41 | Seoul Economic Daily | Top Traders Buy Samsung Again on Dip, Leading Net Purchases for Fourth Session | google:Seoul Economic Daily#3bb2b4a3 | aen1,aen3
-2026-12-09 11:24 | 파이낸셜뉴스 | 삼성바이오, 펩타이드 실적 더하면 내년 매출 7조…LG씨엔에스, AI 인프라·금융 차세대 수주로 성장 [株토피아] | https://www.fnnews.com/news/202612091056565517 | ax2
-2026-12-09 11:23 | 파이낸셜뉴스 | Peptide Earnings Could Push Samsung Biologics' Revenue to 7 Trillion Won Next Year; LG CNS to Grow on AI Infrastructure and Next-Generation Financial System Orders [Stocktopia] | google:파이낸셜뉴스#68224365 | aen3
-2026-12-09 11:14 | MTN | ‘1.2조’ 반포미도1차, 2차 현설에 삼성물산만 참석…수의계약 전환 [기승집땅] | https://news.mtn.co.kr/article/2026120910335794525 | a1
-2026-12-09 11:08 | 뉴스락 | [뉴스락 주식네비] 삼성바이오로직스, 펩타이드로 성장축 확대 | http://www.newslock.co.kr/news/articleView.html?idxno=142090 | a7,ax2
-2026-12-09 11:00 | Seoul Economic Daily | Wall Street Cuts AI Capex Outlook 40%, Slashes Samsung, SK hynix Targets | google:Seoul Economic Daily#ff6f06b4 | aen1,aen3
-2026-12-09 10:40 | newdaily.co.kr | 李 사건 수사할 '조작기소 특검' … 특수통 검사·경찰·민변 출신도 합류 | https://www.newdaily.co.kr/site/data/html/2026/12/09/2026120950126.html | a1
-2026-12-09 10:40 | 더구루 | 1년째 평행선 삼성바이오 노사…힘 빠진 파업, 연내 마침표 찍을까 | https://www.theguru.co.kr/news/article.html?no=110824 | a7,ax2
-2026-12-09 10:34 | 매일경제 | Top Stock Investors Now: Traders Buy Samsung Electronics, Sell Hyundai Mobis | google:매일경제#f96af0ff | aen3
-2026-12-09 10:28 | BigGo Finance | South Korea's KOSPI Retreats to 5,290 Level as Foreigners and Institutions Sell in Tandem; Hyundai Motor and Mobis Surge | google:BigGo Finance#2a6d2e99 | aen1,aen3
-2026-12-09 10:24 | 파이낸셜뉴스 | fn Morning Market Update: KOSPI Slips to 5,280 on Foreign and Institutional Selling, Chip Losses | google:파이낸셜뉴스#26629a4c | aen3
-2026-12-09 10:21 | Mongabay.co.id | Remedi FSC, Peluang Baik Warga atau Celah Cuci Masalah Perusahaan? [2] | google:Mongabay.co.id#2226f1a4 | aid9
-2026-12-09 10:13 | 아시아경제 | 7 Deputy Special Prosecutors Appointed to Probe Fabricated Indictments... Former Prosecutors, Police and MINBYUN Attorneys Among Them | google:아시아경제#019f5673 | aen1,aen2
-2026-12-09 10:13 | 아시아경제 | 조작기소 특검보 7명 임명…검·경·민변 출신 포진 | https://view.asiae.co.kr/article/2026120909010913016 | a1
-2026-12-09 10:10 | Aju Press | Century-old Modexus rides AI cooling boom | google:Aju Press#b121928d | aen3
-2026-12-09 10:04 | 매일일보 | 삼성물산 패션 '에잇세컨즈', 가을·겨울 시즌 슈퍼세일…최대 50% 할인 | https://www.m-i.kr/news/articleView.html?idxno=2028774 | a1
-2026-12-09 09:56 | BigGo Finance | KOSPI Breaks Below 5,300 on FOMC Jitters; Samsung Electronics, SK Hynix Tumble Together | google:BigGo Finance#bfe0a6a6 | aen1,aen3
-2026-12-09 09:55 | finance.biggo.com | South Korea's Korea Investment & Securities: Samsung Electronics a Double Tailwind on Year-End Short Covering, Dividend Upgrade | google:finance.biggo.com#11449b99 | aen1
-2026-12-09 09:50 | 한국금융신문 | Samsung Biologics' Margins Face Twin Test: Big Deal and Labor Dispute | https://www.fntimes.com/html/view.php?ud=202612090859442201141825007d_18 | a8,aen3
-2026-12-09 09:49 | Seoul Economic Daily | Samsung, SK hynix Each Fall Over 2%; KOSPI Gives Up 5,300 | google:Seoul Economic Daily#4869cfff | aen1,aen3
-2026-12-09 09:35 | 아시아경제 | KOSPI Hovers Around 5,290 on Joint "Selling" by Foreign Investors and Institutions; KOSDAQ Down More Than 1% | google:아시아경제#8af2a693 | aen1,aen3
-2026-12-09 09:34 | 헤럴드경제 | Kospi opens down over 1% ahead of FOMC decision, Broadcom earnings | google:헤럴드경제#edea6551 | aen3
-2026-12-09 09:30 | 현대경제신문 | [종목뷰]삼성바이오로직스,유상증자·6공장 착공 지연···목표가↓ | http://www.finomy.com/news/articleView.html?idxno=269333 | a7,ax2
-2026-12-09 09:27 | 매일경제 | KOSPI Opens Near 5,200, Down 1.6% on FOMC Worries; Samsung Electronics and SK hynix Both Weaken | google:매일경제#e6519cd3 | aen3
-2026-12-09 09:25 | BigGo Finance | Samsung Biologics to Top 7 Trillion Won in Revenue Next Year on Polypeptide Deal; KB Securities Cuts Target Price to 1.8 Million Won | google:BigGo Finance#8c2dda75 | aen3
-2026-12-09 09:19 | 머니투데이 | Seoul stocks open down more than 1% as US chip shares fall, FOMC jitters weigh | google:머니투데이#a618061d | aen1,aen3
-2026-12-09 09:16 | Chosunbiz | Korean stocks fall over 1.5% ahead of Fed rate decision | google:Chosunbiz#b1e89972 | aen3
-2026-12-09 09:09 | ad-hoc-news.de | Samsung C&T stock adds AI executive role in E&C reshuffle | google:ad-hoc-news.de#32bc7e0f | aen1,aen3,aen5
-2026-12-09 08:58 | 뉴스1 | KB證 "삼성바이오, 유상증자·6공장 착공 지연"…목표가 180만원↓ | https://www.news1.kr/finance/general-stock/6380508 | a7?,ax2
-2026-12-09 08:55 | 매일경제 | “펩타이드 인수땐 매출 7조 간다”…삼성바이오 목표가는 왜 하향? [오늘 나온 보고서] | https://www.mk.co.kr/article/12229553 | ax2
-2026-12-09 08:54 | 매일경제 | Today's Report: Samsung Biologics Target Cut as PolyPeptide Deal Could Lift Revenue to 7 Trillion Won | google:매일경제#43198daf | aen3
-2026-12-09 08:48 | 매일경제 | KB증권 “삼성바이오로직스, 6공장 착공 예상보다 늦어져”…목표가 하향 | https://www.mk.co.kr/article/12229541 | a7,ax2
-2026-12-09 08:47 | 매일경제 | KB Securities Cuts Samsung Biologics Target Price Over Delayed Plant 6 Start | google:매일경제#b3f9a1dc | aen3
-2026-12-09 08:47 | 머니투데이 | 삼성바이오로직스, 유증·6공장 착공 지연…목표가 180만원으로 하향-KB | https://www.mt.co.kr/stock/2026/12/09/2026120908432142349 | a7,ax2
-2026-12-09 08:46 | datanews.co.kr | 현대건설·삼성물산, 올해 ‘압여목성’에서만 19조원 수주 | http://datanews.co.kr/news/article.html?no=148033 | a1
-2026-12-09 08:46 | jasm.co.kr | KB증권 "삼성바이오, 5공장·인수 시너지 기대…목표가는 하향" | https://www.jasm.co.kr/news/view/327784/?sc=Naver | ax2
-2026-12-09 08:44 | 아주경제 | KB證 "삼성바이오로직스, 유상증자·6공장 착공 지연 반영…목표가↓" | https://www.ajunews.com/view/20261209084046423 | a7,ax2
-2026-12-09 08:36 | 조선일보 | Warm Winter Closes Ski Resorts and Slows Heavy Padding Sales | google:조선일보#e3ba7559 | aen1
-2026-12-09 08:34 | Chosunbiz | Korea Investment sees year-end short-covering potential for Samsung Electronics | google:Chosunbiz#00998208 | aen1
-2026-12-09 08:32 | 팝콘뉴스 | 삼성물산 패션 에잇세컨즈, 겨울 필수 아이템 최대 50% 할인...‘2026 FW 슈퍼세일’ 진행 | http://www.popcornnews.net/news/articleView.html?idxno=143314 | a1
-2026-12-09 08:25 | 파이낸셜뉴스 | 삼성바이오로직스, 항체 넘어 펩타이드로…내년 외형 확장 본격화 | https://www.fnnews.com/news/202612090822264694 | a7,ax2
-2026-12-09 08:16 | press9.kr | 삼성바이오로직스, 내년 매출 7조...폴리펩타이드 인수 효과-KB證 | http://www.press9.kr/news/articleView.html?idxno=87946 | a7,ax2
-2026-12-09 08:06 | Warta Suluh | Harga TBS Kelapa Sawit Mitra Swadaya Riau Periode 9-15 Desember 2026 Naik Rp69,54 per Kg Jadi Rp3.480,01 per Kg | google:Warta Suluh#e4a52dbc | aid6
-2026-12-09 08:00 | 팝콘뉴스 | KB증권 "삼성바이오로직스, 펩타이드로 수주 확대 기대…목표가↓" | http://www.popcornnews.net/news/articleView.html?idxno=143309 | a7,ax2
-2026-12-09 07:56 | 이투데이 | KB증권 "삼성바이오로직스, 펩타이드 사업 확장…내년 실적 성장 기대" | https://www.etoday.co.kr/news/view/2658526 | a7,ax2
-2026-12-09 07:52 | 핀포인트뉴스 | 삼성물산 패션 에잇세컨즈, FW 슈퍼세일…최대 50% 할인 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=512329 | a1
-2026-12-09 07:40 | 한국경제 | "삼성바이오, 유상증자·6공장 착공 지연 반영…목표가↓"-KB | https://www.hankyung.com/article/2026120979546 | a7,ax2
-2026-12-09 06:50 | NewsBreak: Local News & Alerts | Gov. Moore unveils plan to merge 3 state agencies to focus on economic growth | google:NewsBreak: Local News & Alerts#24d3a23a | aen3
-2026-12-09 06:05 | 뉴스1 | Holding Company Stocks Surge More Than 20% in Two Days as Institutions Buy Amid 'Capital Market Transformation' | google:뉴스1#2a9f1c3c | aen1
+2026-12-11 07:30 | 조선비즈 | “상속세법 개정에 지주사 주주환원 확대 기대…SK·삼성물산 주목” | https://biz.chosun.com/stock/stock_general/2026/12/11/MX6SVTQNFFCYZKDTHRDXTSRDBM/?utm_source=naver&utm_medium=original&utm_campaign=biz | a1
+2026-12-11 07:24 | Chosunbiz | Korean drugmakers near 10 trillion won in sales as R&D needs grow | google:Chosunbiz#bb710926 | aen3
+2026-12-11 07:10 | upi | South Korea tightens bid rules for Czech nuclear project | google:upi#e18c5bef | aen1
+2026-12-11 07:02 | weekly.donga.com | “공포에 사고 환희에 팔아라… 워런 버핏의 명언 되새겨 용기와 인내 ... | https://weekly.donga.com/3/all/11/6496228/1 | ax2?
+2026-12-11 06:05 | Yahoo Finance Singapore | IRulya Therapeutics Announces Inducement Grants under Nasdaq Listing Rule 5635(c)(4) | google:Yahoo Finance Singapore#72e5caa3 | aen4
+2026-12-11 06:00 | 아시아투데이 | 삼성물산, 30년 만에 광주行…공사비 2조원대 | https://www.asiatoday.co.kr/kn/view.php?key=20261210010004103 | a1
+2026-12-11 05:59 | Seoul Economic Daily | Korea, Czech Ministers to Meet Monthly on Dukovany Nuclear Project | google:Seoul Economic Daily#a7b9e388 | aen1
+2026-12-11 05:05 | 서울신문 | 삼성물산 주거 플랫폼 ‘홈닉’ 2년 만에 건설사 25곳서 도입 | https://www.seoul.co.kr/news/economy/industry/2026/12/11/20261211031004?wlog_tag3=naver | a1
+2026-12-11 04:30 | CNN Indonesia | Duta Palma Soroti Tuntutan Rp12,2 Triliun untuk Kebun 900 Hektare | google:CNN Indonesia#a0841916 | aid8
+2026-12-11 02:27 | BukaMata.Co | Gambut Rangsang-Rupat Terancam, Warga Tolak Gugatan PT SRL dan Ingatkan Negara Jangan Main Mata | google:BukaMata.Co#06e4592b | aid9
+2026-12-10 23:46 | thedailypost.kr | 삼성물산, 대광건영과 '홈닉' 주거 서비스 확대 | https://www.thedailypost.kr/news/articleView.html?idxno=117796 | a1
+2026-12-10 23:00 | NottinghamMD.com | Gov. Wes Moore proposes Maryland Department of Economic Growth merging three state agencies | google:NottinghamMD.com#f0aecb49 | aen3
+2026-12-10 22:54 | Reformasi Bangsa | Lantik 43 Kades Terpilih Periode 2026–2034, Bupati Pelalawan Tekankan Inovasi di Tengah Efisiensi Anggaran | google:Reformasi Bangsa#699657b7 | aid6
+2026-12-10 22:54 | 뉴스웍스 | [Real Estate Outing] Samsung C&T 'Introduced to 25 Companies' · DL E&C 'CDP Climate Change A Grade' · Real Estate Planet 'October Seoul Office Transactions Rebound' · 'There Is a Separate Royal Building in Large Complexes' | google:뉴스웍스#56c94cf6 | aen1,aen2
+2026-12-10 22:07 | BUALBUAL.com | Sempat Buang Sabu ke Semak-semak! Pengedar di Pelalawan Akhirnya Tak Berkutik | google:BUALBUAL.com#db7aef21 | aid6
+2026-12-10 22:06 | apnews.kr | 2년 만에 25개 건설사 품었다…삼성물산 '홈닉', 주거 플랫폼 시장 주도 | https://www.apnews.kr/news/articleView.html?idxno=3054028 | a1
+2026-12-10 22:04 | pennmike.com | 삼성물산 '홈닉' 협력 건설사 25곳…대광건영 합류 | https://www.pennmike.com/news/articleView.html?idxno=134073 | a1
+2026-12-10 22:04 | 뉴스웍스 | 대체원료부터 AI 가상 소비자까지…삼성웰스토리, 2027년 'F&B 키워드' 제시 | https://www.newsworks.co.kr/news/articleView.html?idxno=906328 | a12,ax6
+2026-12-10 20:45 | Tribunnews.com | Pihak Duta Palma Sebut Tuntutan Jaksa Rp81 T Mengulangi Perkara Surya Darmadi | google:Tribunnews.com#c9479125 | aid8
+2026-12-10 20:34 | BioPharma APAC | The Court Rulings That Shaped APAC Pharma in 2026 | google:BioPharma APAC#ccd0c551 | aen4
+2026-12-10 18:57 | Portibi Online | Bupati Pelalawan Lantik 43 Kepala Desa Terpilih Periode 2026–2034, Ini Daftar Lengkapnya | google:Portibi Online#1d7d4e78 | aid6
+2026-12-10 18:52 | 투데이e코노믹 | 삼성물산 주거 플랫폼 ‘홈닉’, 도입 건설사 25곳…대광로제비앙도 합류 | https://www.todayeconomic.com/news/article.html?no=33229 | a1
+2026-12-10 18:43 | Construction Briefing | Hyundai E&C, Hochtief and Turner target nuclear projects | google:Construction Briefing#cc844b5c | aen1
+2026-12-10 18:28 | 파이낸셜뉴스 | 삼성물산 ‘홈닉’ 2년만에 25개 건설사 도입 | https://www.fnnews.com/news/202612101827149674 | a1,a3
+2026-12-10 18:24 | sports.hankooki.com | [건설소식] 삼성물산 건설부문·현대건설·롯데건설·DL이앤씨·부영그룹 | https://sports.hankooki.com/news/articleView.html?idxno=6945176 | a1,a3
+2026-12-10 18:20 | 데일리한국 | [건설업계 브리핑] 삼성물산·현대건설·롯데건설 外 | https://daily.hankooki.com/news/articleView.html?idxno=1434438 | a1
+2026-12-10 18:18 | asiaa.co.kr | 삼성물산 홈닉, 대광건영 아파트에 도입...적용 건설사 25곳 | https://www.asiaa.co.kr/news/articleView.html?idxno=275528 | a1
+2026-12-10 18:13 | The Korea News Plus | KHNP begins contractor selection process for Czech nuclear power project | google:The Korea News Plus#a30b3bd4 | aen1
+2026-12-10 18:08 | Seoul Economic Daily | Samsung Heavy Unwinds Russia Currency Hedges That Hit Earnings for Two Years | google:Seoul Economic Daily#fdbbc0d5 | aen1,aen3
+2026-12-10 18:03 | METRORIAU.COM | Delapan Daerah di Riau Masih Banjir, 5.826 KK Terdampak | google:METRORIAU.COM#7185b433 | aid1
+2026-12-10 17:58 | Seoul Economic Daily | Generation Lab Eyes Longevity Push Beyond Beauty: 'Korea Is a Good Market to Innovate' | google:Seoul Economic Daily#a1696d98 | aen1
+2026-12-10 17:50 | 소비자가만드는신문 | 삼성물산 주거 플랫폼 ‘홈닉’, 2년 만에 25개 건설사가 도입…운영 노하우·비용 절감 높은 평가 | http://www.consumernews.co.kr/news/articleView.html?idxno=770241 | a1
+2026-12-10 17:48 | 천지일보 | 삼성물산 홈닉, 2년 새 도입 건설사 25곳으로 확대 | https://www.newscj.com/news/articleView.html?idxno=3456493 | a1
+2026-12-10 17:37 | 매일경제 | 래미안 아니어도 쓴다 … 삼성물산 주거관리앱 '홈닉' 인기 | https://www.mk.co.kr/article/12231252 | a1
+2026-12-10 17:36 | 매일경제 | Seoul Office Transaction Value Jumps 10-Fold in October | google:매일경제#4aebb56e | aen1
+2026-12-10 17:36 | 매일경제 | Used Even in Non-Raemian Apartments ... Samsung C&T's Homeniq Residential Management App Gains Popularity | google:매일경제#deda67e1 | aen1
+2026-12-10 17:30 | wikileaks-kr.org | 삼성물산 '홈닉' 로제비앙에도 들어간다…2년 새 25개사와 협업 | https://www.wikileaks-kr.org/news/articleView.html?idxno=196125 | a1
+2026-12-10 17:18 | newspost.kr | 삼성물산, '홈닉' 협력 건설사 25곳 확보…주거 플랫폼 입지 확대 | https://www.newspost.kr/news/articleView.html?idxno=228341 | a1
+2026-12-10 16:58 | koreajoongangdaily.com | Hyundai E&C, Samsung C&T lead race to become Czech nuclear project's new builder | https://www.koreajoongangdaily.com/business/hyundai-eampc-samsung-campt-lead-race-to-become-czech-nuclear-projects-new-builder/13015987 | a2,aen1
+2026-12-10 16:42 | 대한경제 | “아파트 앱, 이젠 빌려 쓴다”… 삼성물산 홈닉, 2년 만에 25개 건설사... | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101614379330854 | a1
+2026-12-10 16:40 | Seoul Economic Daily | KOSPI Tops 5,400 on Samsung, SK hynix Gains Before Closing at 5,351 | google:Seoul Economic Daily#146c179d | aen1,aen3
+2026-12-10 16:35 | BigGo Finance | South Korea's KOSPI Rises 1.71% to Close at 5,351; Index Touches 5,400 Intraday Before Giving Back Gains | google:BigGo Finance#6f4f73c5 | aen3
+2026-12-10 16:30 | 뉴스1 | U.S. Rate Concerns Ease, KOSPI Rises 1.7% to 5,350 as Chip Stocks Rebound | google:뉴스1#425ee0d5 | aen3
+2026-12-10 16:26 | widedaily.com | 삼성물산 '홈닉', 도입 건설사 25곳으로 확대…1년 새 두 배 | https://www.widedaily.com/news/articleView.html?idxno=306147 | a1
+2026-12-10 16:26 | 부산일보 | 대체커피·가상 소비자…삼성웰스토리, 2027 식음 9대 트렌드 발표 | https://www.busan.com/view/busan/view.php?code=2026121016241198868 | a12,ax6
+2026-12-10 16:23 | 아시아경제 | Both Markets Close Up Over 1%... Foreign Investors Still Selling | google:아시아경제#f21baaba | aen3
+2026-12-10 16:22 | 더퍼스트미디어 | 삼성웰스토리, 대체 식품부터 AI 소비자까지…2027년 식음 산업 트렌드 제시 | http://www.thefirstmedia.net/news/articleView.html?idxno=216053 | a12,ax6
+2026-12-10 16:20 | 이코노믹리뷰 | 삼성물산 '홈닉' 매력에 빠진 건설사, 1년 새 2배↑ | https://www.econovill.com/news/articleView.html?idxno=760377 | a1
+2026-12-10 16:10 | thevaluenews.co.kr | [건설 레이더] 삼성물산·롯데건설·DL이앤씨, 경쟁력 강화… 홈닉 확산·고객 음악회·CDP A등급 | http://www.thevaluenews.co.kr/news/view.php?idx=204244 | a1
+2026-12-10 16:02 | thepowernews.co.kr | 삼성물산 '홈닉' 도입 건설사 13곳→25곳…대광건영도 합류 | https://www.thepowernews.co.kr/view.php?ud=202612101600543225de3f0aa1be_7 | a1
+2026-12-10 16:00 | 머니투데이 | KOSPI turns bullish on U.S. semiconductor tailwinds… KOSDAQ rises in tandem | google:머니투데이#e3dd8bf3 | aen1,aen3
+2026-12-10 16:00 | Indovizka.com | Lantik 43 Kepala Desa, Zukri Minta Tak Ada Lagi Sekat Politik: Fokus Bangun Desa dan Sejahterakan Rakyat | google:Indovizka.com#53eee401 | aid6
+2026-12-10 15:58 | 매일경제 | “Looked Like 5,400 Might Be Within Reach Today, but Sure Enough...” KOSPI Dragged Down by Foreign Selling | google:매일경제#18ab544b | aen3
+2026-12-10 15:56 | 중앙이코노미뉴스 | 삼성물산, 대광건영과 홈닉 도입 협약…협력 건설사 25곳 | https://www.joongangenews.com/news/articleView.html?idxno=570319 | a1
+2026-12-10 15:40 | ttlnews.com | 삼성물산, 대광건영 대광로제비앙에 홈닉 도입 협약…25개 건설사로 확대 - 퍼블릭뉴스통신(Public news-network for TTL) | http://www.ttlnews.com/news/articleView.html?idxno=3171126 | a1
+2026-12-10 15:30 | lcnews.co.kr | [건설 Pick] 삼성물산·DL이앤씨·롯데건설, 주거 플랫폼·탄소중립·문화예술 콘텐츠 | https://www.lcnews.co.kr/news/articleView.html?idxno=212847 | a1
+2026-12-10 15:26 | Indragirione.com | Truk Bermuatan Brondolan Sawit Terbakar di Jalan Lintas Samudera Inhu | google:Indragirione.com#b7eab4a2 | aid8
+2026-12-10 15:12 | The Korea Herald | S. Korea, Czech Republic pledge to keep Dukovany nuclear project on track | google:The Korea Herald#fc271c02 | aen1
+2026-12-10 15:12 | thebigdata.co.kr | 삼성물산 홈닉, 2년 만에 25개 건설사로 증가...11월 '홈닉' 관심도 58.9% 상승 | https://www.thebigdata.co.kr/view.php?ud=202612101427247878d0a8833aad_23 | a1
+2026-12-10 15:07 | 아이뉴스24 | 삼성물산 '홈닉' 래미안 넘어 25개 건설사로…1년 새 두 배 | http://www.inews24.com/view/2036059 | a1
+2026-12-10 14:48 | 시사CAST | 삼성물산 건설, ‘홈닉’ 도입 건설사 기존 13→25개사로 확대…입주민 만족도 향상 효과 | http://www.sisacast.kr/news/articleView.html?idxno=103040 | a1
+2026-12-10 14:48 | smedaily.co.kr | 삼성물산 '홈닉', 건설사 25곳 도입…1년 새 두 배 | http://www.smedaily.co.kr/news/articleView.html?idxno=367353 | a1
+2026-12-10 14:48 | 허프포스트코리아 | 삼성바이오로직스 6공장 착공 지연되나 : 존 림 자금조달과 노사협상 타... | https://www.huffingtonpost.kr/article/262815 | a7,ax2
+2026-12-10 14:46 | 이코노미사이언스 | 삼성물산 홈닉, 도입 건설사 25곳으로 확대…아파트 생활 서비스 통합 | https://www.e-science.co.kr/news/articleView.html?idxno=141979 | a1
+2026-12-10 14:43 | Seoul Economic Daily | Five Korean Biopharma Firms to Present at 2027 J.P. Morgan Healthcare Conference | google:Seoul Economic Daily#52dc09c1 | aen3
+2026-12-10 14:42 | biztribune.co.kr | 삼성물산 홈닉, 협업 건설사 25곳으로 확대… 대광건영도 도입 | http://www.biztribune.co.kr/news/articleView.html?idxno=364112 | a1
+2026-12-10 14:39 | news.tvchosun.com | "래미안 앱을 다른 아파트에서도?"…대광건영, 삼성물산 홈닉 도입한다 | https://news.tvchosun.com/site/data/html_dir/2026/12/10/2026121090147.html | a1
+2026-12-10 14:32 | 디지털타임스 | 삼성웰스토리, 2027 F&B 키워드 선정…“대체식품·AI 소비자” | https://www.dt.co.kr/article/12100010?ref=naver | a12,ax6
+2026-12-10 14:24 | 아시아경제 | KOSPI Rebounds After Volatility, Holds Gains of Around 2% | google:아시아경제#3c51e3c1 | aen3
+2026-12-10 14:18 | 뉴스웍스 | [부동산 나들이] LH '환아 크리스마스 선물'·삼성물산 '홈닉 25개사 도입'·DL이앤씨 'CDP 기후변화 A등급'·부동산플래닛 '10월 서울 오피스 거래 반등'·'대단지 로얄동 따로 있다' | https://www.newsworks.co.kr/news/articleView.html?idxno=906247 | a1
+2026-12-10 14:17 | The Korea Herald | Korea, Czech Republic stick to April target for Dukovany permit application | google:The Korea Herald#dbc2dc9c | aen1
+2026-12-10 14:16 | yakup.com | [약업분석] 삼성바이오로직스, 유럽이 매출 성장 주도…국내 매출도 확... | https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336451 | a7,ax2
+2026-12-10 14:14 | thebigdata.co.kr | [BDN MZ지수] 삼성물산 래미안, 11월 'MZ지수' 1위...2030 포스팅 15.8%↑ | https://www.thebigdata.co.kr/view.php?ud=202612101235276249d0a8833aad_23 | a1
+2026-12-10 14:09 | 디지털타임스 | 삼성물산 주거 플랫폼 ‘홈닉’, 외부 건설사 25곳으로 영토 확장 | https://www.dt.co.kr/article/12100002?ref=naver | a1
+2026-12-10 14:05 | RIAUTERKINI.COM | Polisi Gagalkan Transaksi Sabu di Kerumutan Pelalawan, Pengedar Diringkus Saat Buang Barang Bukti | google:RIAUTERKINI.COM#cb7ca76a | aid6
+2026-12-10 13:56 | goodkyung.com | [굿모닝! 10일 건설업계 소식] 삼성물산·현대건설·DL이앤씨·롯데건설·금호건설·LX·LH | https://www.goodkyung.com/news/articleView.html?idxno=294376 | a1
+2026-12-10 13:48 | newsfreezone.co.kr | 원가 줄이고 대형 수주 딴다···대우·현대·삼성물산 '실전 AI 전쟁' | https://www.newsfreezone.co.kr/news/articleView.html?idxno=723907 | a1
+2026-12-10 13:44 | 비즈니스포스트 | 한수원 체코 두코바니 원전 시공사 선정 설명회, 삼성물산 현대건설 포함 건설사 6곳 참여 | https://www.businesspost.co.kr/BP?command=article_view&num=454173 | a1
+2026-12-10 13:42 | 아시아타임즈 | 삼성물산 홈닉, 2년 만에 25개 건설사 도입…주거 플랫폼 시장 확대 | https://www.asiatime.co.kr/article/20261210500252 | a1
+2026-12-10 13:42 | 파이낸셜포스트 | [리더십] 항체로 일군 삼성바이오로직스, 존림의 새로운 도전 | https://www.financialpost.co.kr/news/articleView.html?idxno=306092 | a7,ax2
+2026-12-10 13:36 | The Economic Times | South Korean shares rise nearly 2% after Fed rate decision; won strengthens | google:The Economic Times#1decef37 | aen3
+2026-12-10 13:28 | ezyeconomy.com | 삼성물산 홈닉, 출시 2년 만에 25개 건설사 도입…업계 확산 | https://www.ezyeconomy.com/news/articleView.html?idxno=242717 | a1
+2026-12-10 13:24 | 로이슈 | 삼성웰스토리, 2027년 F&B 트렌드 9개 키워드 선정 | https://www.lawissue.co.kr/view.php?ud=202612101322517033204ead0791_12 | a12,ax6
+2026-12-10 13:20 | 이데일리 | 래미안서 출발한 삼성물산 ‘홈닉’…2년 만에 25개 건설사 도입 | https://www.edaily.co.kr/News/Read?newsId=02958566645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | a1
+2026-12-10 13:13 | 파이낸셜뉴스 | South Korea's MegazoneCloud Wins Three Amazon Web Services Partner Awards, Third Straight Consulting Honor | google:파이낸셜뉴스#a681d4de | aen1
+2026-12-10 13:03 | Sawit Indonesia | Sambut UU Pelaksanaan Reforma Agraria, Dewan Pakar GAPKI Harap BRAN Jadi "Wasit" Tuntaskan Sengketa Lahan Petani Sawit di Kawasan Hutan | google:Sawit Indonesia#81c66a34 | aid9
+2026-12-10 13:00 | Chosunbiz | SERiD Korea aims to halve plant safety assessment work with AI | google:Chosunbiz#eb6de625 | aen13
+2026-12-10 12:47 | LiputanOke.Com | Hendak Transaksi Sabu, Pria di Pelalawan Kepergok Buang Barang Bukti ke Semak-semak | google:LiputanOke.Com#105eced6 | aid6
+2026-12-10 12:41 | Halo Terkini | Hendak Transaksi Sabu di Dekat Kebun Sawit, Pemuda di Kerumutan Pelalawan Diringkus Polisi | google:Halo Terkini#e51180f9 | aid6
+2026-12-10 12:41 | The Standard (HK) | South Korea shares rise after Fed lifts rates | google:The Standard (HK)#ae7cccfd | aen3
+2026-12-10 12:37 | 파이낸셜뉴스 | Samsung C&T’s Residential Platform ‘Homeniq’ Adopted by 25 Construction Companies in Two Years | google:파이낸셜뉴스#098a3395 | aen1
+2026-12-10 12:29 | Top Satu | Kepergok Hendak Transaksi Sabu, Pria di Pelalawan Coba Buang Barang Bukti ke Semak-semak | google:Top Satu#8011558f | aid6
+2026-12-10 12:26 | 비즈니스포스트 | 삼성물산 '홈닉' 플랫폼 다른 건설사에 도입 확대, "입주민 중심 주거 서비스" | https://www.businesspost.co.kr/BP?command=article_view&num=454132 | a1
+2026-12-10 12:18 | iminju.net | [민주 부동산] 삼성물산·금호건설·롯데건설 | http://www.iminju.net/news/articleView.html?idxno=173901 | a1
+2026-12-10 12:16 | newsprime.co.kr | 삼성물산 홈닉, 25개 건설사 확보 "주거 플랫폼 영토 확장" | http://www.newsprime.co.kr/news/article.html?no=758651 | a1
+2026-12-10 12:16 | 팝콘뉴스 | 삼성물산, '대광로제비앙'에 주거 앱 적용 MOU...'홈닉' 도입 건설사 25곳 | http://www.popcornnews.net/news/articleView.html?idxno=143605 | a1
+2026-12-10 11:56 | cnbizm.com | 삼성물산, 대광건영과 '홈닉' 도입 업무협약… 건설사 25곳으로 늘어 | https://www.cnbizm.com/news/articleView.html?idxno=324455 | a1
+2026-12-10 11:55 | BigGo Finance | South Korea's Samsung C&T Sees 'Homeniq' Adoptions Double in a Year to 25 Builders | google:BigGo Finance#655e704c | aen1
+2026-12-10 11:50 | koreareport.co.kr | 삼성물산 '홈닉' 협력 건설사 25곳으로 확대 | https://www.koreareport.co.kr/news/articleView.html?idxno=55761 | a1
+2026-12-10 11:38 | 이코노믹리뷰 | 삼성웰스토리가 주목하는 '2027년 F&B 키워드' | https://www.econovill.com/news/articleView.html?idxno=760311 | a12,ax6
+2026-12-10 11:36 | Seoul Economic Daily | Top Traders Keep Buying Samsung Electronics for Fifth Straight Session | google:Seoul Economic Daily#efd5782f | aen1,aen3
+2026-12-10 11:36 | CNB뉴스 | 조작기소 특검, 숭례빌딩에 둥지 틀고 21일 현판식 | https://www.cnbnews.com/news/articleView.html?idxno=1027533 | a1
+2026-12-10 11:30 | smartbizn.com | 삼성물산 '홈닉', 25개 건설사 품었다···아파트 플랫폼 주도권 확대 | https://www.smartbizn.com/news/articleView.html?idxno=162100 | a1
+2026-12-10 11:22 | the-biz.co.kr | [Biz&Law] 삼성에피스 '임랄디', 佛 특허침해 배상청구 기각 | http://www.the-biz.co.kr/news/articleView.html?idxno=733189 | ax3
+2026-12-10 11:18 | Sawit Indonesia | Banyak HGU Era 2000-an Segera Berakhir, Dewan Pakar GAPKI Ingatkan Kepastian Hukum Lahan Hulu Jadi Kunci Kelangsungan Sawit Menuju 2045 | google:Sawit Indonesia#ef4f4959 | aid9
+2026-12-10 11:18 | www.famtimes.co.kr | Kim Dae-ho visits ASEAN Centre to meet Secretary-General and intern | google:www.famtimes.co.kr#2a296961 | aen3
+2026-12-10 11:18 | 헤럴드경제 | 삼성물산 ‘홈닉’, 25개 건설사로 제휴 확대 | https://biz.heraldcorp.com/article/10965323?ref=naver | a1
+2026-12-10 11:10 | 뉴데일리경제 | 삼성물산 홈닉, 협업 건설사 25곳으로 확대 … 주거 플랫폼 입지 강화 | https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050121.html | a1
+2026-12-10 11:10 | 더팩트 | 래미안 밖으로 뻗는 삼성물산 '홈닉'…25개 건설사 도입 | https://news.tf.co.kr/read/economy/2399381.htm | a1
+2026-12-10 11:04 | 뉴시안 | 삼성물산號 홈닉, 25개 건설사 생태계 구축…2년 만에 광폭 행보 | https://www.newsian.co.kr/news/articleView.html?idxno=102967 | a1
+2026-12-10 11:04 | 뉴스락 | 법원, 삼성물산 합병 손배소송서 소액주주 항소 각하…이재용 승 | http://www.newslock.co.kr/news/articleView.html?idxno=142240 | a1
+2026-12-10 11:04 | datanews.co.kr | 삼성물산 ‘홈닉’, 대광건영 포함 협력 건설사 25곳으로 확대 | http://www.datanews.co.kr/news/article.html?no=148102 | a1
+2026-12-10 11:02 | 신아일보 | 삼성물산 '홈닉' 협업 건설사 25곳으로…주거 플랫폼 사업 확대 | https://www.shinailbo.co.kr/news/articleView.html?idxno=5093398 | a1
+2026-12-10 11:02 | 메가경제 | 삼성물산 ‘홈닉’, 대광건영과 맞손…2년 만에 협력 건설사 25곳으로 확대 | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578102600616 | a1
+2026-12-10 11:02 | newswell.co.kr | 아파트 앱도 통합 시대… 삼성물산 '홈닉', 25개 건설사로 확대 | http://www.newswell.co.kr/news/articleView.html?idxno=24429 | a1
+2026-12-10 11:00 | 서울파이낸스 | [건설브리핑] 삼성물산 홈닉, 25개 건설사 도입 외 | https://www.seoulfn.com/news/articleView.html?idxno=645445 | a1
+2026-12-10 11:00 | 토요경제 | 삼성물산, 주거플랫폼 '홈닉' 협력 건설사 1년 새 두배 껑충 | https://sateconomy.co.kr/news/view/1065573085655294 | a1
+2026-12-10 10:58 | idsn.co.kr | 삼성물산 주거 플랫폼 ‘홈닉’, 도입 건설사 25곳으로 확대 | https://idsn.co.kr/news/view/1065578127860082 | a1
+2026-12-10 10:58 | globalepic.co.kr | 삼성물산 홈닉, 건설사 25곳으로 확대…대광건영 대광로제비앙에 적용 | https://www.globalepic.co.kr/view.php?ud=2026121010563085154ee4ea3d05_29 | a1
+2026-12-10 10:55 | 매일경제 | Seoul Office-Building Transaction Value Jumps 12-Fold in October on Major Deals | google:매일경제#a9b5d420 | aen1
+2026-12-10 10:52 | 브릿지경제 | 삼성물산, 대광건영에 홈닉 도입…주거 플랫폼 입지 강화 | https://www.viva100.com/article/20261210500490 | a1
+2026-12-10 10:52 | weeklytoday.com | [건설업계 동향] 삼성물산ㆍ현대건설ㆍDL이앤씨ㆍ롯데건설 (12.10) | http://www.weeklytoday.com/news/articleView.html?idxno=805215 | a1
+2026-12-10 10:50 | Monitor Indonesia | UU Reforma Agraria Tak Berdaya? Anak Usaha Sinarmas Terseret Konflik Lahan Petani | google:Monitor Indonesia#eace62e7 | aid9
+2026-12-10 10:50 | 아주경제 | 삼성물산 '홈닉' 도입 건설사 1년 새 두 배…25개사로 확대 | https://www.ajunews.com/view/20261210104725417 | a1
+2026-12-10 10:50 | thepowernews.co.kr | 삼성웰스토리, 2027년 F&B 트렌드 9개 선정…'프로토푸드·AI' 주목 | https://www.thepowernews.co.kr/view.php?ud=20261210104805569de3f0aa1be_7 | a12,ax6
+2026-12-10 10:48 | 한국금융신문 | 삼성물산 ‘홈닉’ 도입 건설사 25곳…아파트 브랜드 넘어 플랫폼 경쟁 | https://www.fntimes.com/html/view.php?ud=202612101043131516048b718333_18 | a1
+2026-12-10 10:46 | newswell.co.kr | 설마 이재용 삼성전자 회장이 이것 때문에 ‘797만 소액주주의 고통’ 외면할까 [조수연의 그래픽저널] | http://www.newswell.co.kr/news/articleView.html?idxno=24414 | a1,a7,a9,ax2,ax3,ax4
+2026-12-10 10:46 | koreaittimes.com | 삼성물산 '홈닉', 25개 건설사와 협력… 아파트 주거 플랫폼 시장 확대 | https://www.koreaittimes.com/news/articleView.html?idxno=159999 | a1
+2026-12-10 10:43 | 서울경제 | 삼성물산 ‘홈닉’ 쓰는 건설사 25곳으로 늘었다 | https://www.sedaily.com/article/20125067?ref=naver | a1
+2026-12-10 10:43 | Seoul Economic Daily | Samsung C&T's Homeniq Platform Now Used by 25 Builders | google:Seoul Economic Daily#af3f48c3 | aen1
+2026-12-10 10:41 | HaiSawit | Kemenkum Sulbar Dorong Kepastian Hukum Perkebunan Sawit Berkelanjutan di Kabupaten Majene | google:HaiSawit#e609884a | aid9
+2026-12-10 10:39 | joseilbo.com | '래미안만의 앱 아니다'…삼성물산 홈닉, 25개 건설사와 협력 | http://www.joseilbo.com/news/news_read.php?uid=581497&class=17&grp= | a1
+2026-12-10 10:38 | arunews.com | 삼성물산 홈닉, 대광건영과 업무협약 체결 | https://www.arunews.com/news/articleView.html?idxno=70554 | a1
+2026-12-10 10:32 | updownnews.co.kr | 삼성물산 '홈닉' 도입 건설사 25곳으로 확장…IoT 주거서비스 확대 | https://www.updownnews.co.kr/news/articleView.html?idxno=319970 | a1
+2026-12-10 10:26 | 더파마뉴스 | Korean biotechs Prota Therapeutics and GI Innovation to develop antibody drugs | google:더파마뉴스#7bcfb40b | aen4
+2026-12-10 10:25 | finance.biggo.com | South Korea's Samsung Fire & Marine Insurance Detects External Breach Attempt on Employee VDI System; No Personal Data Leaked | google:finance.biggo.com#faf98ff9 | aen13
+2026-12-10 10:21 | 조선일보 | 대추씨로 커피 만들고 AI에 신제품 평가 맡긴다...삼성웰스토리가 꼽은 2027 식음료 트렌드 | https://www.chosun.com/economy/market_trend/2026/12/10/G22YTRHCURGFZN6K4IPPCAJBTY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news | a12,ax6
+2026-12-10 10:20 | 대한경제 | [도시정비시장 풍향계] 반포미도1차 재건축 2차 현장설명회에 삼성물산... | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612100915525810729 | a1
+2026-12-10 10:19 | catchnews.kr | 삼성물산 "홈닉 2년만에 25개 건설사 도입, 대광로제비앙에도 적용" | https://www.catchnews.kr/news/articleView.html?idxno=131486 | a1
+2026-12-10 10:18 | CNB뉴스 | 삼성물산 주거플랫폼 '홈닉', 25개 건설사 도입 | https://www.cnbnews.com/news/articleView.html?idxno=1027515 | a1
+2026-12-10 10:17 | 파이낸셜뉴스 | Korea Hydro & Nuclear Power Begins Process to Select New Contractor for Czech Republic's Dukovany Nuclear Plant... Briefing for Six Domestic Construction Firms | google:파이낸셜뉴스#e9945396 | aen1,aen13
+2026-12-10 10:15 | 헤럴드경제 | 원베일리로 시작한 삼성물산 ‘홈닉’, 25개 건설사로 제휴 확대 | https://biz.heraldcorp.com/article/10965129?ref=naver | a1
+2026-12-10 10:14 | 헤럴드경제 | Samsung C&T's Homeniq platform expands to 25 construction company partners | google:헤럴드경제#aea9a500 | aen1
+2026-12-10 10:10 | fetv.co.kr | 삼성물산, 대광건영과 홈닉 협약…도입사 1년 새 두 배 | https://www.fetv.co.kr/news/articleView.html?idxno=315126 | a1
+2026-12-10 10:10 | Chosunbiz | KHNP begins search for new contractor for Czech nuclear plant | google:Chosunbiz#fc705b57 | aen1
+2026-12-10 10:06 | ziksir.com | 삼성물산 ‘홈닉’, 협력 건설사 25곳으로 확대…주거 플랫폼 시장 공략 강화 | https://www.ziksir.com/news/articleView.html?idxno=156471 | a1
+2026-12-10 10:04 | niceeconomy.co.kr | [건설 브리핑] 삼성물산·롯데건설·현대건설·DL이앤씨 | https://www.niceeconomy.co.kr/news/articleView.html?idxno=92243 | a1
+2026-12-10 10:03 | 노컷뉴스 | 삼성물산 '홈닉' 도입 건설사 25개사로 늘어…1년 새 두 배 | https://www.nocutnews.co.kr/news/6619788?utm_source=naver&utm_medium=article&utm_campaign=20261210100211 | a1
+2026-12-10 10:02 | hanyangeconomy.com | 삼성물산 '홈닉' 건설사 25곳 채택…스마트홈 강자로 | https://www.hanyangeconomy.com/news/articleView.html?idxno=80161 | a1
+2026-12-10 10:01 | 매일경제 | 타사 브랜드 아파트도 줄섰다…삼성물산 ‘홈닉’ 2년 만에 25개 건설사 뚫어 | https://www.mk.co.kr/article/12230739 | a1
+2026-12-10 10:00 | 매일경제 | Apartments Under Other Brands Join the Line... Samsung C&T’s Homeniq Wins Over 25 Builders in Just Two Years | google:매일경제#3e6c1ef0 | aen1
+2026-12-10 10:00 | autodaily.co.kr | 삼성물산 홈플랫폼 '홈닉', 대광건영과 MOU⋯도입 건설사 25곳으로 확대 | https://www.autodaily.co.kr/news/articleView.html?idxno=602927 | a1
+2026-12-10 09:57 | 뉴스웍스 | KOSPI surges 3% intraday, reclaiming the 5,400 level…Semiconductor stocks 'strong' | google:뉴스웍스#1e435fc2 | aen3
+2026-12-10 09:50 | 소셜밸류 | 삼성물산 '홈닉', 건설사 25곳서 도입…주거 플랫폼 시장 주도 | https://www.socialvalue.kr/news/view/1065571495483951 | a1
+2026-12-10 09:48 | delighti.co.kr | 삼성물산 '홈닉', 도입 건설사 25곳으로 확대…대광건영과 협력 | https://www.delighti.co.kr/news/articleView.html?idxno=126544 | a1
+2026-12-10 09:44 | 이투데이 | 원두 없는 커피, 땅에서 자라는 김…삼성웰스토리가 제안하는 2027년 식탁 | https://www.etoday.co.kr/news/view/2659212 | a12,ax6
+2026-12-10 09:42 | 데일리안 | 경쟁사도 쓴다…삼성물산 '홈닉', 2년 만에 25개 건설사 도입 | https://www.dailian.co.kr/news/view/1725522/?sc=Naver | a1
+2026-12-10 09:40 | dizzotv.com | 삼성물산 주거 플랫폼 ‘홈닉’, 대광건영 도입…파트너 25개사로 확대 | https://www.dizzotv.com/site/data/html_dir/2026/12/10/2026121080022.html | a1
+2026-12-10 09:38 | 한스경제 | 삼성물산 '홈닉', 래미안 넘어 25개 건설사로 | http://www.hansbiz.co.kr/news/articleView.html?idxno=892478 | a1
+2026-12-10 09:37 | 매일경제 | KOSPI Opens Above 5,400 on U.S. Chip Tailwinds and Easing FOMC Uncertainty | google:매일경제#df81caee | aen3
+2026-12-10 09:34 | 뉴스락 | 삼성물산 "홈닉 도입 건설사 25곳으로 늘어" | http://www.newslock.co.kr/news/articleView.html?idxno=142201 | a1
+2026-12-10 09:34 | PPSS | 래미안 밖으로 나가는 ‘홈닉’…삼성물산 주거 플랫폼 25개 건설사로 확대 | https://www.ppss.kr/news/articleView.html?idxno=325816 | a1
+2026-12-10 09:32 | Aju Press | Samsung Expands Operations in Vietnam, Focusing on Semiconductor Talent and LNG Projects | google:Aju Press#030a30f1 | aen1
+2026-12-10 09:31 | 뉴스핌 | 삼성물산 주거 플랫폼 홈닉, 협업 2년 만에 25개 건설사 도입 | https://www.newspim.com/news/view/20261210000266 | a1
+2026-12-10 09:29 | 머니투데이 | KOSPI rebounds above 5,400 as both Korean markets gain despite hawkish Fed | google:머니투데이#61561a89 | aen1
+2026-12-10 09:28 | 뉴스1 | U.S. Semiconductor Tailwinds Send Samsung Electronics, SK hynix Soaring as KOSPI Reclaims 5,400 | google:뉴스1#d32f8767 | aen3
+2026-12-10 09:28 | Aju Press | KOSPI Rises Over 3% on Semiconductor Stocks, Recovers 5400 Level | google:Aju Press#7ff039b7 | aen3
+2026-12-10 09:24 | weekly.hankooki.com | 삼성물산 '홈닉', 대광건영과 업무협약…건설사 25곳으로 확대 | https://weekly.hankooki.com/news/articleView.html?idxno=7198156 | a1
+2026-12-10 09:22 | Seoul Economic Daily | Samsung Tops 190,000 Won, SK hynix 1.3 Million as KOSPI Opens Up 3.1% at 5,400 | google:Seoul Economic Daily#f4d5feac | aen1,aen3
+2026-12-10 09:22 | bizwork.co.kr | 삼성물산 주거플랫폼 '홈닉', 25개 건설사서 쓴다 | https://www.bizwork.co.kr/news/articleView.html?idxno=421644 | a1
+2026-12-10 09:22 | inthenews.co.kr | 삼성물산, 홈닉 도입 건설사 2년 만에 25곳·대광건영과 협약 | https://www.inthenews.co.kr/news/article.html?no=95725 | a1
+2026-12-10 09:22 | newsquest.co.kr | 2027년 먹거리 시장 어떻게 바뀔까…삼성웰스토리가 꼽은 9대 트렌드 | https://www.newsquest.co.kr/news/articleView.html?idxno=306835 | a12,ax6
+2026-12-10 09:20 | 서울경제 | 한수원, 체코 원전 시공사 재선정 본격화…삼성물산·대우건설 등 6개사 참여 | https://www.sedaily.com/article/20124975?ref=naver | a1
+2026-12-10 09:20 | 뉴스1 | 삼성물산 '홈닉', 2년 만에 건설사 25곳 도입…대광건영 합류 | https://www.news1.kr/realestate/general/6382107 | a1
+2026-12-10 09:20 | 전자신문 | “대체식품·AI 소비자”…삼성웰스토리 2027 F&B 키워드 선정 | https://www.etnews.com/20261210000059 | a12,ax6
+2026-12-10 09:19 | Seoul Economic Daily | KHNP Restarts Search for Czech Nuclear Builder, Six Firms Join | google:Seoul Economic Daily#0da1ec46 | aen1
+2026-12-10 09:18 | 미디어펜 | 25개 건설사가 선택…삼성물산 ‘홈닉’, 주거 플랫폼의 새 기준으로 | https://www.mediapen.com/news/view/1143720 | a1
+2026-12-10 09:14 | public25.com | 삼성물산 홈닉, 건설사 25곳 도입…2년 만에 외부 단지 확산 | https://www.public25.com/news/articleView.html?idxno=60029 | a1
+2026-12-10 09:13 | yonhapnewstv.co.kr | 삼성물산 '홈닉', 25개 건설사에 도입…"앱으로 커뮤니티 시설 예약" | http://www.yonhapnewstv.co.kr/news/AKR20261210091228xRY | a1
+2026-12-10 09:11 | 아시아경제 | Samsung C&T's 'HOMENIQ' to Be Introduced at Daekwang Rosebiang; Partner Builders Reach 25 | google:아시아경제#fd216734 | aen1
+2026-12-10 09:11 | 아시아경제 | 삼성물산 '홈닉' 대광로제비앙에 도입…협력 건설사 25곳으로 | https://view.asiae.co.kr/article/2026121009111162591 | a1
+2026-12-10 09:08 | whitepaper.co.kr | 삼성물산 홈닉, 타 건설사 협력 25곳으로 확대 | http://www.whitepaper.co.kr/news/articleView.html?idxno=269619 | a1
+2026-12-10 09:06 | newsdream.kr | 삼성물산 주거 플랫폼 '홈닉', 협업 건설사 2년 만에 25곳 돌파 | http://www.newsdream.kr/news/articleView.html?idxno=124072 | a1
+2026-12-10 09:06 | 글로벌이코노믹 | 삼성물산, 아파트 넘어 주거 플랫폼 시장 공략…‘홈닉’ 25개 건설사로 확장 | https://www.g-enews.com/view.php?ud=2026121008503112162aa6f4cdad_1 | a1
+2026-12-10 09:04 | Seoul Economic Daily | iM Securities Lifts Rainbow Robotics Target to 680,000 Won on Samsung Ties | google:Seoul Economic Daily#534a4510 | aen1
+2026-12-10 09:02 | seoultimes.news | 삼성물산 ‘홈닉’, 협력 건설사 25곳으로 늘어…대광로제비앙에도 도입 | https://www.seoultimes.news/news/article.html?no=2000103318 | a1
+2026-12-10 09:01 | 파이낸셜뉴스 | 내년 F&B 산업 이끌 트렌드는.. 삼성웰스토리, 9대 키워드 제시 | https://www.fnnews.com/news/202612100857554617 | a12,ax6
+2026-12-10 08:58 | issuenbiz.com | 삼성물산, 아파트 넘어 주거 서비스 공략…주거 플랫폼 선점 나섰다 | http://www.issuenbiz.com/news/articleView.html?idxno=82495 | a1
+2026-12-10 08:56 | 메가경제 | 삼성웰스토리, 2027년 식음업계 판도 바꿀 9대 트렌드 제시…AI·대체식품이 새 변수 | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570684566819 | a12,ax6
+2026-12-10 08:56 | BigGo Finance | Samsung Electronics Jumps 4%, SK Hynix 5% in Premarket as US Chip Rally Fuels 'Super Thursday' Strong Start | google:BigGo Finance#df662658 | aen1
+2026-12-10 08:48 | 뉴스투데이 | 삼성물산, 주거 플랫폼 '홈닉'…도입 건설사 2년 만에 25개사로 확대 | https://www.news2day.co.kr/article/20261210500032 | a1
+2026-12-10 08:43 | 뉴스1 | 삼성웰스토리, 2027년 식음산업 9대 트렌드 제시…대체식품·AI 주목 | https://www.news1.kr/industry/distribution/6381987 | a12,ax6
+2026-12-10 08:42 | businessplus.kr | [비즈+]삼성물산 홈닉, 타 건설사 협력 25곳으로 확대…1년 새 두 배 수... | https://www.businessplus.kr/news/articleView.html?idxno=121236 | a1
+2026-12-10 08:38 | 조선비즈 | 경쟁사 아파트도 ‘삼성물산 앱’ 쓴다… 홈닉, 2년 만에 25개 건설사 도입 | https://biz.chosun.com/real_estate/real_estate_general/2026/12/10/TNYVRSU7NBBQXADBF4NGGMCEZE/?utm_source=naver&utm_medium=original&utm_campaign=biz | a1
+2026-12-10 08:37 | Chosunbiz | Samsung C&T's home app gains adoption by 25 rival builders | google:Chosunbiz#e1c47a58 | aen1
+2026-12-10 08:37 | Chosunbiz | Hanwha Securities says dividend increases key to gains under new stock law | google:Chosunbiz#3c91e582 | aen1
+2026-12-10 08:34 | 뉴데일리경제 | 원두 없는 커피부터 AI 가상 소비자까지 … 삼성웰스토리, 2027년 식음 트렌드 제시 | https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050029.html | a12,ax6
+2026-12-10 08:28 | 파이낸셜포스트 | 삼성물산·현대건설·DL이앤씨, SMR 개발 단계부터 참여…후속 수주 겨냥 | https://www.financialpost.co.kr/news/articleView.html?idxno=305993 | a1
+2026-12-10 08:27 | Seoul Economic Daily | Chip Stocks Rally Despite Fed Hike; Samsung, SK hynix Up 3-5% | google:Seoul Economic Daily#085acc9b | aen1,aen3
+2026-12-10 08:22 | issuenbiz.com | 대체커피·AI 상품평가·비만치료제…삼성웰스토리가 꼽은 내년 식음 트렌드 '9' | http://www.issuenbiz.com/news/articleView.html?idxno=82492 | a12,ax6
+2026-12-10 08:05 | 아시아경제 | "식품 원료·생산 방식 바꾼 '프로토푸드'"…삼성웰스토리, 내년 F&B 트렌드 키워드 제시 | https://view.asiae.co.kr/article/2026121007593425706 | a12,ax6
+2026-12-10 07:54 | 아주경제 | '수주 30조' 삼성물산 건설… 하이테크 키운 최영재 앞세워 내실경영 | https://www.ajunews.com/view/20261207165351486 | a1
+2026-12-10 07:38 | joseilbo.com | 삼성바이오로직스 주가 1년 새 15.6% 하락…목표가 ‘하향’ [주가동향... | http://www.joseilbo.com/news/news_read.php?uid=581464&class=53&grp= | a7,ax2
+2026-12-10 07:35 | BigGo Finance | South Korean Holding Company Stocks Jump 20% in Two Days as 'Stock Price Suppression Prevention Act' Exceptions Emerge as Key Variable | google:BigGo Finance#eb5f8ac1 | aen1
