@@ -1,14 +1,17 @@
 # 임팩트온 유료(구독자 전용) 기사 제외 결과 — 수집기가 자동으로 만든다(루틴은 읽지 않고 /check 가 읽는다)
-collected: 2026-12-11 07:30 KST
+collected: 2026-12-14 07:30 KST
 mode: on
 status: ok
-checked: 21 (유료 5 · 무료 16 · 판정불가 0)
-excluded: 5건 (세트별 a 0 · b 5 · c 5 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
-reasons: free 16, paid 5
+checked: 18 (유료 8 · 무료 10 · 판정불가 0)
+excluded: 8건 (세트별 a 0 · b 8 · c 8 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
+reasons: free 10, paid 8
 
 # 제외한 기사(매체 | 제목 | 주소 | 세트)
-임팩트온 | MS, 광물 기반 탄소제거 구매기준 공개…신규 채굴·환경오염 위험까지 따진다 | https://www.impacton.net/news/articleView.html?idxno=31075 | bc
-임팩트온 | 中 선그로우, 독일 4GWh ESS 수주…유럽 탈석탄 시장 파고드는 중국 기업들 | https://www.impacton.net/news/articleView.html?idxno=31074 | bc
-임팩트온 | 바리칼레바우트, EUDR 대응 농지 300만개 추적…예상 생산량 초과 시 구매 자동 차단 | https://www.impacton.net/news/articleView.html?idxno=31069 | bc
-임팩트온 | 바텐폴, 협력사 ESG 등급 따라 금융비용 최대 0.2%p 차등…2년마다 평가기준 상향 | https://www.impacton.net/news/articleView.html?idxno=31062 | bc
-임팩트온 | 【ESG Deal】아클 에너지, 흐름전지 양산 투자 유치·세레스, AI 광반도체 개발 조달·발터너티브, 전기차 인프라 확대 | https://www.impacton.net/news/articleView.html?idxno=31054 | bc
+임팩트온 | 스위스스틸, 금속재활용 합작법인 설립…2030년까지 신규 채굴·제련 원료 20% 감축 추진 | https://www.impacton.net/news/articleView.html?idxno=31095 | bc
+임팩트온 | 美 캘리포니아, 2027년 기후공시 제재 유예 연장…韓 기업 미국 자회사 대응은 | https://www.impacton.net/news/articleView.html?idxno=31098 | bc
+임팩트온 | 35조원 규모 데이터센터 매각도 무산 위기…AI 인프라 몸값 재평가 시작됐나 | https://www.impacton.net/news/articleView.html?idxno=31094 | bc
+임팩트온 | 2050년 넷제로만 달성하면 된다?…SBTi 새 기준에 기후과학계 우려 | https://www.impacton.net/news/articleView.html?idxno=31096 | bc
+임팩트온 | 코너스톤, 스코프3 배출계수 DB 통합…기업 355곳 배출량 재산정 결과 중앙값 12% 감소 | https://www.impacton.net/news/articleView.html?idxno=31090 | bc
+임팩트온 | 삼성전자·SK하이닉스, 강제노동 대응 평가서 TSMC 앞서…피해 구제 성과까지 평가 | https://www.impacton.net/news/articleView.html?idxno=31089 | bc
+임팩트온 | 한국, 무탄소전력 조달 경제성 인도·베트남에 뒤져…송전망·시간대별 인증도 취약 | https://www.impacton.net/news/articleView.html?idxno=31086 | bc
+임팩트온 | 【ESG Deal】리반, 합성 천연가스 설비 양산·EDF, 신규 원전 6기 건설·하버, 전기차 충전 인프라 투자 | https://www.impacton.net/news/articleView.html?idxno=31081 | bc
