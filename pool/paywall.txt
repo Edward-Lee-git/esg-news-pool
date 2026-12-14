@@ -1,17 +1,15 @@
 # 임팩트온 유료(구독자 전용) 기사 제외 결과 — 수집기가 자동으로 만든다(루틴은 읽지 않고 /check 가 읽는다)
-collected: 2026-12-14 07:30 KST
+collected: 2026-12-15 07:30 KST
 mode: on
 status: ok
-checked: 18 (유료 8 · 무료 10 · 판정불가 0)
-excluded: 8건 (세트별 a 0 · b 8 · c 8 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
-reasons: free 10, paid 8
+checked: 17 (유료 6 · 무료 11 · 판정불가 0)
+excluded: 6건 (세트별 a 0 · b 6 · c 6 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
+reasons: free 11, paid 6
 
 # 제외한 기사(매체 | 제목 | 주소 | 세트)
-임팩트온 | 스위스스틸, 금속재활용 합작법인 설립…2030년까지 신규 채굴·제련 원료 20% 감축 추진 | https://www.impacton.net/news/articleView.html?idxno=31095 | bc
-임팩트온 | 美 캘리포니아, 2027년 기후공시 제재 유예 연장…韓 기업 미국 자회사 대응은 | https://www.impacton.net/news/articleView.html?idxno=31098 | bc
-임팩트온 | 35조원 규모 데이터센터 매각도 무산 위기…AI 인프라 몸값 재평가 시작됐나 | https://www.impacton.net/news/articleView.html?idxno=31094 | bc
-임팩트온 | 2050년 넷제로만 달성하면 된다?…SBTi 새 기준에 기후과학계 우려 | https://www.impacton.net/news/articleView.html?idxno=31096 | bc
-임팩트온 | 코너스톤, 스코프3 배출계수 DB 통합…기업 355곳 배출량 재산정 결과 중앙값 12% 감소 | https://www.impacton.net/news/articleView.html?idxno=31090 | bc
-임팩트온 | 삼성전자·SK하이닉스, 강제노동 대응 평가서 TSMC 앞서…피해 구제 성과까지 평가 | https://www.impacton.net/news/articleView.html?idxno=31089 | bc
-임팩트온 | 한국, 무탄소전력 조달 경제성 인도·베트남에 뒤져…송전망·시간대별 인증도 취약 | https://www.impacton.net/news/articleView.html?idxno=31086 | bc
-임팩트온 | 【ESG Deal】리반, 합성 천연가스 설비 양산·EDF, 신규 원전 6기 건설·하버, 전기차 충전 인프라 투자 | https://www.impacton.net/news/articleView.html?idxno=31081 | bc
+임팩트온 | EU 탄소시장 개편 협상 결렬…무상할당 확대·ETS2 시행 놓고 회원국 충돌 | https://www.impacton.net/news/articleView.html?idxno=31103 | bc
+임팩트온 | TNFD 도입 기업도 추가 대응 필요…ISSB 자연자본 공시의 차이점은? | https://www.impacton.net/news/articleView.html?idxno=31097 | bc
+임팩트온 | ESS 투자 39% 늘었는데 배터리 공장 투자는 5년 만에 최저…LFP로 재편되는 시장 | https://www.impacton.net/news/articleView.html?idxno=31117 | bc
+임팩트온 | LFP 배터리 확산에 폐배터리 재활용 수익성 압박…생산자 처리비용 부담도 커지나 | https://www.impacton.net/news/articleView.html?idxno=31116 | bc
+임팩트온 | 이케아, 배송 스코프3 배출량 14.6% 감소…협력사 연료정보 없으면 경유차로 산정 | https://www.impacton.net/news/articleView.html?idxno=31111 | bc
+임팩트온 | 【ESG Deal】에넬, 기후적응 대출 체결·아일랜드 그린파워, 英 최대 태양광 금융조달·히타치에너지, 핀란드 전력망 설비 공급 | https://www.impacton.net/news/articleView.html?idxno=31102 | bc

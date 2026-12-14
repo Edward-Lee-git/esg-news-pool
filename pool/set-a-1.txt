@@ -1,93 +1,92 @@
-# collected: 2026-12-14 07:30 KST
-# window: 2026-12-11 00:00 ~ 2026-12-14 07:30 KST
-# part 1 of 1, lines: 87
+# collected: 2026-12-15 07:30 KST
+# window: 2026-12-14 00:00 ~ 2026-12-15 07:30 KST
+# part 1 of 1, lines: 86
 # format: date | media | title | url | tags
 # note: 직전 날짜 정기 수집본에 이미 실린 기사는 이 목록에서 제외되어 있음
 
-2026-12-14 07:28 | medipana.com | 12월 제약 상장기업 브랜드평판…삼성바이오·셀트리온·한미약품 順 | https://www.medipana.com/news/articleView.html?idxno=424012 | ax2
-2026-12-14 06:44 | 핀포인트뉴스 | 제약 상장기업 브랜드평판 12월 빅데이터 분석... 1위 삼성바이오로직스, 2위 셀트리온, 3위 한미약품 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=513648 | a7,ax2
-2026-12-14 06:30 | 이넷뉴스 | [브랜드평판] 삼성바이오로직스, 제약 상장기업 12월 1위... 셀트리온, 한미약품 뒤이어 | https://www.enetnews.co.kr/news/articleView.html?idxno=57424 | a7,ax2
-2026-12-14 06:12 | 글로벌이코노믹 | 체코 부총리, 두코바니 원전 "향후 6개월 핵심" 경고…한수원 시공사 재선정 착수 | https://www.g-enews.com/view.php?ud=2026121406065019482bd56fbc3c_1 | a1
-2026-12-14 06:01 | 뉴스핌 | [피플N이슈](상) 국민연금 기금손실 논란…김성주 이사장 "리밸런싱 소모적 논쟁 중단해야" | https://www.newspim.com/news/view/20261213000052 | a1
-2026-12-14 06:00 | Seoul Economic Daily | U.S. Inflation Data, Micron and Oracle Earnings to Decide Santa Rally | google:Seoul Economic Daily#c80ae82d | aen3
-2026-12-14 05:48 | 비건뉴스 | 외국인·기관, 삼성바이오로직스 5일간 950억원 순매수 | https://www.vegannews.co.kr/news/article.html?no=421763 | a7,ax2
-2026-12-14 05:45 | Seoul Economic Daily | Half of Korea's Top 10 Builders Replace CEOs, Turning Younger and More Technical | google:Seoul Economic Daily#8a1da002 | aen13,aen3
-2026-12-14 01:50 | Dailyhunt | Delhi LG Sandhu hosts Maryland Lt Governor Aruna Miller; explores partnerships in healthcare, AI | google:Dailyhunt#469baf0d | aen3
-2026-12-13 22:34 | Borneo Bulletin | Samsung gears up for further expansion | google:Borneo Bulletin#4882d159 | aen3
-2026-12-13 16:40 | BeritaOne.id | Kapolsek Rengat Barat AKP Sunaryo Inisiasi Peringatan Hari Transmigrasi ke-76, Kobarkan Semangat Persatuan di Tanah Datar | google:BeritaOne.id#262a037f | aid2
-2026-12-13 14:29 | Seoul Economic Daily | Samsung Bets on NPUs as Next Growth Engine, Boosting Korea's AI Chip Value Chain | google:Seoul Economic Daily#edd62f86 | aen3
-2026-12-13 12:55 | BigGo Finance | South Korea's Samsung Electronics Sits on approximately $162 Billion War Chest, Signals Big Deals Beyond AI Infrastructure Into Biotech and Robotics | google:BigGo Finance#3b21b271 | aen3
-2026-12-13 11:15 | 머니투데이 | Expanding Naver and Aliglo, preparing for Kaycap's U.S. entry… Traditional pharma company broadens overseas markets | google:머니투데이#367dcddb | aen3
-2026-12-13 10:04 | Seoul Economic Daily | Samsung's DX Division Bets on AI Products for 2027 Rebound | google:Seoul Economic Daily#e56ddc5a | aen3
-2026-12-13 08:43 | Mongabay.co.id | Dari RAPP ke Danantara, Siapa Jamin Pemulihan Hutan? | google:Mongabay.co.id#371a4d3a | aid6
-2026-12-13 07:00 | newsway.co.kr | 로봇이 일하고 AI가 사고 잡는다...10대 건설사, 현장에 '피지컬 AI' 들인다 | https://www.newsway.co.kr/news/view?ud=2026120910311064021 | a1,a3
-2026-12-13 07:00 | it.chosun.com | "신약엔 수천억, 보안 인력은 한 자릿수"… K제약바이오 해킹 경고등 | https://it.chosun.com/news/articleView.html?idxno=3000000003129 | a7,ax2
-2026-12-13 01:37 | MLQ.ai | Samsung probes cloud partner breach after 10GB of internal files leak | google:MLQ.ai#d5e6cdf1 | aen13
-2026-12-12 22:00 | CAKAPLAH.com | Geger, Mayat Wanita Ditemukan Tertutup Pelepah Sawit di Kebun Warga Balai Jaya Rokan Hilir | google:CAKAPLAH.com#c1a465db | aid6
-2026-12-12 17:33 | Sawit Indonesia | Dari Cangkul ke Mekanisasi: Perjalanan Petani Plasma Bunut Mengelola Kebun Sawit | google:Sawit Indonesia#bfb574d6 | aid6
-2026-12-12 17:20 | RiauPagi.com | Sawit Sebagai Penopang Ekonomi dan Sosial, Malinton Purba: 'Juga Bisa Digunakan Salurkan Bantuan Darurat' | google:RiauPagi.com#6500b06a | aid6
-2026-12-12 17:14 | 뉴스핌 | 광주 신가동 재개발 잡음…비대위 "조합장 비리 의혹 수사 촉구" | https://www.newspim.com/news/view/20261211001054 | a1
-2026-12-12 15:31 | HaiSawit | Guru Besar Agroteknologi USU Marheni Uraikan Strategi Pengendalian Hama Kelapa Sawit | google:HaiSawit#e0770021 | aid6
-2026-12-12 15:14 | newsfreezone.co.kr | 전남광주특별시 광주시 신가동 재개발 조합원들, 비리 의혹 규명·사업 정상화 촉구 | https://www.newsfreezone.co.kr/news/articleView.html?idxno=724178 | a1
-2026-12-12 12:35 | Seoul Economic Daily | KOSPI Plunges 5% as AI Expert Points Beyond Chips | google:Seoul Economic Daily#5c8bdfd3 | aen3
-2026-12-12 11:00 | 이로운넷 | 광주 신가동 재개발 비대위 "조합장 비리 철저 수사·시공사 조건 사전 검증하라" | https://www.eroun.net/news/articleView.html?idxno=98745 | a1
-2026-12-12 10:42 | 국제뉴스 | 광주 신가동 재개발 조합원들, 비리 의혹 수사 촉구 | https://www.gukjenews.com/news/articleView.html?idxno=3779946 | a1
-2026-12-12 10:15 | Seoul Economic Daily | Jay Y. Lee's Daughter Joins Google, Not Samsung, at U.S. Headquarters | google:Seoul Economic Daily#86179295 | aen3
-2026-12-12 06:12 | 히트뉴스 | 비만약 사후관리 논란·먹는 임신중지약 허가… 사회적 관심 고조 | https://www.hitnews.co.kr/news/articleView.html?idxno=81621 | a10,ax2,ax3?,ax5
-2026-12-12 04:44 | 더투데이 | [단독] 삼성전자 테일러 공장서 협력업체 작업 중단…"근로자" 부상 안전 점검 중 | https://www.the-today.com/news/articleView.html?idxno=94968 | a1,a3
-2026-12-12 03:57 | Yahoo Finance Singapore | Samsung Electronics Co., Ltd. (005935.KS) stock price, news, quote and history | google:Yahoo Finance Singapore#1966fc2d | aen3
-2026-12-11 23:25 | Gagasanriau.com | Jangan Kasih Ampun! KNPI Riau Siap Seret PT Arara Abadi ke Satgas PKH, Borok Hutan dan Sawit Gelap Dibongkar Habis | google:Gagasanriau.com#38994aaf | aid10
-2026-12-11 23:13 | Seoul Economic Daily | 'Now Is Not the Time to Sell' Samsung and SK hynix, Analyst Says | google:Seoul Economic Daily#bb3a8c89 | aen3
-2026-12-11 22:41 | GoRiau.com | Tempuh Perjalanan 5,5 Jam di Tengah Banjir, Mahasiswa dan Petani Desa Sotol Pelalawan Minta Polda Riau Usut Tuntas Dugaan Mafia Tanah | google:GoRiau.com#ec3d7a2f | aid6
-2026-12-11 22:25 | BioBuzz | Georgiamune Series B financing: VOYXACT Priority Review | google:BioBuzz#587e203b | aen3
-2026-12-11 19:30 | pointdaily.co.kr | 15년째 표류 신가동 재개발, 조합원들 광주경찰청 앞 집회…“비리 수사·분담금 검증해야” | https://www.pointdaily.co.kr/news/articleView.html?idxno=329717 | a1
-2026-12-11 18:22 | Riau Makmur | Demo ke Polda Riau, Ratusan Warga Desa Sotol Desak PT MUP Jadi Tersangka Kejahatan Perkebunan - Riau Makmur | google:Riau Makmur#07e4c94c | aid6
-2026-12-11 16:50 | vop.co.kr | 삼성물산 주거 플랫폼 ‘홈닉’, 도입 건설사 1년 새 2배 늘어 | https://vop.co.kr/A00001698017.html | a1
-2026-12-11 16:47 | SBS | KOSPI Plunges 5.36% on 'Black Friday' Amid AI Funding Concerns | google:news.sbs.co.kr#2afebed7 | aen3
-2026-12-11 16:42 | 핀포인트뉴스 | 엔스케일 데이터센터 중단 충격…삼성전자·SK하이닉스 직격탄 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=513470 | a7,ax2
-2026-12-11 16:34 | MTN | 삼성물산, 광주 신가동 재개발 연내 수주 가능…누적 14.9조 달성 ‘눈앞’ / MTN 머니투데이방송 | https://news.mtn.co.kr/article/2026121116273970703 | a1
-2026-12-11 16:25 | Business Recorder | South Korea shares set for weekly decline on AI selloff | google:Business Recorder#b3074b10 | aen3
-2026-12-11 16:22 | 뉴스1 | KOSPI Plunges 5.36%, Retreats to 5,060 Level; Foreign Investors Net Sell 2.7 Trillion KRW | google:뉴스1#6978447d | aen3
-2026-12-11 16:19 | 머니투데이 | KOSPI plunges 5% as year-end outlook darkens, next week seen as critical | google:머니투데이#a5df6ad8 | aen3
-2026-12-11 16:14 | 디지털투데이 | KOSPI sinks more than 5 percent as foreigners dump 2.7 billion won | google:디지털투데이#b9ac83d0 | aen3
-2026-12-11 16:13 | Seoul Economic Daily | KOSPI Plunges 5% to 5,060 as Foreigners Dump 2.7 Trillion Won | google:Seoul Economic Daily#38f63334 | aen3
-2026-12-11 16:12 | 스트레이트뉴스 | K디벨로퍼 美 도시재생 뚫는다…KIND, 캔자스시티 재개발 타당성 조사 착수 | https://www.straightnews.co.kr/news/articleView.html?idxno=317541 | a1
-2026-12-11 16:12 | pointdaily.co.kr | '1위 굳히기' 나선 현대건설…잠실 장미 띄웠지만 '자문료 수사' 발목 | https://www.pointdaily.co.kr/news/articleView.html?idxno=329682 | a1
-2026-12-11 15:54 | Riau Mandiri | Mengabarkan dengan Cepat dan Akurat | google:Riau Mandiri#b9297f9a | aid6
-2026-12-11 15:51 | 머니투데이 | Another Black Friday as KOSPI plunges more than 5% after sell-sidecar activation - MoneyToday | google:머니투데이#e70d2df2 | aen3
-2026-12-11 15:46 | press9.kr | 삼성바이오로직스, 폴리펩타이드 인수 브라질 관문도 통과 | http://www.press9.kr/news/articleView.html?idxno=88227 | a7,ax2
-2026-12-11 15:37 | 매일경제 | AI Investment Worries Send KOSPI Tumbling... A 5% Plunge Puts the 5,000 Level at Risk | google:매일경제#7f5c76d5 | aen3
-2026-12-11 15:02 | newsway.co.kr | 주거 플랫폼 키우는 삼성물산…홈닉, 몸집 키웠지만 수익화는 숙제 | https://www.newsway.co.kr/news/view?ud=2026121114075377366 | a1
-2026-12-11 14:56 | 아시아타임즈 | 한수원의 체코 원전 '새판 짜기'…삼성물산·현대·대우건설 3파전 주목 | https://www.asiatime.co.kr/article/20261211500094 | a1
-2026-12-11 14:48 | 잡포스트 | 삼성바이오로직스, 분기 매출 1.49조원…장중 주가는 145만1,000원 | https://www.job-post.co.kr/news/articleView.html?idxno=244744 | a7,ax2
-2026-12-11 14:06 | 뉴스투데이 | [컬처핏A+(85)] 삼성바이오로직스 환경그룹, 9개 자격증으로 쌓은 전문성...환경 안전의 빈틈 막는다 | https://www.news2day.co.kr/article/20261211500076 | a7,ax2
-2026-12-11 14:05 | CAKAPLAH.com | Wakil Ketua DPRD Rohul Tagih Realisasi Kebun Masyarakat 20 Persen PT Padasa Enam Utama | google:CAKAPLAH.com#1d54bfe9 | aid6
-2026-12-11 13:52 | 더투데이 | 삼성물산·삼성중공업 참여 인니 LNG 발전소, ADB 최종 심사 초읽기 | https://www.the-today.com/news/articleView.html?idxno=94942 | a1
-2026-12-11 13:40 | Aju Press | KOSPI Plummets Over 4% Amid 2 Trillion Won Sell-Off by Foreign Investors | google:Aju Press#63d6062d | aen3
-2026-12-11 13:07 | The Economic Times | South Korean stocks tumble over 4% as AI concerns, Fed tightening fears weigh | google:The Economic Times#b5baaa59 | aen3
-2026-12-11 12:41 | 머니투데이 | Sell-side circuit breaker triggered within 7 minutes of market open… KOSPI plunges to the 5,100 level amid ‘AI funding crunch shock’ | google:머니투데이#02352ee9 | aen3
-2026-12-11 12:37 | HaiSawit | Cegah Risiko Kemiskinan Akibat Kecelakaan Kerja, BPJS Ketenagakerjaan Ajak Koperasi Sawit Jadi Agen Perlindungan Pekerja | google:HaiSawit#e7797e9b | aid6
-2026-12-11 11:49 | Seoul Economic Daily | Top 1% Traders Snap Up Samsung, SK hynix as Chip Stocks Tumble | google:Seoul Economic Daily#2042297c | aen3
-2026-12-11 11:38 | cbci.co.kr | 신재생에너지 관련주 차별화…주성엔지니어링·한화솔루션 하락, 대주전자재료·금양그린파워 상승 | https://www.cbci.co.kr/news/articleView.html?idxno=635457 | a1
-2026-12-11 11:15 | 뉴스1 | KOSPI Plunges Into 4% Range, Threatening 5,100 Level; Foreign Investors Net Sell 1 Trillion KRW | google:뉴스1#40651a78 | aen3
-2026-12-11 10:54 | Wisevoter | SillaGen Wins Japan Patent Decision for SJ-640 Oncolytic Virus Candidate | google:Wisevoter#b10f5967 | aen4
-2026-12-11 10:36 | 핀포인트뉴스 | 대형 바이오주 조정 국면 진입…삼성바이오로직스·SK바이오팜, 반등 계기는 언제? | https://www.pinpointnews.co.kr/news/articleView.html?idxno=513283 | a7,ax2
-2026-12-11 10:04 | 아시아경제 | KOSPI Falls More Than 3% Early, Hovers at 5,100; Samsung Electronics, SK hynix Weaken | google:아시아경제#3e3ef6c9 | aen3
-2026-12-11 09:55 | 매일경제 | MK Signal Flags Golden Crosses for Wonpoong (008370), Samsung Biologics (207940) | google:매일경제#c23de1bc | aen3
-2026-12-11 09:44 | SBS | KOSPI Plummets Over 4% in Early Trading Amid U.S. Market Slump, Falling to 5,100 Range | google:news.sbs.co.kr#838787aa | aen3
-2026-12-11 09:41 | 뉴스1 | KOSPI Falls 4%, Sell-Side Sidecar Triggered Amid U.S. Tightening and AI Investment Concerns | google:뉴스1#7a16b69e | aen3
-2026-12-11 09:40 | Aju Press | KOSPI Plummets Nearly 4% Amid Foreign and Institutional Selling, Sell Sidecar Activated | google:Aju Press#6efaa240 | aen3
-2026-12-11 09:30 | 데일리팝 | 삼성물산 '홈닉' 2년 만에 25개 건설사로…대광건영도 도입 협약 | http://www.dailypop.kr/news/articleView.html?idxno=105663 | a1
-2026-12-11 09:25 | CatatanRiau.com | Polsek Kerumutan Ungkap Sabu, Tersangka Ditangkap | google:CatatanRiau.com#e5850749 | aid6
-2026-12-11 09:24 | 핀포인트뉴스 | 바이오 투심 냉각에도 삼성바이오로직스 상승…모더나 조정 여파 어디까지? | https://www.pinpointnews.co.kr/news/articleView.html?idxno=513246 | a7,ax2
-2026-12-11 09:13 | 디지털투데이 | KOSPI plunges more than 4 percent, triggers sell sidecar within 7 minutes | google:디지털투데이#6ac64657 | aen3
-2026-12-11 09:12 | 뉴스1 | SK증권 "지주사 재평가 국면…SK·삼성물산 최선호주" | https://www.news1.kr/finance/general-stock/6383410 | a1
-2026-12-11 09:05 | 매일경제 | [Breaking] KOSPI Plunges More Than 4% on U.S. AI Funding Crunch Fears... Samsung Electronics Falls 4%, SK hynix 6% | google:매일경제#63aee52a | aen3
-2026-12-11 09:00 | 한국경제TV | 대광건영, 삼성물산과 ‘홈닉’ MOU 체결…‘송도 대광로제비앙 모아엘가’ 첫 적용 | http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100207&t=NN | a1
-2026-12-11 08:54 | ANTARA News Riau | Warga eks-transmigran berhasil kembangkan peternakan sapi perah di Pelawan Riau | google:ANTARA News Riau#09a033d3 | aid6
-2026-12-11 08:26 | Seoul Economic Daily | Celtic's Yang Hyun-jun Scores Third of Season, Wins Decisive Penalty | google:Seoul Economic Daily#484b39a0 | aen2
-2026-12-11 08:20 | datanews.co.kr | 반도체 특수에 웃는 건설사…삼성물산·SK에코플랜트 | http://www.datanews.co.kr/news/article.html?no=148093 | a1
-2026-12-11 07:55 | BigGo Finance | South Korea's Big 5 Pharma Revenue Nears $7.3 Billion on Tech Exports; R&D Expansion Becomes Next Task | google:BigGo Finance#3b9bd355 | aen3
-2026-12-11 07:32 | 팝콘뉴스 | SK증권 “상속·증여 세법 개정에 지주사 주주환원 기대…삼성물산·SK 최선호” | http://www.popcornnews.net/news/articleView.html?idxno=143703 | a1
-2026-12-11 07:30 | Chosunbiz | Korean tax changes raise hopes for holding company shareholder returns | google:Chosunbiz#336088bf | aen2
-2026-12-11 01:11 | Yahoo Finance UK | Samsung Biologics Co.,Ltd. (207940.KS) stock price, news, quote and history | google:Yahoo Finance UK#c199815e | aen3,aen5
+2026-12-15 07:01 | 아이뉴스24 | [2026 건설실록①] '시평 13년 왕좌' 삼성물산, 정비수주 건당 1조 넘겼다 | http://www.inews24.com/view/2036648 | a1
+2026-12-15 07:00 | ceoscoredaily.com | 10대 건설사 해외수주 성적표 보니…삼성물산, 40억 달러 ‘선두’ | https://www.ceoscoredaily.com/page/view/2026121416434190573 | a1
+2026-12-15 06:00 | 뉴스핌 | 사과 없는 이해욱 DL 회장…노조 반발 확산 땐 해임론 부상 | https://www.newspim.com/news/view/20261214000993 | a1
+2026-12-15 04:16 | 비건뉴스 | 삼성바이오로직스 기관 순매수 236억…외국인의 3.3배 | https://www.vegannews.co.kr/news/article.html?no=422459 | a7,ax2
+2026-12-15 02:14 | GoRiau.com | PT Musim Mas Beri Reward untuk 8 Desa Bebas Karhutla, Dorong Masyarakat Jadi Garda Terdepan Jaga Lingkungan | google:GoRiau.com#d1f9b518 | aid6
+2026-12-14 23:11 | Seoul Economic Daily | Strawberry Prices Halve in a Month as Winter Supply Swells | google:Seoul Economic Daily#18dd645c | aen1,aen3
+2026-12-14 22:41 | www.techtimes.co.uk | Hackers Steal Thousands of Samsung’s Internal Files Without Ever Breaching Its Network | google:www.techtimes.co.uk#afa1a8ad | aen13
+2026-12-14 21:30 | econonews.co.kr | 코스피, 1%대 상승에 5100선 회복...삼성바이오로직스, LG에너지솔루션 등 상승 | http://www.econonews.co.kr/news/articleView.html?idxno=448631 | a7,ax2
+2026-12-14 21:26 | 뉴스웍스 | KOSPI recovers to 5,130 amid hopes for easing tensions in the Middle East…Foreigners' Selling Continues | google:뉴스웍스#2234b774 | aen1,aen3
+2026-12-14 21:02 | ad-hoc-news.de | KOSPI Closes 1.32% Higher at 5,131.24 as Tech Shares Rebound | google:ad-hoc-news.de#fd725be2 | aen3
+2026-12-14 20:34 | Nasdaq | How Well Is J&J Positioned to Manage Its Biggest Headwinds? | google:Nasdaq#b80f2a44 | aen4
+2026-12-14 19:52 | HALLORIAU.COM | Desa di Pelalawan Terima Reward PT Musim Mas, Ini Kriteria Penilaiannya | google:HALLORIAU.COM#f183cf85 | aid6
+2026-12-14 19:15 | www.theconnectmoney.com | KOSPI Rebounds Above 5,130 After Plunging More Than 5%; KOSDAQ Jumps 3.71% | google:www.theconnectmoney.com#e54bd3ab | aen3
+2026-12-14 19:15 | www.theconnectmoney.com | KOSPI recovers above 5,130 after plunging more than 5%; KOSDAQ surges 3.71% | google:www.theconnectmoney.com#7d0afa75 | aen3
+2026-12-14 18:37 | Seoul Economic Daily | Driverless Robotaxi Hits Seoul Streets, but E2E Tech Holds Key to Scale | google:Seoul Economic Daily#f292cec8 | aen1
+2026-12-14 18:08 | 뉴데일리경제 | 美 바이오시밀러 규제장벽 낮춘다 … 셀트리온·삼성에피스 득실 따져보니 | https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450341.html | ax3
+2026-12-14 18:01 | Seoul Economic Daily | LH Chief Says Loan Curbs Must Stay to Keep Home Prices in Check | google:Seoul Economic Daily#a8a857f8 | aen1,aen3
+2026-12-14 17:51 | Korea JoongAng Daily | Korea faces extra 5.8 billion won in interest payments to Elliott over Samsung merger dispute | google:Korea JoongAng Daily#d6bd8280 | aen1
+2026-12-14 17:50 | Seoul Economic Daily | Samsung Pulls HBM4E Launch Forward by Three Months, Eyes 43% Share in 2027 | google:Seoul Economic Daily#34855250 | aen3
+2026-12-14 17:49 | Transparansi Indonesia | Pemda Kampar Siapkan Bibit Sawit PPKS Simalungun Medan Untuk Masyarakat Kampar Harga Subsidi Rp35 Ribu Perbatang | google:Transparansi Indonesia#e2b382fb | aid6
+2026-12-14 17:47 | 뉴시스 | '1조' 목동한신청구 리모델링 사업 현설, 삼성물산만 참석 | https://www.newsis.com/view/NISX20261214_0003908380 | a1
+2026-12-14 17:31 | GoRiau.com | Niat Lindungi Warga dan Gajah Sumatera di Tebo, Petugas Penertiban Pagar Listrik Justru Diduga Dianiaya | google:GoRiau.com#e2b47dc5 | aid9
+2026-12-14 17:12 | 비즈니스포스트 | 삼성바이오로직스 인수 앞둔 폴리펩타이드 실적 개선 청신호, 존 림 비... | https://www.businesspost.co.kr/BP?command=article_view&num=454439 | a7,ax2
+2026-12-14 16:39 | polinews.co.kr | 현대건설·삼성물산 선두 경쟁···GS건설 추격, 내년 정비사업도 격전 | https://www.polinews.co.kr/news/articleView.html?idxno=750654 | a1
+2026-12-14 16:35 | BigGo Finance | South Korea's KOSPI Rebounds to 5,131 on Bargain Hunting; KOSDAQ Jumps 3.7% | google:BigGo Finance#f98ae905 | aen1,aen3
+2026-12-14 16:17 | 뉴스웍스 | K-Bio heads to JP Morgan ...Will Technology Export and Big Pharma Collaboration Open the Way | google:뉴스웍스#8ec14fbf | aen3
+2026-12-14 16:17 | 디지털타임스 | "대주주도 주가 부양"… ‘만년 저평가’ 지주사, 연말 주도주 급부상 | https://www.dt.co.kr/article/12100533?ref=naver | a1
+2026-12-14 16:13 | 파이낸셜뉴스 | KOSPI Reclaims 5,100 Level on Bargain Hunting; KOSDAQ Jumps More Than 3% [fn Closing Market Wrap] | google:파이낸셜뉴스#94448581 | aen1,aen3
+2026-12-14 16:01 | 아시아경제 | KOSPI Closes Up in 1% Range Amid Foreign Net Selling | google:아시아경제#7fba5d6e | aen3
+2026-12-14 16:01 | 동아일보 | 공정위, DL이앤씨 등 건설사 9곳 입찰 담합 현장조사 착수 | https://www.donga.com/news/Economy/article/all/20261214/135196121/1 | a12,ax6
+2026-12-14 15:59 | METRORIAU.COM | Lima Daerah di Riau Masih Banjir, 6.206 KK Terdampak | google:METRORIAU.COM#62c9e58f | aid1
+2026-12-14 15:52 | 공감신문 | 엘리엇 ISDS 패소 정부, 법률비용 이자 58억원 더 낸다 | https://www.gokorea.kr/news/articleView.html?idxno=889216 | a1
+2026-12-14 15:50 | fieldnews.kr | [마감 시황] 코스피, 상승 마감…LG에너지솔루션·삼성바이오로직스 강세 | http://www.fieldnews.kr/news/articleView.html?idxno=33892 | a7,ax2
+2026-12-14 15:47 | 매일경제 | KOSPI Rebounds 1.3% to Close at the 5,130 Level; KOSDAQ Rises in the 3% Range | google:매일경제#6d6221c2 | aen3
+2026-12-14 15:40 | 이투데이 | 엘리엇 ISDS 패소한 정부…법률비용 이자 58억원 추가 부담 | https://www.etoday.co.kr/news/view/2660624 | a1
+2026-12-14 15:36 | 데일리안 | '엘리엇 국제투자분쟁' 패소한 정부…법률 이자 58억 추가 부담 | https://www.dailian.co.kr/news/view/1727109/?sc=Naver | a1
+2026-12-14 15:33 | Southern Maryland News Net | Governor Moore Announces New Maryland Department of Economic Growth | google:Southern Maryland News Net#a33717fd | aen3
+2026-12-14 15:31 | Seoul Economic Daily | Who Are Korea's 20 Young Artists to Watch? | google:Seoul Economic Daily#d01f269e | aen1,aen3
+2026-12-14 15:24 | Seoul Economic Daily | Busan-Jinhae Free Zone Inspects Winter Safety at Construction Sites | google:Seoul Economic Daily#4b25880b | aen13
+2026-12-14 15:09 | 더팩트 | 삼성물산, 공사비 '2조' 광주 신가동 재개발 품나…올해 목표 달성 청신호 - 경제 / 기사 | https://news.tf.co.kr/read/economy/2400791.htm | a1
+2026-12-14 14:50 | 뉴스1 | 반도체 급락장서 빛난 삼성바이오로직스…기업가치 재평가 기대 | https://www.news1.kr/bio/pharmaceutical-bio/6386117 | a7,ax2
+2026-12-14 14:35 | Chosunbiz | South Korea owes 5.8 billion won more in interest in Elliott dispute | google:Chosunbiz#6b7bb086 | aen1,aen2
+2026-12-14 14:29 | Seoul Economic Daily | U.S. Senate Passes Biosimilar Deregulation Bill, Dropping Extra Review | google:Seoul Economic Daily#2bfb8fea | aen3
+2026-12-14 14:23 | 파이낸셜뉴스 | Hana Securities Holds 2026 Rivals Cup Qualifier With 24 Teams | google:파이낸셜뉴스#d9cdb036 | aen3
+2026-12-14 14:22 | 핀포인트뉴스 | mRNA 생산·핵심 원료 수혜 어디로…삼성바이오로직스·에스티팜 주가 탄력 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=513846 | a7,ax2
+2026-12-14 14:17 | riaupos.co | Rekonstruksi Jalan Padang Bulan–Pasir Intan di Rokan Hulu Hampir Rampung, Proyek Rp6,4 Miliar Tinggal Pemasangan Marka | google:riaupos.co#a51351fe | aid8
+2026-12-14 14:15 | 파이낸셜뉴스 | KOSPI Rises in the 1% Range, KOSDAQ in the 3% Range on Rebound Buying [FN Afternoon Market Update] | google:파이낸셜뉴스#645fa5f0 | aen1,aen3
+2026-12-14 13:58 | 파이낸셜포스트 | 공정거래위원회, 대형 건설사 9곳 동시 현장조사 | https://www.financialpost.co.kr/news/articleView.html?idxno=306696 | a1
+2026-12-14 13:57 | Seoul Economic Daily | Korea Faces 5.8 Billion Won More in Interest in Elliott ISDS Case | google:Seoul Economic Daily#3b447924 | aen1
+2026-12-14 13:55 | 아시아경제 | 'Government Loses Elliott ISDS Case': To Pay an Additional 5.8 Billion Won in Interest on Legal Costs | google:아시아경제#b1226c28 | aen1
+2026-12-14 13:52 | YTN | 정부, '엘리엇 국제투자분쟁 패소' 법률이자 추가 부담 | https://www.ytn.co.kr/_ln/0103_202612141352559059 | a1
+2026-12-14 13:52 | 잡포스트 | 삼성바이오로직스 151만4,000원…분기 영업이익 6,401억원 | https://www.job-post.co.kr/news/articleView.html?idxno=245021 | a7,ax2
+2026-12-14 13:52 | 매일일보 | 신세계·KT·삼성바이오 결선행…하나증권 테니스 대회 '라이벌스컵' | https://www.m-i.kr/news/articleView.html?idxno=2030635 | ax2
+2026-12-14 13:37 | Seoul Economic Daily | Samsung Retakes Memory Crown as SK hynix Closes In, Super Cycle Looms | google:Seoul Economic Daily#5ad0bf96 | aen1,aen3
+2026-12-14 13:37 | The Korea Times | Everland brings Japan's viral Chiikawa characters to life in winter festival | google:The Korea Times#00eba644 | aen1
+2026-12-14 13:33 | Seoul Economic Daily | Top Traders Snap Up Samsung Electronics as Stock Breaks Below 200,000 Won | google:Seoul Economic Daily#d99c6f0d | aen1,aen3
+2026-12-14 13:06 | 연합뉴스 | '엘리엇 국제투자분쟁' 패소한 정부…법률이자 58억원 더 내야 | https://www.yna.co.kr/view/AKR20261214088500004?input=1195m | a1
+2026-12-14 12:59 | 뉴스1 | From Thailand’s Highways to the Burj Khalifa: Six Decades of South Korea’s Overseas Construction Industry | google:뉴스1#edbd736c | aen1
+2026-12-14 12:55 | BigGo Finance | South Korea's Hanyang ENG Tops 1.2 Trillion Won in Order Backlog; 2026 Nine-Month Operating Profit Hits 766 Billion Won on Semiconductor Capex Boom | google:BigGo Finance#6305aded | aen1
+2026-12-14 11:56 | 뉴스핌 | 정부, '엘리엇 ISDS 패소' 결정문 수령…이자 58억 증가 | https://www.newspim.com/news/view/20261214000686 | a1
+2026-12-14 11:51 | Seoul Economic Daily | Investors in Their 40s and 50s Hold 60% of Korea's Crypto Assets | google:Seoul Economic Daily#7d46698e | aen1,aen3
+2026-12-14 11:51 | 국민일보 | Even the Carousel and Cable Car Get Chiikawa Makeovers as Everland Winter Festival Opens on the 19th | google:국민일보#040c8381 | aen1
+2026-12-14 11:31 | Seoul Economic Daily | Top Traders Load Up on Samsung, SK hynix on Big Tech Earnings Hopes | google:Seoul Economic Daily#3516e35b | aen1,aen3
+2026-12-14 11:24 | 파이낸셜뉴스 | KOSPI Rises in 1% Range Despite Joint Selling by Retail and Foreign Investors, Reclaims 5,100 Level [fn Morning Market Update] | google:파이낸셜뉴스#7a13a402 | aen1,aen3
+2026-12-14 11:06 | cbci.co.kr | 제약 상장기업 브랜드평판 2026년 12월 빅데이터…1위 삼성바이오로직스·2위 셀트리온·3위 한미약품 | https://www.cbci.co.kr/news/articleView.html?idxno=635980 | a7,ax2
+2026-12-14 11:03 | 서울경제 | 근로자 방어권 vs 기업 신속 조사…‘변호사 동석권’ 쟁점 부상 | https://www.sedaily.com/article/20126327?ref=naver | a1?
+2026-12-14 11:00 | Yahoo! Finance Canada | Madrigal Pharmaceuticals Inc (YDO1.HM) Options Chain - Yahoo Finance | google:Yahoo! Finance Canada#af2dc09a | aen5
+2026-12-14 10:58 | 매일경제 | Top Stock Investors Now: Samsung Electronics, SK hynix Buy Again as Enki WhiteHat Hits Limit | google:매일경제#934ff433 | aen3
+2026-12-14 10:48 | Seoul Economic Daily | Ko Hyun-jung's Elegant Guest Look Shines at Ha Jung-woo's Wedding | google:Seoul Economic Daily#aa1d9143 | aen3
+2026-12-14 10:38 | energy-news.co.kr | 제약 상장기업 2026년 12월 브랜드평판...삼성바이오로직스, 셀트리온, 한미약품 順 | https://www.energy-news.co.kr/news/articleView.html?idxno=230568 | a7,ax2
+2026-12-14 10:36 | Seoul Economic Daily | Korea's Three NPU Startups Face Real Test as IPO Race Heats Up | google:Seoul Economic Daily#8358efdd | aen1
+2026-12-14 10:34 | Indragirione.com | Warga Sungai Sialang Hulu Laporkan Dugaan Perampasan Lahan 42,5 Hektar ke Kejati Riau | google:Indragirione.com#3e580e20 | aid9
+2026-12-14 10:32 | Seoul Economic Daily | Samsung Weighs 265.5 Billion Won Investment in Rebellions | google:Seoul Economic Daily#4294cdea | aen1,aen3
+2026-12-14 10:26 | 한스경제 | 美 바이오시밀러 빗장 풀린다…셀트리온·삼성바이오에피스 기회 | http://www.hansbiz.co.kr/news/articleView.html?idxno=893547 | a10,ax2,ax5
+2026-12-14 10:15 | Seoul Economic Daily | Kiwoom Cuts Samsung Electronics Target on Faster Memory Price Declines | google:Seoul Economic Daily#5cb7af09 | aen1,aen3
+2026-12-14 10:09 | Seoul Economic Daily | LS Donates School Bus to Bhutan Middle School | google:Seoul Economic Daily#c056187b | aen1,aen3
+2026-12-14 09:55 | 아시아경제 | AI Shock Sends Stocks Tumbling... CEO Lee Dongwoo Focuses on Distinctive Supply-and-Demand Trends Amid the Downturn | google:아시아경제#fcf67ba5 | aen3
+2026-12-14 09:47 | Seoul Economic Daily | Everland Opens Chiikawa Winter Festival 'Holiday Wish' on Dec. 19 | google:Seoul Economic Daily#45e46e27 | aen1
+2026-12-14 09:21 | 아시아경제 | KOSPI Rises More Than 2% Early, Reclaims 5,100 Level | google:아시아경제#2f9c7ff7 | aen3
+2026-12-14 09:17 | 매일경제 | KOSPI Opens Higher, Reclaims 5,100 Mark... Jumps Into 2% Range Early | google:매일경제#fdd304a1 | aen3
+2026-12-14 08:33 | 아시아경제 | Everland to Hold "Holiday Wish" Winter Festival with Popular Character Chiikawa | google:아시아경제#eb3572a8 | aen1
+2026-12-14 07:50 | thebigdata.co.kr | 삼성바이오로직스, 12월 제약 상장기업 브랜드평판 1위...한미약품 상승률 최고 | https://www.thebigdata.co.kr/view.php?ud=202612140746038551d0a8833aad_23 | a7,ax2
+2026-12-14 07:00 | Seoul Economic Daily | Korean Drugmakers Speed Up AI Shift With New Control Towers | google:Seoul Economic Daily#b835a208 | aen3
+2026-12-14 07:00 | Seoul Economic Daily | Samsung, SK hynix Weight in KOSPI Falls to 7-Month Low | google:Seoul Economic Daily#d2ac8cf5 | aen1,aen3
+2026-12-14 05:30 | Seoul Economic Daily | AI Imagery Firm Dabeeo to List on KOSDAQ; Zenon, PGT Open Subscriptions | google:Seoul Economic Daily#c2b77ceb | aen1
+2026-12-14 00:00 | Satujuang.com | Irigasi Diduga Dirusak PT MPA, 50 Hektare Sawah di Seluma Beralih Jadi Kebun Sawit | google:Satujuang.com#ef328485 | aid9
