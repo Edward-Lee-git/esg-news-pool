@@ -1,15 +1,15 @@
 # 임팩트온 유료(구독자 전용) 기사 제외 결과 — 수집기가 자동으로 만든다(루틴은 읽지 않고 /check 가 읽는다)
-collected: 2026-12-15 07:30 KST
+collected: 2026-12-16 07:30 KST
 mode: on
 status: ok
-checked: 17 (유료 6 · 무료 11 · 판정불가 0)
+checked: 16 (유료 6 · 무료 10 · 판정불가 0)
 excluded: 6건 (세트별 a 0 · b 6 · c 6 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
-reasons: free 11, paid 6
+reasons: free 10, paid 6
 
 # 제외한 기사(매체 | 제목 | 주소 | 세트)
-임팩트온 | EU 탄소시장 개편 협상 결렬…무상할당 확대·ETS2 시행 놓고 회원국 충돌 | https://www.impacton.net/news/articleView.html?idxno=31103 | bc
-임팩트온 | TNFD 도입 기업도 추가 대응 필요…ISSB 자연자본 공시의 차이점은? | https://www.impacton.net/news/articleView.html?idxno=31097 | bc
-임팩트온 | ESS 투자 39% 늘었는데 배터리 공장 투자는 5년 만에 최저…LFP로 재편되는 시장 | https://www.impacton.net/news/articleView.html?idxno=31117 | bc
-임팩트온 | LFP 배터리 확산에 폐배터리 재활용 수익성 압박…생산자 처리비용 부담도 커지나 | https://www.impacton.net/news/articleView.html?idxno=31116 | bc
-임팩트온 | 이케아, 배송 스코프3 배출량 14.6% 감소…협력사 연료정보 없으면 경유차로 산정 | https://www.impacton.net/news/articleView.html?idxno=31111 | bc
-임팩트온 | 【ESG Deal】에넬, 기후적응 대출 체결·아일랜드 그린파워, 英 최대 태양광 금융조달·히타치에너지, 핀란드 전력망 설비 공급 | https://www.impacton.net/news/articleView.html?idxno=31102 | bc
+임팩트온 | 알리안츠, 재생에너지 보험손실 분석…태양광 피해액 79% 자연재해·해상풍력 대형 사고 건당 86억원 | https://www.impacton.net/news/articleView.html?idxno=31136 | bc
+임팩트온 | SEMI, 반도체 7개 부문 이중중대성 평가…파운드리 기후 영향·완제품 재무위험 부각 | https://www.impacton.net/news/articleView.html?idxno=31132 | bc
+임팩트온 | 데이터센터 한 곳에 56조원…보험사, 자연재해 위험 분산 위해 재해채권 발행 검토 | https://www.impacton.net/news/articleView.html?idxno=31128 | bc
+임팩트온 | EU, 한국산 車부품 유럽산 인정 추진…배터리 원산지는 여권으로 증빙 | https://www.impacton.net/news/articleView.html?idxno=31130 | bc
+임팩트온 | 듀폰, 제품탄소발자국 영업에 활용…올림푸스 저탄소 소재 채택·현대차도 협력사에 PCF 요구 | https://www.impacton.net/news/articleView.html?idxno=31126 | bc
+임팩트온 | 【ESG Deal】LCI, 탄소 포집 결합 천연가스 발전소 금융조달·아쿠아포르투스, 시리즈B 투자유치·통신사 플레이, 지속가능연계대출 전환 | https://www.impacton.net/news/articleView.html?idxno=31122 | bc
