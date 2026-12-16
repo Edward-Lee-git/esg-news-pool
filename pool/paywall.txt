@@ -1,15 +1,12 @@
 # 임팩트온 유료(구독자 전용) 기사 제외 결과 — 수집기가 자동으로 만든다(루틴은 읽지 않고 /check 가 읽는다)
-collected: 2026-12-16 07:30 KST
+collected: 2026-12-17 07:30 KST
 mode: on
 status: ok
-checked: 16 (유료 6 · 무료 10 · 판정불가 0)
-excluded: 6건 (세트별 a 0 · b 6 · c 6 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
-reasons: free 10, paid 6
+checked: 17 (유료 3 · 무료 14 · 판정불가 0)
+excluded: 3건 (세트별 a 0 · b 3 · c 3 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
+reasons: free 14, paid 3
 
 # 제외한 기사(매체 | 제목 | 주소 | 세트)
-임팩트온 | 알리안츠, 재생에너지 보험손실 분석…태양광 피해액 79% 자연재해·해상풍력 대형 사고 건당 86억원 | https://www.impacton.net/news/articleView.html?idxno=31136 | bc
-임팩트온 | SEMI, 반도체 7개 부문 이중중대성 평가…파운드리 기후 영향·완제품 재무위험 부각 | https://www.impacton.net/news/articleView.html?idxno=31132 | bc
-임팩트온 | 데이터센터 한 곳에 56조원…보험사, 자연재해 위험 분산 위해 재해채권 발행 검토 | https://www.impacton.net/news/articleView.html?idxno=31128 | bc
-임팩트온 | EU, 한국산 車부품 유럽산 인정 추진…배터리 원산지는 여권으로 증빙 | https://www.impacton.net/news/articleView.html?idxno=31130 | bc
-임팩트온 | 듀폰, 제품탄소발자국 영업에 활용…올림푸스 저탄소 소재 채택·현대차도 협력사에 PCF 요구 | https://www.impacton.net/news/articleView.html?idxno=31126 | bc
-임팩트온 | 【ESG Deal】LCI, 탄소 포집 결합 천연가스 발전소 금융조달·아쿠아포르투스, 시리즈B 투자유치·통신사 플레이, 지속가능연계대출 전환 | https://www.impacton.net/news/articleView.html?idxno=31122 | bc
+임팩트온 | 탄소감축 목표 늦추면 대출금리는?…메차그룹, 6520억원 대출 연계 목표 5년 늦춰 | https://www.impacton.net/news/articleView.html?idxno=31156 | bc
+임팩트온 | 영국 CBAM, EU 탄소비용도 공제…韓 수출기업, EU 재수출 시 공제액 비교해야 | https://www.impacton.net/news/articleView.html?idxno=31144 | bc
+임팩트온 | 【ESG Deal】카르만, 데이터센터 냉각기술 투자유치·IFC, 수처리 기업 투자·샤인, 핵융합 기술 자금조달 | https://www.impacton.net/news/articleView.html?idxno=31141 | bc
