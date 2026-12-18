@@ -1,12 +1,13 @@
 # 임팩트온 유료(구독자 전용) 기사 제외 결과 — 수집기가 자동으로 만든다(루틴은 읽지 않고 /check 가 읽는다)
-collected: 2026-12-18 07:31 KST
+collected: 2026-12-18 10:26 KST
 mode: on
 status: ok
-checked: 19 (유료 8 · 무료 11 · 판정불가 0)
-excluded: 8건 (세트별 a 0 · b 8 · c 8 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
-reasons: free 11, paid 8
+checked: 22 (유료 9 · 무료 13 · 판정불가 0)
+excluded: 9건 (세트별 a 0 · b 9 · c 9 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
+reasons: free 13, paid 9
 
 # 제외한 기사(매체 | 제목 | 주소 | 세트)
+임팩트온 | 【ESG Deal】프런티어, 탄소제거 구매계약·솔라 머티리얼즈, 시리즈B 마감·할터, 시리즈F 투자유치 | https://www.impacton.net/news/articleView.html?idxno=31182 | bc
 임팩트온 | 선박 탄소효율 따라 연간 이자비용 최대 2억원 차이…글로벌 은행의 선박금융 심사 기준은 | https://www.impacton.net/news/articleView.html?idxno=31173 | bc
 임팩트온 | 코치 모기업 태피스트리, 원재료 95% 3차 협력사까지 추적…DNA 표식으로 가죽 검증 | https://www.impacton.net/news/articleView.html?idxno=31175 | bc
 임팩트온 | 미쓰비시 이어 폴란드까지…폭스콘, 전기차판 ‘아이폰 위탁생산’ 확대 | https://www.impacton.net/news/articleView.html?idxno=31178 | bc
