@@ -1,18 +1,14 @@
 # 임팩트온 유료(구독자 전용) 기사 제외 결과 — 수집기가 자동으로 만든다(루틴은 읽지 않고 /check 가 읽는다)
-collected: 2026-12-18 10:26 KST
+collected: 2026-12-21 07:30 KST
 mode: on
 status: ok
-checked: 22 (유료 9 · 무료 13 · 판정불가 0)
-excluded: 9건 (세트별 a 0 · b 9 · c 9 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
-reasons: free 13, paid 9
+checked: 16 (유료 5 · 무료 11 · 판정불가 0)
+excluded: 5건 (세트별 a 0 · b 5 · c 5 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
+reasons: free 11, paid 5
 
 # 제외한 기사(매체 | 제목 | 주소 | 세트)
+임팩트온 | AI 물발자국 측정, 반도체 제조까지 확대되나...새로운 방법론 등장 | https://www.impacton.net/news/articleView.html?idxno=31197 | bc
+임팩트온 | 인증·컨설팅서 엔지니어링·투자실사로…글로벌 ESG 서비스 시장 재편 | https://www.impacton.net/news/articleView.html?idxno=31183 | bc
+임팩트온 | 메타 AI 데이터센터, 20년 전력계약 끝나도 설비비 5조원…누가 부담하나 | https://www.impacton.net/news/articleView.html?idxno=31189 | bc
 임팩트온 | 【ESG Deal】프런티어, 탄소제거 구매계약·솔라 머티리얼즈, 시리즈B 마감·할터, 시리즈F 투자유치 | https://www.impacton.net/news/articleView.html?idxno=31182 | bc
-임팩트온 | 선박 탄소효율 따라 연간 이자비용 최대 2억원 차이…글로벌 은행의 선박금융 심사 기준은 | https://www.impacton.net/news/articleView.html?idxno=31173 | bc
-임팩트온 | 코치 모기업 태피스트리, 원재료 95% 3차 협력사까지 추적…DNA 표식으로 가죽 검증 | https://www.impacton.net/news/articleView.html?idxno=31175 | bc
-임팩트온 | 미쓰비시 이어 폴란드까지…폭스콘, 전기차판 ‘아이폰 위탁생산’ 확대 | https://www.impacton.net/news/articleView.html?idxno=31178 | bc
-임팩트온 | 북한 강제노동 생산품, 중국산으로 둔갑…美 CSIS, 의류·전자부품 유통 경로 추적 | https://www.impacton.net/news/articleView.html?idxno=31176 | bc
-임팩트온 | 미쓰비시상사, 美 음식물 폐기물로 만든 바이오메탄 日 도입…기업 탄소감축 실적 인정 요건은 | https://www.impacton.net/news/articleView.html?idxno=31169 | bc
-임팩트온 | 마쓰다, 암모니아 대신 가스 열병합발전…외부 전력 구매 62% 줄이고 수소 전환 대비 | https://www.impacton.net/news/articleView.html?idxno=31164 | bc
-임팩트온 | 크록스 ‘재활용 소재 29%’ 인증에도 그린워싱 논란…'매스밸런스'의 함정 | https://www.impacton.net/news/articleView.html?idxno=31162 | bc
-임팩트온 | 【ESG Deal】파워닷, 유럽 전기차 충전망 확대·라이노플럭스, 무연소 바이오매스 발전·뉴럴와트, AI 전력 절감 기술 조달 | https://www.impacton.net/news/articleView.html?idxno=31159 | bc
+임팩트온 | 짐바브웨, 리튬 수출금지 9개월 유예 논의…中 배터리기업들 현지 가공공장 건설 속도 | https://www.impacton.net/news/articleView.html?idxno=31180 | bc
