@@ -1,219 +1,110 @@
-# collected: 2026-12-21 07:30 KST
-# window: 2026-12-18 00:00 ~ 2026-12-21 07:30 KST
-# part 1 of 1, lines: 213
+# collected: 2026-12-22 07:30 KST
+# window: 2026-12-21 00:00 ~ 2026-12-22 07:30 KST
+# part 1 of 1, lines: 104
 # format: date | media | title | url | tags
 # note: 직전 날짜 정기 수집본에 이미 실린 기사는 이 목록에서 제외되어 있음
 
-2026-12-21 06:56 | 브릿지경제 | 美 바이오시밀러 ‘임상 빗장’ 푼다⋯ 셀트리온·삼성에피스 ‘화색’ | https://www.viva100.com/article/20261220500377 | ax3
-2026-12-21 06:00 | Chosunbiz | Singil 2 offers up to 30 million won to speed up relocation | google:Chosunbiz#3d1ebce8 | aen1
-2026-12-21 04:04 | 서울경제TV | 삼성물산, 싱가포르서 1.9조원 규모 가스복합화력발전 공사 수주 | https://www.sentv.co.kr/article/view/sentv202612180164 | a1
-2026-12-21 02:02 | 더파마뉴스 | Korean biotech AimedBio wins U.S. trial clearance for ROR1 ADC AMB303 | google:더파마뉴스#ae224402 | aen3
-2026-12-21 00:06 | 핀포인트뉴스 | 삼성전자 반도체 투자 확대 수혜…삼성물산 기업가치 재평가되나 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=515944 | a1
-2026-12-21 00:01 | 더팩트 | 수사 개시하는 조작기소 특검…'특수통 베테랑' 상대 시험대 | https://news.tf.co.kr/read/life/2403334.htm | a1
-2026-12-21 00:00 | 녹색경제신문 | [ESG 리더스] 삼성물산 패션부문 ‘지속가능한 패션 생태계’ 조성 위해 노력한다 | https://www.greened.kr/news/articleView.html?idxno=357855 | a1,a5
-2026-12-20 23:43 | AmiraRiau | Investasi Jalan, Warga Harus Sejahtera! Sekretaris Yamam Deni Afrialdi Soroti Hak 20 Persen Sawit | google:AmiraRiau#9c9b24ac | aid9
-2026-12-20 21:50 | 매일경제 | Seoul Takes 72% of Redevelopment Contracts as Builders Avoid Provincial Projects | google:매일경제#e63f564a | aen1
-2026-12-20 20:55 | Projects Today | SAIL may take public offering route to fund expansion | google:Projects Today#0d8471d9 | aen1
-2026-12-20 19:56 | Satujuang.com | WALHI Soroti Dugaan Penelantaran Lahan PT MPA di Seluma, Desak Tim Evaluasi | google:Satujuang.com#3378dfef | aid9
-2026-12-20 18:32 | 파이낸셜뉴스 | 삼성바이오부터 셀트리온까지.. K바이오, 미국JPM 대거 참석 | https://www.fnnews.com/news/202612201831224011 | ax2
-2026-12-20 18:07 | Projects Today | Rel Infra led conglomerate emerges frontrunner for Worli-Haji Ali Sea Link | google:Projects Today#ee80428c | aen1
-2026-12-20 17:24 | 매일경제 | South Korean Builders Post Record Redevelopment Wins, but Provinces Lag | google:매일경제#4b406293 | aen1
-2026-12-20 17:22 | LiputanOke.Com | Evarefita: Semakin Banyak Diolah di Riau, Semakin Banyak Lapangan Kerja untuk Warga | google:LiputanOke.Com#0c285c20 | aid9
-2026-12-20 16:50 | thebigdata.co.kr | 삼성웰스토리, 12월 관심도 2배 상승...'이모카세 특식' 등 급식 후기 등 소비자 반응 3.6배 | https://www.thebigdata.co.kr/view.php?ud=202612201643135006d0a8833aad_23 | a12,ax6
-2026-12-20 15:59 | 머니투데이 | Samsung E&A expected to win additional 24 trillion won in Samsung Electronics orders… Cosmax target raised, Orion target cut | google:머니투데이#d2fd373e | aen3
-2026-12-20 15:50 | Projects Today | PSA-Sical to win Chennai container terminal project | google:Projects Today#6ae69643 | aen1
-2026-12-20 15:02 | 뉴스투데이 | [직장 돋보기 분석] 삼성바이오로직스 존림의 모달리티 확장 전략…‘규모의 경제’ 넘어 ‘범위의 경제’로 | https://www.news2day.co.kr/article/20261214500282 | a7,ax2
-2026-12-20 14:18 | ttlnews.com | 삼성물산, 싱가포르 세노코 가스복합화력발전소 1조8770억원 규모 단독 수주 - 퍼블릭뉴스통신(Public news-network for TTL) | http://www.ttlnews.com/news/articleView.html?idxno=3173751 | a1
-2026-12-20 12:04 | hanyangeconomy.com | 삼성물산·현대·대우건설, 중동 발주 급감 딛고 하룻만에 7조원 규모 수주 쾌거 | https://www.hanyangeconomy.com/news/articleView.html?idxno=80260 | a1
-2026-12-20 12:01 | 한국경제 | 건설사들이 집을 안 짓는다…3년 뒤 서울 아파트 '경고등' [얼어붙은 공사판 下] | https://www.hankyung.com/article/2026121891066 | a1,a3
-2026-12-20 10:58 | 서울경제TV | 아파트 배달 오토바이 출입 갈등…로봇 배송·수령 구역 대안 부상 | https://www.sentv.co.kr/article/view/sentv202612200017 | a1
-2026-12-20 10:55 | 세계일보 | 삼성물산, 싱가포르서 1조8770억 규모 가스복합화력발전소 수주 | https://www.segye.com/newsView/20261220503685?OutUrl=naver | a1
-2026-12-20 09:00 | news.bbsi.co.kr | 삼성물산, 싱가포르서 1조 8천 770억 원 규모 발전소 수주 | https://news.bbsi.co.kr/news/articleView.html?idxno=4125962 | a1
-2026-12-20 08:08 | 한국경제TV | '천룡인 아파트' 논란에 정부 등판…'로봇·픽업존' 해법 찾는다 | http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200005&t=NN | a1?
-2026-12-20 05:12 | Projects Today | Textile park likely to be set up at Mayurbhanj | google:Projects Today#f3ef4ca8 | aen1
-2026-12-20 04:00 | pointdaily.co.kr | [증시 UP&DOWN] 코스피 5200선 안착 시도…삼성물산·네이버 등 주목 | https://www.pointdaily.co.kr/news/articleView.html?idxno=330574 | a1
-2026-12-19 23:59 | Projects Today | Vyttila mobility hub gets funds for Phase-II | google:Projects Today#39050b7d | aen1
-2026-12-19 22:43 | Seoul Economic Daily | Samsung Seen at 530,000 Won as Hacking Fuels Chip Demand | google:Seoul Economic Daily#60a47a34 | aen3
-2026-12-19 21:06 | energy-news.co.kr | 삼성물산, 싱가포르에서 1GW급 가스복합화력발전소 수주 | https://www.energy-news.co.kr/news/articleView.html?idxno=230773 | a1
-2026-12-19 20:40 | 매일경제 | Urban Redevelopment Boom This Year... Hyundai in Apgujeong, Raemian in Yeouido as the ‘Top Two’ | google:매일경제#56fbc54b | aen1
-2026-12-19 18:14 | Seoul Economic Daily | Prosecutor Facing Probe Jabs at New Interior Minister Over Blood Donation Mix-Up | google:Seoul Economic Daily#ca869cf6 | aen2
-2026-12-19 15:22 | Riau Online | WALHI Riau Bongkar Dugaan Permainan Lahan Bekas Karhutla di Areal PT Arara Abadi | google:Riau Online#2d8cb66c | aid6
-2026-12-19 14:44 | Atjeh Watch | Komnas HAM Selidiki Kasus Penembakan Warga di Konsesi Bumi Flora | google:Atjeh Watch#8c3bc2f4 | aid9
-2026-12-19 14:43 | 이코노미스트 | 美 '임상 간소화 호재'에 셀트리온·삼성바이오에피스 향후 행보는? | https://economist.co.kr/article/view/ecn202612190006 | a10,ax2,ax5
-2026-12-19 10:16 | Seoul Economic Daily | Hacking to Carry Up to 20 Years in Prison as Korea Deploys Security AI | google:Seoul Economic Daily#77b279a0 | aen1
-2026-12-19 10:12 | Seoul Economic Daily | Samsung Reclaims DRAM Crown With 38% Share, Topping SK hynix | google:Seoul Economic Daily#dad7fa8a | aen1,aen3
-2026-12-19 08:25 | Projects Today | DMRC completes tunnelling work of Phase-III stretch | google:Projects Today#3d132ea9 | aen1
-2026-12-19 08:01 | Projects Today | Jiribam-Imphal railway line likely to be reality by 2018 | google:Projects Today#4b6097bb | aen1
-2026-12-19 07:29 | Seoul Economic Daily | Chinese Big Tech Seeks to Cut Memory Orders From Samsung, SK hynix | google:Seoul Economic Daily#695b6fab | aen1
-2026-12-19 07:00 | Seoul Economic Daily | Last Chance to Exit? Analyst Sees 30-Year Wait for Samsung to Reclaim 180,000 Won | google:Seoul Economic Daily#9061984e | aen3
-2026-12-19 06:00 | 파이낸셜뉴스 | [This Week in the Stock Market?] South Korean Stocks Rebound, but Foreign Investors Sell 11 Trillion Won | google:파이낸셜뉴스#928798ee | aen3
-2026-12-19 02:18 | apnews.kr | 삼성물산, 싱가포르서 1.9조 수주…'동남아 전력시장' 영토 확장한다 | https://www.apnews.kr/news/articleView.html?idxno=3054364 | a1
-2026-12-19 00:06 | 톱스타뉴스 | 삼성물산, 싱가폴 복합화력 발전소 공사수주 계약 체결 | https://www.topstarnews.net/news/articleView.html?idxno=16304386 | a1
-2026-12-19 00:04 | BeritaOne.id | Putri Balqis, Putri Asal Kepulauan Meranti, Lulus Seleksi PCDM Kemenag RI 2026 | google:BeritaOne.id#51def9dd | aid2
-2026-12-18 23:53 | NewsBreak: Local News & Alerts | Samsung C&T lands $1.4 billion gas-fired power project in Singapore | google:NewsBreak: Local News & Alerts#0b67a3c2 | aen1,aen13,aen2
-2026-12-18 23:02 | 토요경제 | 삼성물산, 싱가포르 발전소 1.9조 수주…공사대금 68.6%는 美달러·유로 | https://sateconomy.co.kr/news/view/1065621576629584 | a1
-2026-12-18 22:51 | Cleanroom Technology | Latest Merck acquisition puts company on track for "fully automated QC workflow of the future" | google:Cleanroom Technology#bd10c283 | aen3
-2026-12-18 21:52 | woodkorea.co.kr | "단독으로 1조8770억 잭팟"… 삼성물산, 싱가포르에 1GW급 가스복합화력발전소 짓는다 | https://www.woodkorea.co.kr/news/articleView.html?idxno=93316 | a1
-2026-12-18 21:22 | 매일일보 | [건설레이더] 삼성물산, 싱가포르서 가스복합화력발전소 건설공사 단독수주…1.9조원 규모 | https://www.m-i.kr/news/articleView.html?idxno=2032930 | a1
-2026-12-18 20:39 | CatatanRiau.com | 66 SHM Dipersoalkan, Masyarakat Sotol Kompak Kawal Hingga ATR/BPN | google:CatatanRiau.com#c4e60304 | aid6,aid9
-2026-12-18 19:00 | 베타뉴스 | 삼성바이오로직스, 올해만 여섯 번째 '계약 증액'…기존 고객이 증명한 CDMO 경쟁력 | https://www.betanews.net/article/view/beta202612180160 | a7,ax2
-2026-12-18 18:49 | 이뉴스투데이 | 삼성물산, 1.9조원 싱가포르 '가스복합화력발전' 수주···단독 수행 | http://www.enewstoday.co.kr/news/articleView.html?idxno=2506278 | a1
-2026-12-18 18:20 | 히트뉴스 | [HIT알공] 진원생명과학, 상폐 결정 효력정지 가처분 신청 | https://www.hitnews.co.kr/news/articleView.html?idxno=81867 | a7,ax2
-2026-12-18 18:15 | ifakta.co | Surya Darmadi Ajukan Pembelaan dari Nusakambangan, Persoalkan Tuntutan Rp81,8 Triliun | google:ifakta.co#f2794603 | aid8
-2026-12-18 17:58 | asiaa.co.kr | 삼성물산, 싱가포르 세노코 발전소 건설 단독 수주...1조8770억원 | https://www.asiaa.co.kr/news/articleView.html?idxno=276871 | a1
-2026-12-18 17:53 | The Korea News Plus | Samsung C&T wins $1.4 billion power plant contract in Singapore | google:The Korea News Plus#ea56348a | aen1
-2026-12-18 17:52 | sports.hankooki.com | [건설소식] 롯데건설·현대건설·삼성물산 건설부문·DL이앤씨·대우건설 | https://sports.hankooki.com/news/articleView.html?idxno=6945563 | a1,a3
-2026-12-18 17:40 | ceoscoredaily.com | 삼성바이오, 제약·바이오 법인세 납부액 1위…셀트리온은 반토막 | https://www.ceoscoredaily.com/page/view/2026121810512540450 | ax2
-2026-12-18 17:34 | Seoul Economic Daily | Experts Put New Growth Engines First, Urge Jobs Beyond Chips | google:Seoul Economic Daily#2092224d | aen1
-2026-12-18 17:32 | mbnmoney.mbn.co.kr | 삼성물산, 싱가포르 발전소 1조 9천억 원 단독 수주 | http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987250 | a1
-2026-12-18 17:28 | newsquest.co.kr | “자본 100조 육박하는데 ROE는 3.2% 추락…삼성물산, 자체 펀더멘털의 한계” | https://www.newsquest.co.kr/news/articleView.html?idxno=307460 | a1
-2026-12-18 17:26 | 비즈니스포스트 | 삼성물산 건설부문 실적 발목 잡던 삼성전자 의존도, 최영재 하이테크 ... | https://www.businesspost.co.kr/BP?command=article_view&num=454884 | a1,a3
-2026-12-18 17:12 | 뉴스1 | Samsung Biologics Signs 79.5 Billion KRW CMO Contract Expansion With Asian Drugmaker | https://www.news1.kr/bio/pharmaceutical-bio/6391919 | a8
-2026-12-18 17:00 | HaiSawit | Agrinas Palma Gandeng BSSN Amankan Data 4,1 Juta Hektare Perkebunan Negara | google:HaiSawit#e50e40b5 | aid6
-2026-12-18 16:48 | PAX경제TV | 최영재의 삼성물산 건설부문, 싱가포르 가스복합화력발전소 수주…동남아 시장 공략 강화 | http://www.paxetv.com/news/articleView.html?idxno=289823 | a1,a3
-2026-12-18 16:34 | 뉴스웍스 | KOSPI closes slightly lower as semiconductors take a breather…Non-Counterpoint Semiconductor Rotation | google:뉴스웍스#1662c535 | aen3
-2026-12-18 16:32 | Seoul Economic Daily | Korea to Jail Hackers Up to 20 Years, Fine Firms Hiding Breaches | google:Seoul Economic Daily#90aa1122 | aen2
-2026-12-18 16:30 | lcnews.co.kr | [건설 Pick] DL이앤씨·삼성물산·대우건설, 도심복합사업·해외 발전 수주·부산 분양 | https://www.lcnews.co.kr/news/articleView.html?idxno=213325 | a1
-2026-12-18 16:23 | 뉴스1 | 'Weak' KOSPI Closes Lower Around 5,150, Samsung and SK Hynix Flat Despite U.S. AI Stock Gains | google:뉴스1#db093a46 | aen1,aen3
-2026-12-18 16:23 | 블로터 | [단독] 삼성바이오, 폴리펩타이드 EU 간이심사 착수…인수 시점 변수 | https://www.bloter.net/news/articleView.html?idxno=681852 | ax2
-2026-12-18 16:19 | Business Recorder | South Korean shares end flat, log weekly gain on tech deals | google:Business Recorder#24643864 | aen3
-2026-12-18 16:18 | consumuch.com | 삼성물산, 싱가포르 대형 발전소 단독 수주 | https://www.consumuch.com/news/articleView.html?idxno=79874 | a1
-2026-12-18 16:13 | Seoul Economic Daily | KOSPI Slips to 5,150 Despite Wall Street Rally | google:Seoul Economic Daily#2fe69d6a | aen1,aen3
-2026-12-18 16:10 | bloomingbit | Samsung C&T Wins $1.35 Billion Singapore Power Plant Contract as Semiconductor Boom Spreads to Energy Infrastructure | google:bloomingbit#db182ec7 | aen1
-2026-12-18 16:10 | 메디컬투데이 | 삼성물산, 1조 9000억 원 규모 싱가포르 복합화력발전소 수주 | https://www.mdtoday.co.kr/news/articleView.html?idxno=632609 | a1
-2026-12-18 16:10 | thebigdata.co.kr | 삼성물산, 싱가포르서 1.9조원 규모 가스복합화력발전소 수주...11월 '싱가포르' 관심도↑ | https://www.thebigdata.co.kr/view.php?ud=202612181347437259d0a8833aad_23 | a1
-2026-12-18 16:04 | thevaluenews.co.kr | [건설 레이더] IPARK현대산업개발·SK에코플랜트·삼성물산, 준법·수주 성과… AA·AAA·1.9조 | http://www.thevaluenews.co.kr/news/view.php?idx=204570 | a1
-2026-12-18 16:04 | 한국경제 | 반도체 붐, 이제는 발전소로…삼성물산 싱가포르서 1.9조 수주 | https://www.hankyung.com/article/202612189205i | a1
-2026-12-18 16:01 | 파이낸셜뉴스 | KOSPI Ultimately Closes Lower Amid Foreign Selling [fn Market Close] | google:파이낸셜뉴스#912f5f42 | aen3
-2026-12-18 15:55 | 머니투데이 | Foreign investors continue selling as KOSPI ends lower despite US semiconductor rally | google:머니투데이#07c0ad32 | aen3
-2026-12-18 15:54 | 아시아경제 | KOSPI Gives Up Gains, Closes Slightly Lower; KOSDAQ Rises | google:아시아경제#5d8755ab | aen3
-2026-12-18 15:46 | fetv.co.kr | 삼성물산, 1.87조 싱가포르 가스복합화력발전소 수주 | https://www.fetv.co.kr/news/articleView.html?idxno=315646 | a1
-2026-12-18 15:38 | news.tvchosun.com | 삼성물산, 싱가포르 복합화력발전소 공사 단독 수주…1.9조원 규모 | https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890209.html | a1
-2026-12-18 15:34 | newsway.co.kr | [인사]삼성물산 패션부문 | https://www.newsway.co.kr/news/view?ud=2026121814022662957 | a1,a5
-2026-12-18 15:32 | 한국금융신문 | 삼성물산, 싱가포르서 1.9조원 발전소 수주…동남아 시장 공략 | https://www.fntimes.com/html/view.php?ud=202612181526545237048b718333_18 | a1
-2026-12-18 15:32 | 시사CAST | 삼성물산, 싱가포르 1.9조원 규모 ‘가스복합화력발전’ 수주… 1GW급 대형 프로젝트 | http://www.sisacast.kr/news/articleView.html?idxno=103388 | a1
-2026-12-18 15:30 | Yahoo! Finance Canada | Samsung Electronics Co., Ltd. (005935.KS) Stock Price, News, Quote & History | google:Yahoo! Finance Canada#979d15a6 | aen3
-2026-12-18 15:26 | Seoul Economic Daily | Lutnick: Alice Huang to Be Charged Soon, Jensen Huang Faces No Penalty | google:Seoul Economic Daily#b4597e4c | aen2
-2026-12-18 15:22 | 데일리팝 | 삼성물산,1조8770억원 규모 싱가포르 가스복합화력발전소 공사 수주 | http://www.dailypop.kr/news/articleView.html?idxno=106006 | a1
-2026-12-18 15:20 | 뉴스웍스 | GS Construction, Doksan 2 and Haan 12 General Meeting on the 20th…11 Trillion Won in Maintenance Project Contracts Within Reach | google:뉴스웍스#f93bbcbb | aen1
-2026-12-18 15:20 | WestJavaToday.com | Surya Darmadi Bacakan Pleidoi dari Nusakambangan, Minta 7 Korporasi Duta Palma Dibebaskan | google:WestJavaToday.com#40fe4417 | aid8
-2026-12-18 15:16 | 아시아타임즈 | 미전실·원가관리·반도체 시공 다 거친 삼성물산 최영재, 그룹 기대 부응할까 | https://www.asiatime.co.kr/article/20261218500294 | a1
-2026-12-18 14:58 | 미디어펜 | 삼성물산 패션, ‘비이커·아미’ 특별한 연말 마케팅 | https://www.mediapen.com/news/view/1145184 | a1
-2026-12-18 14:48 | 이코노믹리뷰 | “싱가포르 발전시장 입지 강화” 삼성물산, 1.9조 대형 가스복합화력발전소 단독 수주 | https://www.econovill.com/news/articleView.html?idxno=761498 | a1
-2026-12-18 14:44 | 파이낸셜뉴스 | Beaker, Ami Paris Roll Out Holiday Marketing With Live Music, Christmas Displays | google:파이낸셜뉴스#ba47703a | aen1
-2026-12-18 14:42 | 1conomynews.co.kr | 삼성물산, 싱가포르서 1.9조원 발전소 공사 수주 | https://www.1conomynews.co.kr/news/articleView.html?idxno=52201 | a1
-2026-12-18 14:40 | goodkyung.com | [굿모닝! 18일 건설업계 소식] 삼성물산·현대엔지니어링·대우건설·DL이앤씨·GS건설·롯데건설·SK에코플랜트·반도건설·LX | https://www.goodkyung.com/news/articleView.html?idxno=294629 | a1
-2026-12-18 14:38 | 아시아경제 | KOSPI Turns Lower as Foreign and Retail Investors Turn to "Sell" | google:아시아경제#88f64063 | aen3
-2026-12-18 14:37 | The Economic Times | South Korean stocks edge higher, Kospi set for weekly gains; Won weakens | google:The Economic Times#7bdd7982 | aen3
-2026-12-18 14:34 | 한스경제 | 삼성바이오로직스, 연말 수주 낭보…795억 추가 계약 확보 | http://www.hansbiz.co.kr/news/articleView.html?idxno=896080 | a7,ax2
-2026-12-18 14:30 | whitepaper.co.kr | 삼성물산, 1조8770억 싱가포르 가스복합발전소 단독 수주 | http://www.whitepaper.co.kr/news/articleView.html?idxno=269879 | a1
-2026-12-18 14:26 | 뉴스1 | KOSPI 'Treads Water' Near 5,150 as Japan Hikes Rates, 'Samsung-Hynix' Trade Flat | google:뉴스1#7539b185 | aen3
-2026-12-18 14:25 | BITV Online | Aset Rp81 Triliun Disita, Bos Duta Palma Minta Keadilan: Saya Dituduh Mega Koruptor, Tidak Ada Kemanusiaan, Sangat Kejam! | google:BITV Online#f4367037 | aid8
-2026-12-18 14:24 | 잡포스트 | 삼성바이오로직스, 140만 원 아래로…9월 누적 매출은 4조 원 돌파 | https://www.job-post.co.kr/news/articleView.html?idxno=246490 | a7,ax2
-2026-12-18 14:22 | newsprime.co.kr | 삼성물산 "글로벌 발전시장 존재감 두각" 동남아 공략 가속 | http://www.newsprime.co.kr/news/article.html?no=759854 | a1
-2026-12-18 14:22 | businessplus.kr | [비즈+]삼성물산, 싱가포르서 1.9조원 발전소 수주…노후 설비 교체 사업... | https://www.businessplus.kr/news/articleView.html?idxno=121713 | a1
-2026-12-18 14:20 | 시사오늘 | 삼성물산, 싱가포르서 1.9조원 규모 발전소 수주 [건설·분양오늘] | https://www.sisaon.co.kr/news/articleView.html?idxno=207097 | a1
-2026-12-18 14:14 | gardapos.com | Di Depan 43 Kades, Bupati Zukri Janji Lindungi Petani Sawit dari Timbangan Curang. Di Lapangan, Petani Masih Dibayar Rp2.100 | google:gardapos.com#799c476c | aid6
-2026-12-18 14:14 | newskr.kr | 삼성물산, 세노코 2.6조 발전 투자 중 1.9조 단독 수주 | http://www.newskr.kr/news/articleView.html?idxno=109032 | a1
-2026-12-18 14:08 | iminju.net | [민주 부동산] 삼성물산·DL이앤씨·현대건설 | http://www.iminju.net/news/articleView.html?idxno=174354 | a1
-2026-12-18 14:06 | 파이낸셜뉴스 | “Cleared 5,200 in the Morning, but...” KOSPI Trades Sideways Despite Institutional Net Buying [fn Afternoon Market] | google:파이낸셜뉴스#28b0ab48 | aen3
-2026-12-18 14:02 | kdpress.co.kr | 삼성물산, 싱가포르서 가스복합화력발전 수주...1조 8770 억원 규모 일괄 수행 | https://www.kdpress.co.kr/news/articleView.html?idxno=210421 | a1
-2026-12-18 14:02 | 핀포인트뉴스 | 삼성물산, 싱가포르서 1.9조원 가스복합발전소 수주 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=515720 | a1
-2026-12-18 13:57 | 조선일보 | Samsung C&T Wins 1.9 Trillion Won Gas Combined-Cycle Power Plant Contract in Singapore | google:조선일보#3676344d | aen1,aen13,aen2
-2026-12-18 13:49 | Aju Press | Samsung C&T secures deal to build power plant in Singapore | google:Aju Press#63356bb2 | aen1
-2026-12-18 13:48 | Seoul Economic Daily | Busan Investigation Agency Seizes 147.1 Billion Won in Smuggled Drugs | google:Seoul Economic Daily#fdc1e955 | aen2
-2026-12-18 13:42 | 더구루 | 삼성물산 SMR 파트너 폴란드 'SGE', 석탄발전소 부지에 원전 건설 추진 | https://www.theguru.co.kr/news/article.html?no=111271 | a1
-2026-12-18 13:35 | 이코노미스트 | 삼성물산, 싱가포르서 1.8조원대 가스복합화력발전소 단독 수주 | https://economist.co.kr/article/view/ecn202612180016 | a1
-2026-12-18 13:34 | 머니투데이 | 삼성물산, 싱가포르서 '1.9조' 1GW급 가스복합화력발전소 짓는다 | https://www.mt.co.kr/estate/2026/12/21/2026121810062372486 | a1
-2026-12-18 13:30 | METRORIAU.COM | PT Gandaerah Hendana Salurkan Bantuan Fasilitas Sekolah di Redang Seko | google:METRORIAU.COM#f6d0cb79 | aid1
-2026-12-18 13:28 | datasom.co.kr | 삼성물산, 싱가포르 발전소 공사 계약···2030년 가동 목표 | https://www.datasom.co.kr/news/articleView.html?idxno=211370 | a1
-2026-12-18 13:27 | 한국일보 | 삼성물산, 싱가포르서 1.9조 원 규모 발전소 단독 수주 | https://www.hankookilbo.com/news/article/A2026121810340005041?did=NA | a1
-2026-12-18 13:24 | 글로벌경제신문 | 삼성물산, 1.9조원 규모 싱가포르 복합화력발전소 시공권 따냈다 | https://www.getnews.co.kr/news/articleView.html?idxno=891225 | a1
-2026-12-18 13:16 | bizwork.co.kr | 삼성물산, 1.9兆 싱가포르 가스복합화력발전소 단독 수주 | https://www.bizwork.co.kr/news/articleView.html?idxno=421911 | a1
-2026-12-18 13:15 | CNN Indonesia | Dituntut Rp81 T, Surya Darmadi Bacakan Pleidoi dari Nusakambangan | google:CNN Indonesia#81dfb788 | aid8
-2026-12-18 13:13 | 매일경제 | 삼성물산, 1.9조원 규모 싱가포르 복합화력발전소 공사 수주 | https://www.mk.co.kr/article/12237685 | a1
-2026-12-18 13:06 | 파이낸셜포스트 | 삼성물산, 싱가포르 발전시장 공략…1조8770억원 규모 건설사업 수주 | https://www.financialpost.co.kr/news/articleView.html?idxno=307638 | a1
-2026-12-18 13:04 | joseilbo.com | 삼성물산, 싱가포르서 1.9조 가스복합화력발전소 단독 수주 [공시pick] | http://www.joseilbo.com/news/news_read.php?uid=582155&class=17&grp= | a1
-2026-12-18 13:00 | insight.co.kr | 추가 수주로 이어진 신뢰... 삼성바이오로직스, 기존 계약 795억원 증액 | https://www.insight.co.kr/news/586693 | a7,ax2
-2026-12-18 12:54 | 비즈니스포스트 | 삼성물산 싱가포르 가스발전소 우선협상대상자 선정, 공사비 1조8770억 | https://www.businesspost.co.kr/BP?command=article_view&num=454823 | a1
-2026-12-18 12:49 | Satuju | Kapolsek Langgam IPDA Bambang Turun Tangan, Narkoba hingga Judi Online Jadi Sorotan Jumat Curhat | google:Satuju#59617a6f | aid6
-2026-12-18 12:46 | 메가경제 | 삼성물산, 반도체 훈풍 타고 '30조 수주 시대'…실적·배당 두 마리 토끼 | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065583995450369 | a1
-2026-12-18 12:39 | MataTelinga | Semua Aset Disita, Pledoi Surya Darmadi Soal Hukuman ke Dirinya: Tak Manusiawi dan Kejam | google:MataTelinga#412f2fe2 | aid8
-2026-12-18 12:26 | 뉴스웍스 | Samsung C&T wins order for 1.877 trillion won gas power plant in Singapore…1GW-class standalone installation | google:뉴스웍스#4deaef3d | aen1,aen2
-2026-12-18 12:18 | 뉴스웍스 | 삼성물산, 싱가포르 1조8770억 가스발전소 수주…1GW급 단독 시공 | https://www.newsworks.co.kr/news/articleView.html?idxno=907280 | a1
-2026-12-18 12:12 | 토요경제 | 삼성물산, 싱가포르 1.9조 발전소 수주...AI인프라 시장 공략 | https://sateconomy.co.kr/news/view/1065582624871998 | a1
-2026-12-18 12:10 | 위키트리 | AI 시대에 몸값 높아진 전력 인프라…삼성물산, 싱가포르서 1.9조원 수주 | https://www.wikitree.co.kr/articles/1184381 | a1
-2026-12-18 12:08 | koreaittimes.com | Samsung C&T Secures $1.4 Billion Singapore Gas-Fired Power Plant Project | https://www.koreaittimes.com/news/articleView.html?idxno=160301 | a2,aen1
-2026-12-18 12:07 | 비즈워치 | 삼성물산, 싱가포르 1.9조 규모 복합화력발전 수주 | https://news.bizwatch.co.kr/article/real_estate/2026/12/18/0008 | a1
-2026-12-18 12:07 | sawitsetara.co | Krisis Kepercayaan Hambat Pendampingan Petani Sawit Inhu, APKASINDO Desak Pemda Perkuat Sosialisasi Program BPDP | google:sawitsetara.co#5ba87fad | aid8
-2026-12-18 12:00 | updownnews.co.kr | 삼성물산 건설, 싱가포르서 1.9조 규모 가스복합화력발전소 단독 수주 | https://www.updownnews.co.kr/news/articleView.html?idxno=320100 | a1
-2026-12-18 12:00 | koreaittimes.com | 삼성물산, 싱가포르서 1.9조원 규모 가스발전소 수주… 글로벌 에너지 사업 확대 | https://www.koreaittimes.com/news/articleView.html?idxno=160300 | a1
-2026-12-18 11:54 | 파이낸셜뉴스 | 삼성물산, 싱가포르서 가스복합화력발전소 수주...1.9조원 규모 | https://www.fnnews.com/news/202612181142320561 | a1
-2026-12-18 11:50 | datanews.co.kr | 삼성물산 건설부문, 1조8770억 원 규모 싱가포르 복합화력발전소 수주 | http://www.datanews.co.kr/news/article.html?no=148256 | a1,a3
-2026-12-18 11:42 | marketscreener.com | Samsung C&T Wins KRW1.877 Trillion Contract For Singapore Power Plants | google:marketscreener.com#bc0dea79 | aen1
-2026-12-18 11:42 | 동아일보 | 삼성물산, 싱가포르서 1.9조 규모 복합화력발전소 수주…설계부터 시공까지 단독 수행 | https://www.donga.com/news/Economy/article/all/20261218/135224816/1 | a1
-2026-12-18 11:35 | BigGo Finance | Samsung C&T Wins Sole Contract for 1.88 Trillion Won Singapore Combined-Cycle Power Plant, Targeting Commercial Operation in 2030 | google:BigGo Finance#75b47719 | aen1
-2026-12-18 11:29 | PPSS | 삼성물산, 싱가포르서 1조8771억 원 규모 복합화력발전소 건설공사 수주 | https://www.ppss.kr/news/articleView.html?idxno=327381 | a1
-2026-12-18 11:28 | pointe.co.kr | 1GW급 세노코 발전소 통째로 짓는다…삼성물산, 동남아 발전시장 입지 확대 | https://www.pointe.co.kr/news/articleView.html?idxno=89526 | a1
-2026-12-18 11:20 | 중앙이코노미뉴스 | 삼성물산 건설부문, 세노코 복합화력 EPC 단독 수주 | https://www.joongangenews.com/news/articleView.html?idxno=572081 | a1
-2026-12-18 11:16 | 이코노믹리뷰 | 삼성물산 패션, 산업 관통 키워드 'ALCHEMISTS' 선정 | https://www.econovill.com/news/articleView.html?idxno=761459 | a1
-2026-12-18 11:16 | 소셜밸류 | 삼성물산, 싱가포르서 1.9조 가스복합화력발전소 수주…동남아 발전시장 공략 강화 | https://www.socialvalue.kr/news/view/1065577042722015 | a1
-2026-12-18 11:16 | tfmedia.co.kr | 삼성물산, 싱가포르서 1.9조원 가스복합화력 수주…1GW급 EPC 단독 확보 | https://www.tfmedia.co.kr/news/article.html?no=209861 | a1
-2026-12-18 11:15 | Seoul Economic Daily | Samsung TVs to Sharpen Nvidia Cloud Gaming With HDR10+ | google:Seoul Economic Daily#b59eaf64 | aen1,aen2
-2026-12-18 11:14 | arunews.com | 삼성물산, 싱가포르서 가스복합화력 발전 수주 | https://www.arunews.com/news/articleView.html?idxno=70972 | a1
-2026-12-18 11:10 | 뉴스핌 | 삼성물산, 1.9조 규모 싱가포르 대형 가스복합화력발전소 수주 | https://www.newspim.com/news/view/20261218000363 | a1
-2026-12-18 11:10 | koreareport.co.kr | 삼성물산, 싱가포르서 1조 8770억 발전소 공사 수주 | https://www.koreareport.co.kr/news/articleView.html?idxno=56154 | a1
-2026-12-18 11:08 | en.yna.co.kr | Samsung C&T wins 1.9 tln-won power plant deal in Singapore | https://en.yna.co.kr/view/AEN20261218004600320?input=2106m | a2,aen1,aen13,aen3
-2026-12-18 11:06 | 포쓰저널 | AI발 전력 수요 급증…삼성물산, 동남아 발전시장 공략 | http://www.4th.kr/news/articleView.html?idxno=2124469 | a1
-2026-12-18 11:06 | 데일리한국 | 삼성물산, 싱가포르서 1.8조 '잭팟'…가스복합발전소 EPC 수주 | https://daily.hankooki.com/news/articleView.html?idxno=1436929 | a1
-2026-12-18 11:06 | 비즈니스코리아 | Samsung C&T Wins Singapore Gas Plant Deal | https://www.businesskorea.co.kr/news/articleView.html?idxno=284120 | a2
-2026-12-18 11:04 | EBN | 삼성물산, 첨단산업發 전력 수요 잡는다…싱가포르서 1.9조 발전사업 확보 | https://www.ebn.co.kr/news/articleView.html?idxno=1734783 | a1
-2026-12-18 10:58 | ikld.kr | 삼성물산, 1조 9천억원 '싱가포르 가스복합화력발전' 수주 | http://www.ikld.kr/news/articleView.html?idxno=346164 | a1
-2026-12-18 10:58 | niceeconomy.co.kr | [건설 브리핑] 삼성물산·현대엔지니어링·롯데건설·DL이앤씨 | https://www.niceeconomy.co.kr/news/articleView.html?idxno=92398 | a1
-2026-12-18 10:56 | AD HOC NEWS | Samsung Biologics stock expands Asian contract by 79.5 billion won | google:AD HOC NEWS#4a040570 | aen3
-2026-12-18 10:56 | Seoul Economic Daily | FDA Approves First Multi-Cancer Blood Test Covering 100 Cancer Signals | google:Seoul Economic Daily#37504a76 | aen1
-2026-12-18 10:52 | jasm.co.kr | 삼성물산, 싱가포르서 1.8조 규모 발전소 공사 수주 | https://www.jasm.co.kr/news/view/328579/?sc=Naver | a1
-2026-12-18 10:52 | delighti.co.kr | 삼성물산, 싱가포르서 1조8000억원 규모 가스발전소 단독 수주 | https://www.delighti.co.kr/news/articleView.html?idxno=127048 | a1
-2026-12-18 10:52 | apparelnews.co.kr | 삼성물산 패션, 2027년 임원 승진 인사 | http://www.apparelnews.co.kr/news/news_view/?idx=229734 | a1
-2026-12-18 10:50 | 메가경제 | 삼성물산, 1.9조원 규모 발전소 공사 단독 수주…싱가포르 시장 공략 | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577491136485 | a1
-2026-12-18 10:50 | 제민일보 | 삼성물산, 싱가포르 1GW 가스복합발전소 수주…1조8,770억원 | https://www.jemin.com/news/articleView.html?idxno=852760 | a1
-2026-12-18 10:46 | newswell.co.kr | ‘싱가포르 1.9조원 발전소 수주’ 삼성물산, 동남아 에너지시장 공략 가속 | http://www.newswell.co.kr/news/articleView.html?idxno=24688 | a1
-2026-12-18 10:46 | 매일경제 | Samsung Biologics adds $59mn to Asian drugmaker contract | https://www.mk.co.kr/article/12237602 | a8
-2026-12-18 10:42 | public25.com | 삼성물산, 싱가포르서 1조 9000억원 규모 가스복합화력발전 수주 | https://www.public25.com/news/articleView.html?idxno=60459 | a1
-2026-12-18 10:35 | 아시아경제 | Samsung C&T Wins Sole Contract for 1.9 Trillion Won Singapore Combined-Cycle Gas-Fired Power Plant | google:아시아경제#b0e76633 | aen1
-2026-12-18 10:35 | Chosunbiz | Samsung C&T wins Singapore gas power plant contract, pending approval | google:Chosunbiz#7a59fc75 | aen1
-2026-12-18 10:34 | 매일경제 | 동남아 발전시장 입지 굳힌다…삼성물산, 싱가포르서 1.9조 수주 잭팟 | https://www.mk.co.kr/article/12237589 | a1
-2026-12-18 10:34 | apparelnews.co.kr | 삼성물산 패션, 최고인공지능책임자에 홍성봉 상무 영입 | http://www.apparelnews.co.kr/news/news_view/?idx=229733 | a1
-2026-12-18 10:33 | 매일경제 | Samsung C&T Cements Its Foothold in Southeast Asia's Power Market With a 1.9 Trillion Won Jackpot in Singapore | google:매일경제#c63eec4f | aen1
-2026-12-18 10:32 | weeklytoday.com | [건설업계 동향] 삼성물산ㆍDL이앤씨ㆍSK에코플랜트 (12.18) | http://www.weeklytoday.com/news/articleView.html?idxno=806076 | a1
-2026-12-18 10:30 | kdfnews.com | [건설 라운지] 삼성물산·SK에코·롯데건설·대우건설·DL이앤씨..."해외 발전부터 도시정비까지" | http://www.kdfnews.com/news/articleView.html?idxno=192468 | a1
-2026-12-18 10:29 | 아시아경제 | [Issue] Gwangju's Major Redevelopment Projects at Year-End Turning Point... 12,000-Home Supply Outlook in Focus | google:아시아경제#84158091 | aen1
-2026-12-18 10:24 | insight.co.kr | 싱가포르서 1.9조원 규모 발전소 따낸 삼성물산... 설계부터 시공까지 맡는다 | https://www.insight.co.kr/news/586658 | a1
-2026-12-18 10:22 | 헤럴드경제 | 삼성물산, 싱가포르 1GW 발전소 짓는다…1조8770억 규모 수주 | https://biz.heraldcorp.com/article/10973719?ref=naver | a1
-2026-12-18 10:14 | 한스경제 | 삼성물산, 싱가포르 발전시장 공략…1.8조 규모 수주 | http://www.hansbiz.co.kr/news/articleView.html?idxno=895909 | a1
-2026-12-18 10:10 | 이투데이 | 삼성물산, 싱가포르 발전시장서 ‘두각’⋯1.9조 일감 확보 | https://www.etoday.co.kr/news/view/2662599 | a1
-2026-12-18 10:04 | 이코노미사이언스 | 삼성물산, 싱가포르 첨단산업 전력 수요 대응…1GW급 복합화력발전소 수주 | https://www.e-science.co.kr/news/articleView.html?idxno=142589 | a1
-2026-12-18 10:04 | 미디어펜 | 삼성물산, 싱가포르에 1GW급 가스발전소 짓는다…1조8770억 단독 수주 | https://www.mediapen.com/news/view/1145685 | a1
-2026-12-18 09:57 | Seoul Economic Daily | Samsung Bets 130 Trillion Won on Taylor Plant to Lead Custom HBM | google:Seoul Economic Daily#5723f77e | aen1
-2026-12-18 09:55 | BigGo Finance | Hana Securities Raises Samsung E&A Target Price to 81,000 Won, Expects 9 Trillion Won in Affiliate Orders Next Year | google:BigGo Finance#2aa2e58f | aen13,aen3
-2026-12-18 09:48 | 뉴스1 | 'Samjeonix' Little Changed Despite 9% Surge in U.S. Semiconductor Index, Micron Down 7% | google:뉴스1#083cf03b | aen3
-2026-12-18 09:38 | 아시아경제 | KOSPI Turns Higher After Slightly Lower Open, Trades Above 5,100 | google:아시아경제#30234e87 | aen3
-2026-12-18 09:38 | Seoul Economic Daily | KOSPI Struggles Despite Nvidia's 12% Surge as Samsung, SK hynix Slip | google:Seoul Economic Daily#d650ad2e | aen1
-2026-12-18 09:35 | TradingView | Samsung C&T Corp Wins 1.88 Trillion Won Order | google:TradingView#320c2682 | aen1
-2026-12-18 09:34 | 현대경제신문 | [종목뷰]삼성물산, 하이테크 수주 호조에도 지분가치 하락···목표가↓ | http://www.finomy.com/news/articleView.html?idxno=270373 | a1
-2026-12-18 09:26 | 파이낸셜뉴스 | Hana Securities Sees Samsung E&A Winning 9 Trillion Won in Affiliate Orders Next Year | google:파이낸셜뉴스#3f65bfe1 | aen3
-2026-12-18 09:26 | 브레이크뉴스 | 유안타증권 "삼성물산, 하이테크가 끌고 배당 더해" 목표가 44만원 | http://www.breaknews.com/1261515 | a1
-2026-12-18 09:26 | Chosunbiz | Samsung E&A shares rise over 4% on affiliate order expectations | google:Chosunbiz#1c816a3e | aen3
-2026-12-18 09:22 | 더구루 | 삼성물산 美원전 파트너 카이로스파워, 카자흐스탄에서 우라늄 공급 받기로 | https://www.theguru.co.kr/news/article.html?no=111247 | a1
-2026-12-18 08:58 | Seoul Economic Daily | Samsung, SK hynix Rise 1% as Nvidia Soars 12%; Samsung Back Above 180,000 Won | google:Seoul Economic Daily#ae66de78 | aen3
-2026-12-18 08:49 | KED Global | UK activist Palliser urges S.Korea’s Shinsegae to sell Samsung Life shares to boost returns | google:KED Global#b77edfbb | aen1
-2026-12-18 08:33 | 매일경제 | Hana Securities Raises Samsung E&A Target Price on Samsung Electronics Orders | google:매일경제#ef83a302 | aen3
-2026-12-18 08:12 | 뉴스핌 | [모닝 리포트] 유안타증권 "삼성물산, 하이테크가 끌고 배당이 더한다" | https://www.newspim.com/news/view/20261218000102 | a1
-2026-12-18 08:08 | newsdream.kr | [키-리포트] 유안타 "삼성물산, 하이테크 수주 최고치 전망" | http://www.newsdream.kr/news/articleView.html?idxno=124686 | a1
-2026-12-18 07:55 | BigGo Finance | Hana Securities Lifts Samsung E&A Target to 81,000 Won on Affiliate Order Pipeline | google:BigGo Finance#9c332535 | aen3
-2026-12-18 07:30 | Chosunbiz | Hana Securities raises Samsung E&A target on expected affiliate orders | google:Chosunbiz#cf5f3fe3 | aen3
-2026-12-18 07:25 | 재경일보 | Nuclear Power Deliberation Committee Recommends 30-50% Nuclear Energy Mix by 2040 | google:재경일보#3cedfc45 | aen1
-2026-12-18 07:00 | 파이낸셜뉴스 | Hana Securities Sees 28 Trillion Won in Three-Year Affiliate Orders for Samsung E&A | google:파이낸셜뉴스#21a93264 | aen3
-2026-12-18 06:00 | Chosunbiz | Korea's top 10 builders face over 1 trillion won in apartment defect claims | google:Chosunbiz#db108452 | aen1,aen2
-2026-12-18 05:05 | BigGo Finance | Lee Jae-yong Inspects UAE Al Dhafra Power Plant as Samsung Bets on AI Power Infrastructure | google:BigGo Finance#64c9e862 | aen1
-2026-12-18 03:32 | BigGo Finance | South Korea's KOSPI Rebounds to 5,131 on Bargain Hunting; KOSDAQ Jumps 3.7% | google:BigGo Finance#f98ae905 | aen1,aen3
+2026-12-22 05:20 | 대한경제 | [삼성물산, 도시정비 수주 첫 10조 돌파] ‘래미안’ 브랜드 철학 재정... | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211314235480181 | a1
+2026-12-22 05:20 | 대한경제 | [삼성물산, 도시정비 수주 첫 10조 돌파] 강남 넘어 여의도ㆍ성수ㆍ목동... | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211308362610180 | a1
+2026-12-22 04:31 | Construction Review | $7.6bn Southeast Connector Pipeline in Tennessee Faces Call for Deeper Federal Review | google:Construction Review#6b3a2840 | aen1
+2026-12-22 00:26 | cbci.co.kr | 코스피 2.72% 상승 5,290…현대차 17.4% 상승·삼성바이오로직스 0.5% 하락 | https://www.cbci.co.kr/news/articleView.html?idxno=638143 | a7,ax2
+2026-12-22 00:03 | International Business Times Australia | KOSPI Jumps Nearly 3% to Highest Close Since Dec. 10 as Chip Exports Soar and Samsung, Hyundai Motor Surge | google:International Business Times Australia#925390fe | aen3
+2026-12-21 23:39 | Projects Today | MoEF sends show cause notice to Vedanta | google:Projects Today#8d3a6fe7 | aen1
+2026-12-21 23:17 | 뉴스웍스 | President Lee approves the appointment of Chairman of the Joint Chiefs of Staff Kim Kyu-ha…21 days later | google:뉴스웍스#abe5bc0a | aen4
+2026-12-21 22:53 | Inforiau | Ratusan Hektare Lahan Bekas Karhutla di Riau Ditanami Sawit, Edy Sabli Desak Penelusuran Pemodal | google:Inforiau#51977f5c | aid9
+2026-12-21 21:36 | 뉴스웍스 | 'President Lee's alma mater, Chung-Ang University, student general assembly convenes…Fill the quorum | google:뉴스웍스#24b5ddff | aen4
+2026-12-21 21:22 | AD HOC NEWS | KOSPI Closes 2.72% Higher at 5,290.34 on Chip Exports | google:AD HOC NEWS#b3bd65cb | aen3
+2026-12-21 21:16 | biztribune.co.kr | 삼성물산, 2027년 영업이익 4조8000억원 전망… 건설부문 실적 성장 견인 | http://www.biztribune.co.kr/news/articleView.html?idxno=364813 | a1,a3
+2026-12-21 21:00 | Enerdata | Samsung secures conditional EPC contract for 1 GW CCGT plant in Singapore | google:Enerdata#510e305a | aen1
+2026-12-21 20:47 | Tribratanews | Polda Riau Berhasil Ungkap 37 Kasus Karhutla, 40 Orang Menjadi Tersangka | google:Tribratanews#579a3c5c | aid6
+2026-12-21 20:29 | 뉴스웍스 | New Economic Free Zone Designated in Chungnam…Expected to generate 32 trillion won in production | google:뉴스웍스#bff775b2 | aen4
+2026-12-21 20:24 | 뉴스웍스 | In response to institutional 'buying,' the KOSPI recovers to the 5,200 level…CES anticipation also plays a part | google:뉴스웍스#e981fc28 | aen3,aen4
+2026-12-21 18:57 | Seoul Economic Daily | Samsung Galaxy May Add "Hey ChatGPT" Voice Command | google:Seoul Economic Daily#f076cca7 | aen3
+2026-12-21 18:42 | 뉴스웍스 | Vibe Company appoints Jeong In-don as new CEO…Board Restructuring | google:뉴스웍스#2903088e | aen4
+2026-12-21 18:25 | 뉴스웍스 | Blockbuster 'Entv-O Similar' Competition Just Begins …Samsung Bioepis also accelerates development | google:뉴스웍스#0d338d53 | aen4
+2026-12-21 18:25 | 뉴스웍스 | [Security Focus] NNSP 'IT·OT Integrated Security AnnNet Platform' · Everspin 'Free PoC for Hospital and Pharmaceutical Web Security' | google:뉴스웍스#279f2f09 | aen4
+2026-12-21 18:00 | 뉴스웍스 | 블록버스터 '엔티비오 시밀러' 경쟁 막 올라…삼성바이오에피스도 개발 박차 | https://www.newsworks.co.kr/news/articleView.html?idxno=907579 | a10,ax2,ax5
+2026-12-21 17:48 | Seoul Economic Daily | Samsung Heavy Designs 'Sea Rocket Airport,' Enters Space Transport | google:Seoul Economic Daily#cc5cf646 | aen1
+2026-12-21 17:35 | BigGo Finance | South Korea's GTX-A to Bypass Samsung Station Without Stopping in May–June Next Year; 80 Rebar-Deficient Pillars to Be Reinforced, Opening Delayed by a Year | google:BigGo Finance#4f5b5e73 | aen13
+2026-12-21 17:34 | Seoul Economic Daily | 70% of Korean Retail Traders Lose Money on Offshore Perpetual Futures | google:Seoul Economic Daily#e34cd88f | aen1
+2026-12-21 17:34 | Korea JoongAng Daily | Kospi jumps nearly 3% as sentiment rises with robust export data | google:Korea JoongAng Daily#1d1c9c6e | aen3
+2026-12-21 17:33 | Seoul Economic Daily | Samsung Securities Offers 30,000 Won to First 5,000 CMA Depositors | google:Seoul Economic Daily#ed315136 | aen1
+2026-12-21 17:21 | 머니투데이 | Santa rally hinges on PCE data and foreign investor flows as KOSPI nears 5,300 | google:머니투데이#38a3d97b | aen1
+2026-12-21 17:21 | Construction Review | Senoko Gas Power Plant: Samsung C&T Wins $1.4bn EPC Deal | google:Construction Review#f22ec1c9 | aen1
+2026-12-21 16:45 | 머니투데이 | KOSPI closes up 2.7% on strong semiconductor exports, approaches 5,300 mark | google:머니투데이#d3735a1e | aen1,aen3
+2026-12-21 16:40 | bloomingbit | Kospi Closes Up 2.72% at 5,290.34; Hyundai Motor Jumps 15% | google:bloomingbit#fef40e00 | aen3
+2026-12-21 16:40 | lkp.news | 하청 업체 직원 사고에 테일러 공장 가동 중단?…삼성전자 "가동 시작조... | http://www.lkp.news/news/articleView.html?idxno=87456 | a1?
+2026-12-21 16:26 | BigGo Finance | South Korea's KOSPI Closes at 5,290 as Institutions Buy ₩1.44 Trillion; Hyundai Motor Surges 15%, 5,300 in Sight | google:BigGo Finance#86dad72d | aen3
+2026-12-21 16:23 | 뉴스1 | Autos Led, Chip Stocks Pushed KOSPI Up 2.7% to 5,290 | google:뉴스1#9952f1b1 | aen1,aen3
+2026-12-21 16:20 | lkp.news | 원전 수주 지연에도 목표가 선방한 삼성물산...'반도체 하이테크'가 실... | http://www.lkp.news/news/articleView.html?idxno=87428 | a1
+2026-12-21 16:02 | 아시아경제 | KOSPI Rises 2.72%... Foreign Investors "Sell" for 12th Straight Day | google:아시아경제#dfb93912 | aen1,aen3
+2026-12-21 16:02 | 파이낸셜뉴스 | KOSPI Closes Just Shy of 5,300 on Institutional Buying; KOSDAQ (Korea Securities Dealers Automated Quotations) Gains in the 1% Range [fn Market Close] | google:파이낸셜뉴스#6229610e | aen1,aen3
+2026-12-21 16:00 | Seoul Economic Daily | Korea Reinforces GTX Samsung Station Columns Without Demolition | google:Seoul Economic Daily#f310b3f3 | aen3
+2026-12-21 15:59 | 매일경제 | KOSPI Rises 2.72% on 1.4 Trillion Won in Institutional Net Buying... Hyundai Motor Jumps More Than 15% | google:매일경제#e5643a8a | aen1,aen3
+2026-12-21 15:56 | The Korea Herald | Seoul shares end nearly 3% higher on eased AI woes | google:The Korea Herald#e29b408e | aen3
+2026-12-21 15:52 | 중앙이코노미뉴스 | 삼성바이오, 펩타이드 '2.7조 베팅' 승부수…비만약 CDMO 시장 잡나 | https://www.joongangenews.com/news/articleView.html?idxno=572557 | ax2
+2026-12-21 15:43 | Seoul Economic Daily | Jay Y. Lee Buys Genesis GV90 With Samsung Battery, Hyundai Shares Jump 15% | google:Seoul Economic Daily#606dbf12 | aen1,aen3
+2026-12-21 15:40 | LiputanOke.Com | Pamit ke Pesta, Warga Pekanbaru Ditemukan Tewas Tenggelam Saat Mancing di Pelalawan | google:LiputanOke.Com#773071c9 | aid6
+2026-12-21 15:40 | Seoul Economic Daily | Hanwha Aerospace Wins 861 Billion Won Order for Cheonho Anti-Aircraft Guns | google:Seoul Economic Daily#49902883 | aen1
+2026-12-21 15:25 | Business Recorder | South Korean shares rise more than 2% as chipmakers jump | google:Business Recorder#938080c0 | aen3
+2026-12-21 15:12 | Seoul Economic Daily | Samsung, SK hynix Hold First Town Halls After North America Revamps | google:Seoul Economic Daily#af9d158b | aen3
+2026-12-21 15:09 | 아이뉴스24 | [전시] 삼성바이오로직스 미술동호회 ‘삼미동’, 작품 전시회 개최…‘고요한 하루, 온전한 쉼’ | http://www.inews24.com/view/9990415 | a7,ax2
+2026-12-21 15:08 | 잡포스트 | 삼성바이오로직스 1.82% 하락…아시아 고객사 위탁생산 계약 정정 | https://www.job-post.co.kr/news/articleView.html?idxno=246817 | a7,ax2
+2026-12-21 15:05 | BigGo Finance | First Biosecure Act Restricted-Entity List Delayed; Korean CDMO Windfall Hopes Clouded by WuXi Litigation | google:BigGo Finance#688563e8 | aen3
+2026-12-21 15:01 | 파이낸셜뉴스 | South Korea's Holding Company Inheritance Tax Valuations May Shift Under Next Year's Decree | google:파이낸셜뉴스#eace7fdf | aen1
+2026-12-21 14:58 | klikmx.com | Berkunjung ke Rumah Mertua, Pergi Mancing di Tengah Banjir Pulang Tinggal Nama | google:klikmx.com#7319896c | aid6
+2026-12-21 14:55 | BigGo Finance | South Korea's KOSPI Jumps 2.7% on Institutional Buying of approximately $1.0 Billion; Hyundai Motor Soars 12%, Index Nears 5,300 | google:BigGo Finance#b31a7630 | aen3
+2026-12-21 14:31 | The Economic Times | South Korean stocks surge over 2% as chipmakers rally on strong export growth | google:The Economic Times#1ea0447f | aen3
+2026-12-21 14:18 | 아시아경제 | KOSPI Gains Over 2% as Samsung Electronics, SK hynix Rebound | google:아시아경제#52695359 | aen1,aen3
+2026-12-21 14:16 | 파이낸셜뉴스 | South Korea's KOSPI Rises 2.76% on Institutional Buying, Reclaims 5,280 [fn Afternoon Market] | google:파이낸셜뉴스#aaefa1c5 | aen1,aen3
+2026-12-21 14:11 | 뉴시스 | 삼성물산 참여 英 소형원전 14기…영국 전력 수요 11% 충당 전망 | https://www.newsis.com/view/NISX20261221_0003917562 | a1
+2026-12-21 14:08 | Seoul Economic Daily | Samsung to Take HBM Crown Next Year With 40% Share | google:Seoul Economic Daily#002bc0cf | aen3
+2026-12-21 13:47 | Projects Today | HCL seeks turnkey route contract for Malanjkhand mining project | google:Projects Today#0aa8d752 | aen1
+2026-12-21 13:26 | Bagynews.com | Pamit ke Pesta Teman, Warga Pekanbaru Ditemukan Tewas Usai Mancing di Kebun Sawit Banjir Pelalawan | google:Bagynews.com#a8a7a11c | aid6
+2026-12-21 13:22 | Yahoo Finance | EARNINGS_CALL_TRANSCRIPT_TITLE_FORMATTED | google:Yahoo Finance#386b3b44 | aen3
+2026-12-21 13:16 | RiauAktual.com | Pemancing asal Pekanbaru Tenggelam di Pelalawan Saat Banjir, Ditemukan Meninggal Setelah 6 Jam Pencarian | google:RiauAktual.com#321e6fa9 | aid6
+2026-12-21 13:16 | marketscreener.com | Shinsung E&G Wins KRW33.1 Billion Office Building Construction Contract | google:marketscreener.com#1790874b | aen1
+2026-12-21 13:16 | 아시아타임즈 | 건설업계 해킹 경고등…보안 투자·인력은 제자리 | https://www.asiatime.co.kr/article/20261221500248 | a1
+2026-12-21 13:16 | Nadaviral.com | Pemancing Asal Pekanbaru Ditemukan Tewas di Sungai Langgam | google:Nadaviral.com#3f8d0ab6 | aid6
+2026-12-21 13:04 | Tribunpekanbaru.com | Tak Bisa Berenang, Warga Pekanbaru Tewas Tenggelam Saat Mancing di Kebun Sawit di Langgam Pelalawan | google:Tribunpekanbaru.com#80efc107 | aid6
+2026-12-21 12:44 | LiputanOke.Com | Edy Natar Nasution Desak Pemerintah Tangguhkan Perpanjangan HGU PT Priatama Riau di Pulau Rupat | google:LiputanOke.Com#bcb38dff | aid9
+2026-12-21 12:23 | Seoul Economic Daily | Paul & Meal Degree Opens Second Store in Seoul's Ichon-dong | google:Seoul Economic Daily#ee52a1b1 | aen1
+2026-12-21 12:14 | 쿠키뉴스 | 삼성바이오에피스, 키트루다 시밀러 美 허가 신청…시장 선점 경쟁 | https://www.kukinews.com/article/view/kuk202612210061?mtm_campaign=naver | a10,ax2,ax5
+2026-12-21 12:02 | Chosunbiz | KOSPI and KOSDAQ rise over 1% on institutional buying | google:Chosunbiz#d5e66cb5 | aen3
+2026-12-21 12:00 | Chosunbiz | Korea launches tax audits of 46 people over suspected offshore evasion | google:Chosunbiz#08d26d02 | aen1
+2026-12-21 11:26 | newswatch.kr | [초점] 삼성바이오로직스 존 림號, '임단협 1년' 노사 갈등 장기화…돌파구 '안갯속'① | http://www.newswatch.kr/news/articleView.html?idxno=82416 | a7,ax2
+2026-12-21 11:21 | RiauPagi.com | PT Musim Mas Siapkan Strategi Hadapi El Nino dengan Tingkatkan Produktivitas Perkebunan Kelapa Sawit | google:RiauPagi.com#affcddfc | aid6
+2026-12-21 11:04 | Seoul Economic Daily | Yeungnam University Wins G-LAMP Grant for AI-Bio Healthcare Research | google:Seoul Economic Daily#edfb6a21 | aen1
+2026-12-21 10:58 | datasom.co.kr | 도시정비 시장 현대건설 선두 ··· 삼성물산·GS건설 뒤이어 | https://www.datasom.co.kr/news/articleView.html?idxno=211380 | a1
+2026-12-21 10:46 | 메가경제 | [중대재해 사각지대] 매달 안전대책 논의한 일성건설, 노동자 추락사에 빛바랜 ′안전경영′ | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577031326729 | a1
+2026-12-21 10:44 | 파이낸셜뉴스 | KOSPI Opens at 5,200, Gains Ease... Foreign Investors Extend 'Sell' Streak to 12th Trading Day [fn Morning Market] | google:파이낸셜뉴스#be842e0e | aen1,aen3
+2026-12-21 10:42 | Korea Biomedical Review | Korea seeks deeper biopharma ties with China at BIOCHINA 2027 | google:Korea Biomedical Review#e7dda649 | aen4
+2026-12-21 10:35 | Seoul Economic Daily | Rokit Healthcare, Samsung Medical Center Develop Pancreatic Cancer AI | google:Seoul Economic Daily#c9e85be9 | aen3
+2026-12-21 10:28 | 현대경제신문 | [공시]신성이엔지, 삼성물산서 331억원 규모 평택 P5 사무동 공사 수주 | http://www.finomy.com/news/articleView.html?idxno=270574 | a1
+2026-12-21 10:18 | Seoul Economic Daily | Trump Presses Korea Over $90 Billion Trade Deficit, Chipmakers on Edge | google:Seoul Economic Daily#5e9baee6 | aen3
+2026-12-21 10:17 | Seoul Economic Daily | Omdia Sees 40.9% Jump in DRAM Prices Next Year, Defying Memory Peak Talk | google:Seoul Economic Daily#37cfbd25 | aen3
+2026-12-21 10:13 | Sawitku | Greenpeace Ungkap 257 Perusahaan Bayangan Diduga Terafiliasi RGE, 68.000 Hektare Hutan Terdeforestasi - Sawitku Id | google:Sawitku#951c83db | aid10
+2026-12-21 10:05 | Seoul Economic Daily | Newly Listed InterX Surges 180% on Manufacturing AI Appeal | google:Seoul Economic Daily#754bf907 | aen3
+2026-12-21 10:03 | Seoul Economic Daily | KB Securities Sees Memory Shortage Through 2028, Picks Samsung, SK hynix | google:Seoul Economic Daily#00e838b7 | aen3
+2026-12-21 10:00 | Seoul Economic Daily | Samsung Display QD-OLED Passes Global Picture-Quality Test, Hits 120% of Color Benchmark | google:Seoul Economic Daily#f1f6f1af | aen3
+2026-12-21 09:46 | jasm.co.kr | 신성이엔지, 삼성물산과 331억 규모 사무동 공사 수주 | https://www.jasm.co.kr/news/view/328759/?sc=Naver | a1
+2026-12-21 09:44 | 매일경제 | KOSPI Rises More Than 1%, Tops 5,200; KOSDAQ Also Gains Around 2% Early in Session | google:매일경제#e97d708e | aen3
+2026-12-21 09:40 | 아시아경제 | Both Markets Open Higher... Foreign Buying Yet to Return | google:아시아경제#15e32527 | aen1,aen3
+2026-12-21 09:38 | 뉴스웍스 | [Featured Stock] 'Gram Pro' 990g to be unveiled at CES…LG Electronics 10%↑ | google:뉴스웍스#e982cc7f | aen4
+2026-12-21 09:35 | BigGo Finance | South Korea's KOSPI Reclaims 5,200 Level Despite 12th Straight Day of Foreign Selling; Hyundai Motor's 8% Surge Underpins Index | google:BigGo Finance#53fbd3fd | aen3
+2026-12-21 09:23 | 머니투데이 | Kospi rises above 5,200 as stocks open higher on Wall Street gains | google:머니투데이#ef86ce0c | aen3
+2026-12-21 09:22 | Chosunbiz | KOSPI rebounds above 5,200 as Korean stocks rise on Wall Street gains | google:Chosunbiz#7e7cda3e | aen3
+2026-12-21 09:18 | 아시아경제 | "A Thrilling Christmas at Everland"... 'Christmas Wish' Event Runs Through Year-End | google:아시아경제#b9422952 | aen1
+2026-12-21 09:10 | handmk.com | 삼성물산, 싱가포르 세노코 발전소 건설공사 맡아 | https://www.handmk.com/news/articleView.html?idxno=46206 | a1
+2026-12-21 09:04 | CEO Insights Asia | Korean Biotech Firms Expand China Ties Ahead of BIOCHINA 2027 | google:CEO Insights Asia#b6a408d1 | aen4
+2026-12-21 08:40 | Seoul Economic Daily | Memory Peak Still Far Off as 2027 DRAM Price Outlook Raised | google:Seoul Economic Daily#17ec2581 | aen3
+2026-12-21 08:08 | public25.com | [코스피·코스닥, 대우건설 SK네트웍스 현대로템 삼성물산 HS화성 현대모비스 하림식품 SNT에너지등 18일 주요공시] | https://www.public25.com/news/articleView.html?idxno=60559 | a1
+2026-12-21 07:43 | 파이낸셜뉴스 | 삼성물산, 주당배당금 3배 뛴다…반도체 공사 수주도 역대 최대 전망 | https://www.fnnews.com/news/202612210740430187 | a1
+2026-12-21 07:42 | 파이낸셜뉴스 | South Korea's Samsung C&T Dividend Set to Nearly Triple as Semiconductor Orders May Hit Record | google:파이낸셜뉴스#b3f43420 | aen1,aen13
+2026-12-21 07:00 | Seoul Economic Daily | Foreign Investors Dump 12 Trillion Won Over 11 Sessions: When Will They Return? | google:Seoul Economic Daily#a094889a | aen3
+2026-12-21 06:35 | Seoul Economic Daily | Global Patent Cliff and the Biosimilar War | google:Seoul Economic Daily#6df0d7f2 | aen3
+2026-12-21 06:34 | Projects Today | BHEL seeks bidders to float solar project for NTPC in Kerala | google:Projects Today#456bf313 | aen1
+2026-12-21 06:00 | Chosunbiz | Seoul redevelopment project offers up to 30 million won for early relocation | google:Chosunbiz#3d1ebce8 | aen1
+2026-12-21 02:25 | BigGo Finance | South Korea's Lee Jae-yong Tops Big-Business Owner Families With approximately $3.7 Billion in Net Stock Acquisitions This Year | google:BigGo Finance#9dbedfbc | aen1
+2026-12-21 01:08 | BigGo Finance | Samsung Plunges 8.6% as Shareholder Plan Disappoints, Dragging KOSPI Below 6,700 | google:BigGo Finance#ae1f6829 | aen1,aen3
+2026-12-21 00:39 | 조선일보 | HS Partners Group Signs Pyeongnae 4 District Housing Agreement | google:조선일보#d5ee74b0 | aen1
