@@ -1,17 +1,15 @@
 # 임팩트온 유료(구독자 전용) 기사 제외 결과 — 수집기가 자동으로 만든다(루틴은 읽지 않고 /check 가 읽는다)
-collected: 2026-12-22 07:30 KST
+collected: 2026-12-23 07:30 KST
 mode: on
 status: ok
-checked: 19 (유료 8 · 무료 11 · 판정불가 0)
-excluded: 8건 (세트별 a 0 · b 8 · c 8 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
-reasons: free 11, paid 8
+checked: 16 (유료 6 · 무료 10 · 판정불가 0)
+excluded: 6건 (세트별 a 0 · b 6 · c 6 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
+reasons: free 10, paid 6
 
 # 제외한 기사(매체 | 제목 | 주소 | 세트)
-임팩트온 | 구찌·루이비통이 '기후회복력 크레딧'에 공동 투자하는 이유 | https://www.impacton.net/news/articleView.html?idxno=31208 | bc
-임팩트온 | ESG팀은 인권실사, 구매팀은 단가 인하…EU가 들여다본 기업 공급망의 민낯 | https://www.impacton.net/news/articleView.html?idxno=31212 | bc
-임팩트온 | "인증기관 바꿨더니 처음부터 다시"…글로벌 기업들이 털어놓은 ESG 공시 시행착오 | https://www.impacton.net/news/articleView.html?idxno=31215 | bc
-임팩트온 | EU 은행감독청, 환경 우수 기업 내부 신용등급 높아…별도 ESG 위험가중치 신설엔 신중 | https://www.impacton.net/news/articleView.html?idxno=31217 | bc
-임팩트온 | 美 퍼스트솔라, 관세 대상 아닌데도 모듈값 인상…韓 기업 신규 PPA 비용 부담 | https://www.impacton.net/news/articleView.html?idxno=31216 | bc
-임팩트온 | 에코바디스, 내년 ESG 평가 '규모별 상대평가' 전환…대기업·중소기업 경쟁 분리 | https://www.impacton.net/news/articleView.html?idxno=31209 | bc
-임팩트온 | 베이조스·록펠러, 노벨상 수상자의 탄소포집 스타트업에 910억원 투자 | https://www.impacton.net/news/articleView.html?idxno=31202 | bc
-임팩트온 | 자가발전설비 재생에너지로 바꾸면 탄소크레딧…기업이 충족해야 할 조건은? | https://www.impacton.net/news/articleView.html?idxno=31195 | bc
+임팩트온 | 유럽은 지금 콩 사재기 중…EUDR 시행 앞두고 대두박 500만톤 공급 부족 우려 | https://www.impacton.net/news/articleView.html?idxno=31233 | bc
+임팩트온 | EU, 은행 ESG 보고서 생물다양성·오염 제외…기후 리스크는 소규모 은행까지 | https://www.impacton.net/news/articleView.html?idxno=31226 | bc
+임팩트온 | 네덜란드 대법원 자문단, 셸에 탄소감축률 강제 부과 반대…기업의 감축 책임은 인정 | https://www.impacton.net/news/articleView.html?idxno=31232 | bc
+임팩트온 | EU 이어 인도도 배터리 여권 추진…수입 배터리도 2029년 소재·2030년 탄소발자국 보고 | https://www.impacton.net/news/articleView.html?idxno=31229 | bc
+임팩트온 | 美 강제노동 수입규제 어떻게 풀었나…자이언트, 채용비 전액 반환·퇴직자까지 소급 보상 | https://www.impacton.net/news/articleView.html?idxno=31224 | bc
+임팩트온 | 【ESG Deal】아마존, 1872MW 원전 전력 구매·플루타스AI, 기후보험 기술 투자유치·아크와, 해수담수화 금융조달 | https://www.impacton.net/news/articleView.html?idxno=31219 | bc
