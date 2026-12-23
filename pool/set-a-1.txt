@@ -1,86 +1,232 @@
-# collected: 2026-12-23 07:30 KST
-# window: 2026-12-22 00:00 ~ 2026-12-23 07:30 KST
-# part 1 of 1, lines: 80
+# collected: 2026-12-24 07:30 KST
+# window: 2026-12-23 00:00 ~ 2026-12-24 07:30 KST
+# part 1 of 1, lines: 226
 # format: date | media | title | url | tags
 # note: 직전 날짜 정기 수집본에 이미 실린 기사는 이 목록에서 제외되어 있음
 
-2026-12-23 07:05 | BigGo Finance | South Korea's Top 100 Stockholders Hold approximately $149.3 Billion in Shares; Lee Jae-yong Leads at approximately $29.2 Billion as Samsung Family Share Rises to 37% | google:BigGo Finance#35d03eb2 | aen1
-2026-12-23 07:01 | 서울경제 | 시총 격차 불과 1조 원대…삼성물산·KB금융·셀트리온, 코스피 ‘톱10’ 각축전 | https://www.sedaily.com/article/20129847?ref=naver | a1
-2026-12-23 07:00 | Seoul Economic Daily | Samsung C&T, KB Financial, Celltrion Jostle for KOSPI Top 10 | google:Seoul Economic Daily#c4f77a9a | aen1
-2026-12-23 07:00 | fetv.co.kr | [2026 키워드-반도체팹] 삼성물산·삼성E&A·SK에코플랜트, 역대급 수주와 아쉬운 이익률 | https://www.fetv.co.kr/news/articleView.html?idxno=315816 | a1
-2026-12-23 07:00 | press9.kr | [단독]삼성 에피스넥스랩, 삼성전자서 신임 대표 맞이 | https://www.press9.kr/news/articleView.html?idxno=90776 | ax3
-2026-12-23 06:50 | 파이낸셜포스트 | [현장] 견본주택에서 문화공간으로…삼성물산, 상설 체험에 주거문화 담다 | https://www.financialpost.co.kr/news/articleView.html?idxno=308179 | a1
-2026-12-23 06:35 | 재경일보 | Lee Jae-yong's Stock Holdings Reach 39 Trillion Won; Samsung Family Increases Share of Top Rankings | google:재경일보#4762c6a6 | aen1
-2026-12-23 06:09 | 헤럴드경제 | 美 AI칩 수출 봉쇄에 글로벌 파장…中 보복 예고, 유럽·日 반발 | https://biz.heraldcorp.com/article/10977775?ref=naver | ax2?
-2026-12-23 06:02 | dailypharm.com | 삼성바이오 2.7조 빅딜…급식·신발기업도 제약바이오 눈독 | https://www.dailypharm.com/user/news/346008?REFERER=NP | ax2
-2026-12-23 06:00 | Seoul Economic Daily | Prosecutors Raid Hanwha Ocean Over Samsung FLNG Design Leak | google:Seoul Economic Daily#2a81e4e5 | aen2
-2026-12-23 06:00 | 뉴스핌 | "비례율 왜곡·자금조달 차질"…잠실5단지 재건축 속도전에 제동 건 시공단 | https://www.newspim.com/news/view/20261222000723 | a1
-2026-12-23 05:02 | 이데일리 | "양자·바이오·피지컬AI가 승부처…미래기금 10년 이상 집중 투자하자... | https://www.edaily.co.kr/News/Read?newsId=01807286645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | ax2?
-2026-12-23 05:00 | Seoul Economic Daily | Subfreezing Mornings, Highs Near 10 C as Fine Dust Turns 'Bad' | google:Seoul Economic Daily#62f38c0b | aen2
-2026-12-23 04:24 | SBSBiz | 美 칩통제법에 글로벌 후폭풍…中 보복 예고, 유럽·日 강력 반발 | https://biz.sbs.co.kr/article_hub/20000354497?division=NAVER | ax2?
-2026-12-23 04:11 | TradingView | Price to earnings ratio of Samsung Epis Holdings Co., Ltd. – KRX:0126Z0 | google:TradingView#cff7d089 | aen5
-2026-12-23 02:18 | tfmedia.co.kr | 美 칩통제법에 글로벌 파장…中 보복 예고, 유럽·日 강력 반발 | https://www.tfmedia.co.kr/news/article.html?no=210023 | ax2?
-2026-12-22 23:10 | TradingView | SAMSUNG C&T CORP Market Cap – KRX:028260 | google:TradingView#64aaf1bf | aen1
-2026-12-22 22:51 | Seoul Economic Daily | Japan Weighs Mandatory 11-Hour Rest Between Work Shifts | google:Seoul Economic Daily#9b3f80db | aen13
-2026-12-22 22:39 | METRORIAU.COM | Bupati Inhu Targetkan PAD Rp260 Miliar | google:METRORIAU.COM#cac07c08 | aid1
-2026-12-22 21:46 | BukaMata.Co | Pola KSO Agrinas Banyak Timbulkan Masalah di Inhu, Kepala Desa dan Lurah se-Inhu Sambut Positif Pola Vendorisasi | google:BukaMata.Co#68175b6f | aid8
-2026-12-22 18:58 | openPR.com | Biologics Contract Manufacturing Market to Reach US$110.05 | google:openPR.com#0be20631 | aen3
-2026-12-22 18:24 | Seoul Economic Daily | Drug Packaging Makers Expand as K-Bio Builds Out Capacity | google:Seoul Economic Daily#4d009270 | aen3
-2026-12-22 18:19 | Seoul Economic Daily | Free Walnut Cakes From Samsung Lions Ace Sell Out in 15 Minutes | google:Seoul Economic Daily#4eddcfb8 | aen1
-2026-12-22 18:06 | Seoul Economic Daily | Samsung Electronics Treats 60,000 From Supplier Families to Movies | google:Seoul Economic Daily#ac7461ae | aen3
-2026-12-22 17:55 | www.theconnectmoney.com | Samsung Electronics, SK hynix plunge as U.S. semiconductor export control bill advances; KOSPI falls below 5,200 | google:www.theconnectmoney.com#4716b7ba | aen3
-2026-12-22 17:48 | Seoul Economic Daily | Samsung Teams With Broadcom on Square AI Chip Panels | google:Seoul Economic Daily#a74306bd | aen1,aen3
-2026-12-22 17:46 | Seoul Economic Daily | Prosecution Chief Orders Indictment of MBK's Kim Over Objections | google:Seoul Economic Daily#e2b4b279 | aen2
-2026-12-22 17:38 | boannews.com | “선제적 보호체계 갖추면 과징금 감경하겠다”... 개인정보위, 네카오 등 CPO들 만나 | https://www.boannews.com/news/articleView.html?idxno=148179 | a1
-2026-12-22 16:50 | 파이낸셜뉴스 | Samsung Electronics Falls Below ₩180,000, SK hynix Below ₩1.2 Million... KOSPI Retreats to the 5,100 Level as Foreigners Sell 1 Trillion Won [fn Market Close] | google:파이낸셜뉴스#06e7b822 | aen1,aen3
-2026-12-22 16:49 | SBS | KOSPI Closes Over 2% Lower Amid Concerns Over US Semiconductor Export Control Bill | google:news.sbs.co.kr#de303854 | aen3
-2026-12-22 16:46 | medicopharma.co.kr | [바이오 마감 브리핑]지수 급락에도 제약주 역주행…삼성에피스홀딩스 14%↑ | https://www.medicopharma.co.kr/news/articleView.html?idxno=71051 | a9,ax3,ax4
-2026-12-22 16:40 | 뉴스1 | KOSPI Held Back by Semiconductor Stocks, Falls 2.2%; Defense and Autos Hold Firm | google:뉴스1#64cd4ed0 | aen1
-2026-12-22 16:34 | bigtanews.co.kr | [오늘의 특징주] 삼성에피스홀딩스·AP위성·주성엔지니어링 | https://www.bigtanews.co.kr/article/view/big202612220020 | a9,ax3,ax4
-2026-12-22 16:27 | 뉴스웍스 | [Journalist's View] Contracts Are Backlogged and Schedules Are Dashed…The Blank in the Construction Company's SMR | google:뉴스웍스#f64778a4 | aen1,aen2
-2026-12-22 16:21 | Seoul Economic Daily | POSCO Future M Begins Korea's First Mass Production of LFP Cathode Material | google:Seoul Economic Daily#fb05b9de | aen1
-2026-12-22 16:17 | 뉴스웍스 | KOSPI retreats to 5100 amid U.S. semiconductor export controls…Foreigners' 1.1 Trillion 'Sell-off' | google:뉴스웍스#d2ee0325 | aen3
-2026-12-22 15:52 | 매일경제 | South Korea's KOSPI Drops 2.21% Below 5,200 as Samsung Electronics, SK hynix Slide | google:매일경제#2bd3385f | aen1,aen3
-2026-12-22 15:52 | 남도일보 | [특징주]삼성에피스홀딩스, 美 바이오시밀러 규제 완화 기대에 14.16% 올라…외국인 순매수 4위 | https://www.namdonews.com/news/articleView.html?idxno=932995 | a9,ax3,ax4
-2026-12-22 15:51 | openPR.com | Why Is the Contract Development and Manufacturing Organization | google:openPR.com#844355db | aen3
-2026-12-22 15:46 | Business Recorder | South Korean shares edge down after US approves chip control bill | google:Business Recorder#e9e41731 | aen3
-2026-12-22 15:26 | 서울경제 | 美 바이오시밀러 규제 완화 수혜 기대감에 삼성에피스홀딩스 13%대 급등 [Why 바이오] | https://www.sedaily.com/article/20129773?ref=naver | a9,ax3,ax4
-2026-12-22 15:25 | Seoul Economic Daily | Samsung Epis Holdings Jumps 13% on U.S. Biosimilar Deregulation Hopes | google:Seoul Economic Daily#3d6412e9 | aen3,aen4,aen5
-2026-12-22 15:16 | The Economic Times | South Korean shares fall as chip export curbs weigh on sentiment; won strengthens | google:The Economic Times#9bb3b099 | aen3
-2026-12-22 15:16 | 잡포스트 | 삼성바이오로직스 140만원대로 상승…아시아 고객사 CMO 계약액 증액 | https://www.job-post.co.kr/news/articleView.html?idxno=247114 | a7,ax2
-2026-12-22 15:14 | Seoul Economic Daily | Prosecution Service to Refer Roh Tae-woo Slush Fund Case to New Investigation Agency | google:Seoul Economic Daily#edcbf6b0 | aen1,aen2
-2026-12-22 15:13 | Korea JoongAng Daily | One blood draw to check for dozens of cancers: FDA approves first-of-its-kind test | google:Korea JoongAng Daily#47436a09 | aen1
-2026-12-22 15:08 | widedaily.com | [특징주] 삼성에피스홀딩스, 바이오시밀러 사업 부각·공매도 숏커버링 주목에 14%대 급등 | https://www.widedaily.com/news/articleView.html?idxno=306782 | a9,ax3,ax4
-2026-12-22 15:05 | BigGo Finance | US Semiconductor Curbs and Surging Yields Send KOSPI Down 2.21%; Foreigners Sell for 13th Straight Session | google:BigGo Finance#d212e711 | aen3
-2026-12-22 14:56 | Seoul Economic Daily | E-Mart Adds Store Pickup for Lunar New Year Gift Sets | google:Seoul Economic Daily#c17fd7ab | aen1
-2026-12-22 14:32 | 잡포스트 | 삼성에피스홀딩스 40만원 문턱…장중 13.10% 올라 | https://www.job-post.co.kr/news/articleView.html?idxno=247075 | a9,ax3,ax4
-2026-12-22 14:23 | 파이낸셜뉴스 | KOSPI Falls 2% on Weakness in Samsung Electronics and SK hynix, Finally Below 5,200 [fn Afternoon Market] | google:파이낸셜뉴스#0409c163 | aen3
-2026-12-22 13:58 | 뉴스1 | U.S. Chip Curbs Send KOSPI Down More Than 2%, Foreign Investors Sell $696M | google:뉴스1#d668ac1a | aen1
-2026-12-22 13:36 | 핀포인트뉴스 | 바이오 수탁·백신 라인업 재조명…삼성바이오로직스·SK바이오사이언스 호가창 매수 탄력 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=516727 | a7,ax2
-2026-12-22 13:32 | 톱스타뉴스 | 삼성에피스홀딩스 주가 11% 급등…공매도 잔고 157% 증가 속 숏커버링 주목 | https://www.topstarnews.net/news/articleView.html?idxno=16306852 | a9,ax3,ax4
-2026-12-22 13:00 | press9.kr | [제약바이오 10대 뉴스]삼성바이오 M&A부터 국산 비만 신약까지 | https://www.press9.kr/news/articleView.html?idxno=90705 | ax2
-2026-12-22 12:36 | Seoul Economic Daily | Korea Expressway Opens First Chargers for Electric Trucks, Buses | google:Seoul Economic Daily#f6794455 | aen1
-2026-12-22 12:25 | Sabang Merauke NEWS | Siapa Membayar Tagihan Kerusakan Ekologis di Riau? | google:Sabang Merauke NEWS#23eef4c5 | aid8
-2026-12-22 11:56 | PPSS | 삼성물산, 英 SMR(소형모듈원전) 14기 건설사업 참여…2034년 첫 발전 목표 | https://www.ppss.kr/news/articleView.html?idxno=328041 | a1
-2026-12-22 11:32 | International Business Times Australia | KOSPI Slides 1.3% Below 5,220 as US Chip Export Curbs Hit Samsung and SK Hynix and Foreign Investors Sell | google:International Business Times Australia#cf03fb90 | aen3
-2026-12-22 11:12 | 핀포인트뉴스 | 오가노이드 시장 성장 기대…삼성바이오로직스도 '덩실덩실' | https://www.pinpointnews.co.kr/news/articleView.html?idxno=516691 | a7,ax2
-2026-12-22 11:00 | cbci.co.kr | [총수家] 김병주 MBK파트너스 회장 ③ㅣ 공소청 직접 수사 시한 열흘…홈플러스 사태 결론 주목 | https://www.cbci.co.kr/news/articleView.html?idxno=638237 | ax2?
-2026-12-22 10:58 | Seoul Economic Daily | Samsung Unveils Sound Bar With Three-Dimensional Audio From Below | google:Seoul Economic Daily#c22f61ba | aen3
-2026-12-22 10:55 | 파이낸셜뉴스 | U.S. Tightening of Semiconductor Export Controls on China Sends Samsung Electronics and SK hynix Shares Tumbling... KOSPI Falls Below 5,200 Intraday [fn Morning Market Update] | google:파이낸셜뉴스#a9dea088 | aen1,aen3
-2026-12-22 10:40 | press9.kr | 삼성바이오로직스, 폴리펩타이드 인수 EU 심사 돌입 | https://www.press9.kr/news/articleView.html?idxno=90726 | a7,ax2
-2026-12-22 10:32 | Seoul Economic Daily | Labor Ministry, Police Raid DL E&C Over Worker's Fatal Fall | google:Seoul Economic Daily#e1534e17 | aen13
-2026-12-22 10:27 | Seoul Economic Daily | Chip Equipment Stocks Slide Harder Than Samsung, SK hynix on Export Curbs | google:Seoul Economic Daily#cdd8816c | aen1
-2026-12-22 10:20 | Seoul Economic Daily | Samsung to Take HBM Crown Next Year With 40% Share, Topping SK hynix | google:Seoul Economic Daily#fdab4d1d | aen3
-2026-12-22 10:20 | Seoul Economic Daily | Samsung's Roh: Agentic AI Coming to TVs, Appliances, Phones | google:Seoul Economic Daily#32d5468c | aen1,aen3
-2026-12-22 10:18 | Seoul Economic Daily | GTX Samsung Station Columns to Be Reinforced, Not Demolished | google:Seoul Economic Daily#bb895a44 | aen3
-2026-12-22 09:56 | 시사CAST | 한화포레나, 주요 아파트 브랜드 조사 연달아 상위권…도시정비사업 역대 최대 수주 | http://www.sisacast.kr/news/articleView.html?idxno=103480 | a1,a3
-2026-12-22 09:56 | weekly.hankooki.com | [오늘 상장했어요] 메모리 제조사만 담은 ETF·0.0055% 나스닥100 등 8종 데뷔 | https://weekly.hankooki.com/news/articleView.html?idxno=7200005 | ax2?
-2026-12-22 09:36 | BigGo Finance | KOSPI Barely Holds 5,200 as US Chip Curbs, 10-Year Treasury Yield Breach of 5% Weigh; Foreigners Sell for 12th Straight Session | google:BigGo Finance#4bc837f6 | aen3
-2026-12-22 09:20 | Seoul Economic Daily | Samsung Asset Lists KOSDAQ 150 Covered Call Active ETF With Mid-Month Payouts | google:Seoul Economic Daily#9d18c4ca | aen3
-2026-12-22 09:20 | Seoul Economic Daily | KOSPI Opens Lower as U.S. Chip Curbs Chill Wall Street Rally | google:Seoul Economic Daily#21d21670 | aen1,aen3
-2026-12-22 09:13 | Chosunbiz | HDC wins 11 redevelopment projects, bringing orders to 6.72 trillion won | google:Chosunbiz#6fb62f5f | aen1
-2026-12-22 09:02 | thebigdata.co.kr | 삼성물산, 3년간 도시정비 수주 증가율 '퀀텀점프'...1위 현대건설 맹추격 | https://www.thebigdata.co.kr/view.php?ud=202612211624406990a47484cf8_23 | a1
-2026-12-22 08:55 | Seoul Economic Daily | Hankook & Company Group Fully Renovates Academy House in Geumsan | google:Seoul Economic Daily#1d8ef981 | aen1
-2026-12-22 06:30 | Seoul Economic Daily | Democratic Party Faction Feud Reignites Over Choi Min-hee Penalty | google:Seoul Economic Daily#c7115333 | aen2
-2026-12-22 06:03 | Borneo Bulletin | Seoul shares end nearly 3pc higher on eased AI woes | google:Borneo Bulletin#2d520dc7 | aen3
-2026-12-22 01:26 | Projects Today | Rel Infra led conglomerate emerges frontrunner for Worli-Haji Ali Sea Link | google:Projects Today#ee80428c | aen1
+2026-12-24 07:02 | 천지일보 | [천지일보 이슈종합] 헌재 첫 재판소원 인용·2차 지방이전 반발·고법판사 잇단 사표·출생아 7년 만에 최다·클린트 이스트우드 별세 | https://www.newscj.com/news/articleView.html?idxno=3460142 | a1
+2026-12-24 07:02 | 한국금융신문 | Samsung Bioepis Turns Biosimilar Savings Into Cancer Drug Push | https://www.fntimes.com/html/view.php?ud=20261223155519432141825007d_18 | a11,aen3,aen4,aen5
+2026-12-24 06:06 | it.chosun.com | 美 먼저 출시하고 유럽은 늦췄다?… 삼성바이오에피스, 伊서 반독점 제재 | https://it.chosun.com/news/articleView.html?idxno=3000000004074 | a10,ax2,ax5
+2026-12-24 06:00 | Chosunbiz | South Korea unveils railway safety plan to reduce accidents | google:Chosunbiz#668629d7 | aen13
+2026-12-24 04:52 | The News International | Senate investigator warns Meta, Google, OpenAI, and SpaceX not to retaliate against whistleblowers | google:The News International#794bb6b6 | aen4
+2026-12-24 04:00 | 더파마뉴스 | Korean drugmaker Samsung Bioepis files international patent for obesity gene therapy | google:더파마뉴스#e85fa9fe | aen4
+2026-12-24 04:00 | 더파마뉴스 | Italy fines Samsung Bioepis and three others in Lucentis case | google:더파마뉴스#8bdb4adb | aen4
+2026-12-24 04:00 | 더파마뉴스 | Top three Korean biotechs account for over 80% of 2025 licensing deals | google:더파마뉴스#fc7e4da9 | aen4
+2026-12-24 04:00 | 더파마뉴스 | Korean drugmaker Hanmi wins approval for 160-mg prostate cancer tablet | google:더파마뉴스#c88689a0 | aen4
+2026-12-24 03:57 | SBSBiz | "이탈리아, 삼성바이오에피스 등 4개사에 과징금 1.4억원" | https://biz.sbs.co.kr/article_hub/20000354748?division=NAVER | a10,ax2,ax3?,ax5
+2026-12-24 03:16 | 글로벌이코노믹 | EU 11월 의약품 허가 공표… 셀트리온·삼성바이오에피스 3건 반영 | https://www.g-enews.com/view.php?ud=202612231815047729fbbec65dfb_1 | a10,ax2,ax5
+2026-12-24 02:06 | FirstWord Pharma | Italian authorities find Roche, Novartis, Biogen, Samsung guilty of Lucentis pay-for-delay scheme | google:FirstWord Pharma#34522281 | aen4
+2026-12-24 01:54 | The News International | Smart glasses face rising privacy concerns around the world: Explained | google:The News International#ac28e5ad | aen4
+2026-12-24 01:26 | 국민일보 | Three Samsung Siblings' Shares Worth KRW 65 Trillion; Lee Jae-yong Tops List at KRW 39 Trillion | google:국민일보#d52579f3 | aen1
+2026-12-24 01:24 | MLQ.ai | Italy finds Novartis, Genentech, Biogen, Samsung ran pay-for-delay deal | google:MLQ.ai#2139a9da | aen4
+2026-12-24 00:45 | Fierce Pharma | Italian antitrust regulator finds Genentech, Novartis and 2 other pharmas guilty of pay-for-delay scheme | google:Fierce Pharma#5ea9457d | aen4
+2026-12-24 00:37 | Reuters | Italy antitrust finds Samsung Bioepis, Biogen, Genentech, Novartis breached EU competition rules | google:Reuters#b43d77bf | aen4
+2026-12-24 00:26 | cbci.co.kr | 코스피 0.97% 상승 5,223…삼성물산 2.4% 상승·심텍 3.1% 하락 | https://www.cbci.co.kr/news/articleView.html?idxno=638809 | a1
+2026-12-24 00:05 | Billionaires.Africa | South Korean billionaire Jay Y. Lee's stock wealth jumps 60% to $27 billion | google:Billionaires.Africa#a017e010 | aen1
+2026-12-23 23:50 | The News International | Italy antitrust rules Samsung Bioepis, Genentech, Biogen, and Novartis breached EU law | google:The News International#dab32922 | aen4
+2026-12-23 23:12 | Seoul Economic Daily | Eight Minors Hold Over 10 Billion Won in Korean Stocks | google:Seoul Economic Daily#b630c104 | aen1
+2026-12-23 23:10 | UA.NEWS | Italy fines four pharmaceutical companies €100,000 — Der Spiegel | google:UA.NEWS#312ea7a9 | aen4
+2026-12-23 22:55 | BigGo Finance | Italy Fines Samsung Bioepis, Biogen, Genentech and Novartis €100,000 Over Byooviz Launch Delay | google:BigGo Finance#9db34263 | aen4
+2026-12-23 22:39 | 머니투데이 | 삼성바이오에피스, 伊 담합 과징금 처분…"출시 지연 없었다" 반박 | https://www.mt.co.kr/world/2026/12/23/2026122322360275530 | a10,ax2,ax5
+2026-12-23 22:30 | 포쓰저널 | 삼성바이오에피스, 이탈리아서 경쟁법 위반 과징금 | http://www.4th.kr/news/articleView.html?idxno=2124825 | a10,ax2,ax5
+2026-12-23 22:29 | 조선비즈 | “유럽 출시 늦췄다” 이탈리아 경쟁당국, 삼성바이오에피스 등에 과징금 | https://biz.chosun.com/international/international_general/2026/12/23/ZNUZ54HSQ5DEDHGNXKB45YYRJE/?utm_source=naver&utm_medium=original&utm_campaign=biz | a10,ax2,ax5
+2026-12-23 22:29 | Chosunbiz | Italy fines Samsung Bioepis and 3 others over biosimilar launch delay | google:Chosunbiz#826b08ab | aen4
+2026-12-23 22:29 | MLex | Byooviz ruling in Italy highlights how pay-for-delay deals need not involve cash | google:MLex#15849e96 | aen4
+2026-12-23 22:27 | 뉴스웍스 | Samsung Fashion Institute: "Fashion market to grow in the 2% range next year…Focus on flagship products and profitability | google:뉴스웍스#0b6638f8 | aen1
+2026-12-23 22:20 | 글로벌이코노믹 | 伊 경쟁당국, 삼성바이오에피스에 과징금…안과용 바이오시밀러 출시 지연 제재 | https://www.g-enews.com/view.php?ud=202612232101271250fda4f5ab74_1 | a10,ax2,ax5
+2026-12-23 22:16 | 천지일보 | 삼성물산, 바인드에 토스페이 탑재… 공과금·매장 결제 지원 | https://www.newscj.com/news/articleView.html?idxno=3460131 | a1
+2026-12-23 22:06 | webeconomy.co.kr | 삼성물산, 토스페이먼츠와 스마트빌딩·핀테크 융합 서비스 개발 | https://www.webeconomy.co.kr/news/articleView.html?idxno=2428843 | a1
+2026-12-23 21:56 | 포쓰저널 | 삼성증권, 삼성물산·제일모직 합병 위해 고객정보 무단 활용 | http://www.4th.kr/news/articleView.html?idxno=2124822 | a1
+2026-12-23 21:53 | ETPharma | MNCs may soften patent term extension demand if applications are cleared in six months | google:ETPharma#cf58465f | aen4
+2026-12-23 21:30 | econonews.co.kr | 코스피, 1% 상승에 5200선 회복...삼성바이오로직스, 삼성물산 등 상승 | http://www.econonews.co.kr/news/articleView.html?idxno=449117 | a1,a7,ax2
+2026-12-23 20:56 | 조선일보 | Public Can Earn Up to 500,000 Won for Reporting Safety Violations | google:조선일보#39f38127 | aen13
+2026-12-23 19:34 | biztribune.co.kr | 삼성물산, 스마트빌딩 플랫폼 ‘바인드’에 결제 기능 도입… 공간·핀테크 융합 | http://www.biztribune.co.kr/news/articleView.html?idxno=365033 | a1
+2026-12-23 19:30 | 뉴스투데이 | 삼성물산·토스페이먼츠, 스마트빌딩 결제 서비스 도입 | https://www.news2day.co.kr/article/20261223500334 | a1
+2026-12-23 18:40 | 메디컬투데이 | 삼성바이오에피스·바이오젠·노바티스 등 4개사, 유럽 경쟁법 위반 | https://www.mdtoday.co.kr/news/articleView.html?idxno=633460 | a10,ax2,ax5
+2026-12-23 18:24 | 아주경제 | 삼성에피스홀딩스, 에피스넥스랩 신임 대표에 김용국 부사장 선임 | https://www.ajunews.com/view/20261223180318645 | a9,ax3,ax4
+2026-12-23 18:09 | Seoul Economic Daily | Big Tech Locks In Memory Supply a Decade Out | google:Seoul Economic Daily#101d7b34 | aen3
+2026-12-23 18:09 | Seoul Economic Daily | Samsung's QD-OLED TVs Get Smarter and Brighter | google:Seoul Economic Daily#16392653 | aen3
+2026-12-23 18:02 | sports.hankooki.com | [건설소식] IPARK현대산업개발·삼성물산 건설부문·호반그룹·중흥건설그룹·GS건설 | https://sports.hankooki.com/news/articleView.html?idxno=6945803 | a1,a3
+2026-12-23 17:58 | Seoul Economic Daily | Seoul Villa Rebuild Promises Payouts of Up to 800 Million Won | google:Seoul Economic Daily#c5234e29 | aen1
+2026-12-23 17:54 | 서울경제TV | 美·유럽 임상 문턱 낮아지자…삼성에피스 '직판' 승부 | https://www.sentv.co.kr/article/view/sentv202612230085 | ax3
+2026-12-23 17:48 | SRN News | NBA roundup: Pistons’ season-high 20 treys spark win over Thunder | google:SRN News#e47f450c | aen4
+2026-12-23 17:34 | 매일경제 | Samsung Electronics VP Kim Yong-guk Named Epis Nex Lab CEO | google:매일경제#290260db | aen4,aen5
+2026-12-23 17:34 | 매일경제 | South Korea's Engineering Academy Names Kim Dong-myung, Lee Jong-ho Among 48 New Full Members | google:매일경제#dac9a71d | aen4
+2026-12-23 17:33 | 아이뉴스24 | 삼성물산, 토스페이먼츠와 맞손…스마트빌딩에 결제 기능 도입 | http://www.inews24.com/view/9991533 | a1
+2026-12-23 17:31 | 한국경제 | 삼성물산·토스페이먼츠 협업…빌딩플랫폼 '바인드'에 결제기능 | https://www.hankyung.com/article/2026122387321 | a1
+2026-12-23 17:31 | MLex | Samsung, Genentech, others sanctioned in Italy over pay-for-delay deal | google:MLex#f71f02e2 | aen4
+2026-12-23 17:22 | 대한경제 | [2026 건설준법대상] 하자 판정 뒤집은 기술 분석… 배상액 70% 감축 | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211405444230201 | a1?,a3?
+2026-12-23 17:19 | NewsBreak: Local News & Alerts | US FCC clears sale of Telecom Italia's subsea unit | google:NewsBreak: Local News & Alerts#469b2a38 | aen4
+2026-12-23 17:10 | 신아일보 | 출입·예약 넘어 결제까지…삼성물산 '바인드' 서비스 확대 | https://www.shinailbo.co.kr/news/articleView.html?idxno=5098449 | a1
+2026-12-23 17:09 | Seoul Economic Daily | Samsung, SK hynix Extend Memory Supply Deals to Seven Years | google:Seoul Economic Daily#5d742548 | aen3
+2026-12-23 17:08 | 뉴스1 | Foreign Selling Pauses, Gains Spread Beyond Semiconductors as KOSPI Tests Year-End Rebound | google:뉴스1#0634bcd0 | aen3
+2026-12-23 17:08 | 국민일보 | Samsung Siblings' Stock Wealth Nears KRW 65 Trillion, a Third of Top 100 Shareholders' Holdings | google:국민일보#81048da1 | aen1
+2026-12-23 17:00 | 머니투데이 | Foreign investors return to KOSPI after 14 sessions as market eyes US PCE data | google:머니투데이#0ee2f9ac | aen1,aen3
+2026-12-23 16:39 | 뉴스웍스 | KOSPI recovers 5,200 level on institutional buying…KOSDAQ is slightly down | google:뉴스웍스#c094f87f | aen1,aen3
+2026-12-23 16:38 | bizwork.co.kr | 삼성물산, 스마트빌딩 '바인드'에 토스 결제 연동…구독료·공과금 결제 지원 | https://www.bizwork.co.kr/news/articleView.html?idxno=422086 | a1
+2026-12-23 16:32 | Seoul Economic Daily | KOSPI Defends 5,200 as Fund, Institutions Spur Sector Rotation | google:Seoul Economic Daily#64980a81 | aen3
+2026-12-23 16:28 | 뉴스클레임 | [HD현대로보틱스 리스크] 개인정보 유출에 상장 제동… 계약·노무 분쟁까지 | https://www.newsclaim.co.kr/news/articleView.html?idxno=3088192 | a1
+2026-12-23 16:17 | 뉴스1 | Samsung Electronics and SK hynix Lose Steam; Nuclear and Rare Earths Lift KOSPI 0.97% | google:뉴스1#a21fa7b9 | aen1,aen3
+2026-12-23 16:17 | Indovizka.com | Satgas PKH Serahkan Rp23,97 Triliun ke Negara, Lahan Eks RAPP di Riau Dialihkan ke PT GAN, 450 KK TNTN Direlokasi | google:Indovizka.com#a8b4d643 | aid8
+2026-12-23 16:17 | 머니투데이 | Foreign investors turn net buyers for first time in 14 sessions, lifting KOSPI above 5,220 | google:머니투데이#f2359bce | aen1,aen3
+2026-12-23 16:17 | 아시아경제 | KOSPI Closes Higher Above 5,220 on Institutional Buying | google:아시아경제#a7e24818 | aen3
+2026-12-23 16:12 | 파이낸셜뉴스 | KOSPI Reclaims 5,200 Mark as Nuclear and Defense Shares Rally Despite Semiconductor Stocks Stalling [Financial News Closing Market Review] | google:파이낸셜뉴스#42375c95 | aen3
+2026-12-23 16:02 | goodkyung.com | 황준호 삼성바이오 상무 "글로벌 생산 역량, 내년 CDMO 경쟁력 좌우" | https://www.goodkyung.com/news/articleView.html?idxno=294793 | ax2
+2026-12-23 16:00 | thevaluenews.co.kr | [건설 레이더] 삼성물산·금호건설·중흥건설, 상생 행보 확대… 결제 협업·겨울물품 기부·협력사 시상 | http://www.thevaluenews.co.kr/news/view.php?idx=204729 | a1
+2026-12-23 15:55 | 매일경제 | Institutions Net Buy 1 Trillion Won, KOSPI Reclaims 5,200... KOSDAQ Tumbles | google:매일경제#44fdd6a7 | aen1,aen3
+2026-12-23 15:54 | 매일일보 | 삼성바이오로직스, 유럽 제약사 CMO 계약 282억원 증액… 총 4289억원 | https://www.m-i.kr/news/articleView.html?idxno=2034609 | a7,ax2
+2026-12-23 15:50 | thebigdata.co.kr | 삼성물산 스마트빌딩 플랫폼 '바인드', 토스페이먼츠와 공간-핀테크 서비스...11월 'AI' 관심도↑ | https://www.thebigdata.co.kr/view.php?ud=202612231342176666d0a8833aad_23 | a1
+2026-12-23 15:44 | niceeconomy.co.kr | [건설 브리핑] IPARK현대산업개발·삼성물산·GS건설·금호건설 | https://www.niceeconomy.co.kr/news/articleView.html?idxno=92467 | a1
+2026-12-23 15:44 | thepowernews.co.kr | 삼성물산, 스마트빌딩에 핀테크 접목…공간 플랫폼 사업 확대 | https://www.thepowernews.co.kr/view.php?ud=202612231543299356de3f0aa1be_7 | a1
+2026-12-23 15:37 | Korea JoongAng Daily | Samsung siblings dominate Korea’s stock wealth rankings amid AI boom | google:Korea JoongAng Daily#a2ab839b | aen1
+2026-12-23 15:30 | lcnews.co.kr | 삼성물산·GS건설, 공간-핀테크 융합과 20년 사회공헌 가치 확장 | https://www.lcnews.co.kr/news/articleView.html?idxno=213557 | a1
+2026-12-23 15:26 | 토요경제 | 삼성물산 패션부문, 매출 12% 늘 때 영업익 67% 증가…저성장 시대 수익성이 답 | https://sateconomy.co.kr/news/view/1065591991132398 | a1,a5
+2026-12-23 15:20 | Business Recorder | South Korea shares rise after Trump expresses scepticism of bill to curb chip exports | google:Business Recorder#55e670b0 | aen3
+2026-12-23 15:20 | 더퍼스트미디어 | 삼성웰스토리, 식자재 공급 넘어 판로 개척까지…외식 고객사 성장 돕는다 | http://www.thefirstmedia.net/news/articleView.html?idxno=217200 | a12,ax6
+2026-12-23 15:16 | 아이뉴스24 | 매장 밖으로 나온 '플롭' 피자…삼성웰스토리가 컬리 입점 도왔다 | http://www.inews24.com/view/9991420 | a12,ax6
+2026-12-23 15:12 | 노컷뉴스 | 출입부터 공과금 납부까지…삼성물산 '바인드'에 토스페이 도입 | https://www.nocutnews.co.kr/news/6626241?utm_source=naver&utm_medium=article&utm_campaign=20261223151103 | a1
+2026-12-23 15:03 | Seoul Economic Daily | Interior Minister Han Recuses Himself From Case Involving His Own Complaint | google:Seoul Economic Daily#13ec1fc1 | aen2
+2026-12-23 15:03 | catchnews.kr | “스마트빌딩 앱서 전기·수도요금도 결제” 삼성물산, 토스페이먼츠와 ‘맞손’ | https://www.catchnews.kr/news/articleView.html?idxno=131945 | a1
+2026-12-23 14:58 | TradingView | Samsung Epis Holdings Co., Ltd. Market Cap – KRX:0126Z0 | google:TradingView#439f00dc | aen5
+2026-12-23 14:55 | SBS | Lee Jae-yong Ranks No. 1 in Stock Wealth at KRW 39 Trillion This Year; Bang Si-hyuk's Holdings Halved | google:news.sbs.co.kr#14cf50b3 | aen1
+2026-12-23 14:54 | polinews.co.kr | 삼성바이오로직스, CDMO 특별법 시행···글로벌 생산 경쟁력 뒷받침할까 | https://www.polinews.co.kr/news/articleView.html?idxno=751520 | a7,ax2
+2026-12-23 14:52 | 그린포스트 | 삼성물산 '바인드'에 토스 결제 탑재···출입 앱으로 공과금 납부까지 | https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308452 | a1
+2026-12-23 14:52 | 잡포스트 | 삼성바이오로직스 144만7000원, 위탁생산 계약 4289억원으로 확대 | https://www.job-post.co.kr/news/articleView.html?idxno=247454 | a7,ax2
+2026-12-23 14:51 | 조선일보 | National Academy of Engineering of Korea Selects New Regular Members | google:조선일보#19679ecb | aen4
+2026-12-23 14:50 | econonews.co.kr | 삼성물산, 2027년 패션시장 2%대 성장 전망…대표 상품 육성·충성 고객 확보·재고 관리 중요성 확대 | http://www.econonews.co.kr/news/articleView.html?idxno=449109 | a1
+2026-12-23 14:48 | insight.co.kr | 출입부터 결제까지 앱 하나로... 삼성물산, 토스페이먼츠와 만드는 스마트 오피스 | https://www.insight.co.kr/news/587249 | a1
+2026-12-23 14:48 | Chosunbiz | Korea proposes rewards for reporting workplace safety violations | google:Chosunbiz#fb970e19 | aen13
+2026-12-23 14:41 | Haluan Riau | Satgas PKH Serahkan Rp23,97 Triliun ke Negara, Lahan Eks RAPP Dikelola PT GAN, 450 KK di TNTN direlokasi - Haluan Riau | google:Haluan Riau#6420b4ae | aid6,aid8
+2026-12-23 14:34 | thepowernews.co.kr | 삼성웰스토리, 플롭 냉동피자 컬리 입점 지원...한 달간 1만 개 판매 | https://www.thepowernews.co.kr/view.php?ud=202612231304279621204ead0791_7 | a12,ax6
+2026-12-23 14:21 | Chosunbiz | KOSPI rises over 1% as chip stocks rebound despite US sell-off | google:Chosunbiz#cc642b30 | aen3
+2026-12-23 14:16 | s-journal.co.kr | 삼성물산, 스마트빌딩 플랫폼 바인드에 결제기능 도입… 토스페이먼츠와 협업 | https://www.s-journal.co.kr/news/articleView.html?idxno=46700 | a1
+2026-12-23 14:09 | 내외경제TV | Busan’s Jiwon supplies recycled aggregate — NBNTV Global | google:내외경제TV#42daf9e8 | aen13
+2026-12-23 14:08 | moneystorm.kr | 삼성물산, 토스페이먼츠와 스마트빌딩 플랫폼 ‘바인드’에 결제 기능 도입 | https://www.moneystorm.kr/news/articleView.html?idxno=9949 | a1
+2026-12-23 14:08 | 핀포인트뉴스 | 빌딩 제어 센서 깔린 판에 올라탄 시선…삼성물산·HS효성 수급 쏠림 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=517225 | a1
+2026-12-23 14:04 | 1conomynews.co.kr | 삼성물산, 스마트빌딩에 결제 기능 도입…토스페이먼츠와 협력 | https://www.1conomynews.co.kr/news/articleView.html?idxno=52285 | a1
+2026-12-23 14:03 | 뉴스웍스 | [Real Estate Outing] LH 'Promise to Purchase Unsold Private Land in the Metropolitan Area' · Samsung C&T 'Introduces Toss Payment for Bind' · IPARK Hyundai Development 'Concert by Disabled Artists' · Sampyo Cement 'Regional Coexistence Dining Day' | google:뉴스웍스#12325f27 | aen1
+2026-12-23 14:03 | Chosunbiz | Samsung Epis Holdings names Kim Yong-kook as EPIS NexLab CEO | google:Chosunbiz#6badd0a5 | aen4,aen5
+2026-12-23 14:02 | Chosunbiz | Korea's engineering academy elects 151 new members | google:Chosunbiz#35f49728 | aen4
+2026-12-23 13:58 | Chosunbiz | Samsung C&T to add Toss payment features to smart building platform Bind | google:Chosunbiz#5d908101 | aen1,aen3
+2026-12-23 13:49 | 뉴스1 | KOSPI Gives Back Gains Around 5,200 as Foreign Investors Resume Selling Amid U.S.-China Tensions | google:뉴스1#a1402d2e | aen1,aen3
+2026-12-23 13:44 | cnbizm.com | 삼성물산 건설부문, 스마트빌딩 플랫폼에 결제 기능 도입 | https://www.cnbizm.com/news/articleView.html?idxno=325814 | a1,a3
+2026-12-23 13:38 | newstomato.com | 삼성물산, 토스와 손잡고 스마트빌딩에 '결제 기능' 도입 | http://www.newstomato.com/ReadNews.aspx?no=1325185&inflow=N | a1
+2026-12-23 13:36 | 아시아투데이 | '단골'이 버팀목 된 삼성바이오… 신규 대형 수주는 숙제 | https://www.asiatoday.co.kr/kn/view.php?key=20261223010009657 | ax2
+2026-12-23 13:35 | The Economic Times | South Korean shares rise as Trump signals scepticism over US chip export bill | google:The Economic Times#c217bea5 | aen3
+2026-12-23 13:33 | Seoul Economic Daily | Korea to Pay 5 Million Won for Reporting Hidden Industrial Accidents | google:Seoul Economic Daily#d3fe3178 | aen13
+2026-12-23 13:28 | American Nuclear Society -- ANS | Polish company SGE hopes to deploy 14 BWRX-300 reactors in U.K. | google:American Nuclear Society -- ANS#1a6b2d20 | aen1
+2026-12-23 13:25 | 재경일보 | Stock Wealth of the Top 100 Billionaires: Who Are the Top 10? | google:재경일보#42782d13 | aen1,aen2
+2026-12-23 13:22 | SR타임스 | 삼성패션연구소 "내년 패션 시장 2%대 성장…브랜드 차별화 중요" | http://www.srtimes.kr/news/articleView.html?idxno=221161 | a1,a5
+2026-12-23 13:12 | Seoul Economic Daily | Samsung Bonus Gap Widens 8-Fold: Memory 100%, Home Appliances 12.5% | google:Seoul Economic Daily#810dd8a0 | aen3
+2026-12-23 13:09 | 더파마뉴스 | Korean drugmaker Kukje Pharma halts eye-drop production for 49 days | google:더파마뉴스#0d6d4a96 | aen3
+2026-12-23 13:09 | 더파마뉴스 | Korean biotech LigaChem seeks U.S. trial for BCMA ADC LCB43 | google:더파마뉴스#66aa891e | aen3
+2026-12-23 13:09 | 더파마뉴스 | Samsung Biologics raises European drugmaker manufacturing deal by 28.2 billion won | google:더파마뉴스#0df5ca1a | aen3
+2026-12-23 13:09 | 더파마뉴스 | Korean GC Group unit faces labor ministry probe over parental leave | google:더파마뉴스#c7050c2c | aen3
+2026-12-23 13:09 | 더파마뉴스 | Korea’s National Growth Fund commits 1 trillion won to biotech, including 500 billion | google:더파마뉴스#db61f22e | aen3
+2026-12-23 13:06 | 팝콘뉴스 | 삼성물산-토스페이먼츠 MOU...'바인드'에 결제기능 도입한다 | http://www.popcornnews.net/news/articleView.html?idxno=145295 | a1
+2026-12-23 13:06 | 로이슈 | 삼성웰스토리, 외식 고객사 플롭 냉동피자 상품화·온라인 유통 지원 | https://www.lawissue.co.kr/view.php?ud=202612231304279621204ead0791_12 | a12,ax6
+2026-12-23 12:05 | klikmx.com | 319 Ribu Hektare Eks PT RAPP Kembali ke Negara, Rp23,97 Triliun Disetor ke Kas Negara | google:klikmx.com#a7a2f219 | aid8
+2026-12-23 11:53 | The Korea Herald | Samsung chief retains spot atop Korea's richest stockholders | google:The Korea Herald#ce15838d | aen1
+2026-12-23 11:44 | 시사오늘 | 삼성물산, 스마트빌딩 '바인드'에 결제 기능 도입 [건설·분양오늘] | https://www.sisaon.co.kr/news/articleView.html?idxno=207219 | a1
+2026-12-23 11:44 | 한국금융신문 | 美 규제 완화 등에 업은 삼성바이오에피스, ADC 신약 ‘속도’ | https://www.fntimes.com/html/view.php?ud=2026122311104433597fd637f543_18 | a10,ax2,ax5
+2026-12-23 11:38 | goodkyung.com | [굿모닝! 23일 건설업계 소식] 삼성물산·GS건설·IPARK현대산업개발·한화 건설부문·호반그룹·중흥그룹·LH | https://www.goodkyung.com/news/articleView.html?idxno=294776 | a1
+2026-12-23 11:32 | businessplus.kr | 삼성물산 '바인드', 토스페이먼츠와 손잡고 빌딩 결제 기능 도입 | https://www.businessplus.kr/news/articleView.html?idxno=121963 | a1
+2026-12-23 11:25 | 조선일보 | Top 100 Stock Billionaires Gain 18 Trillion Won in a Year | google:조선일보#86f7e6c6 | aen1
+2026-12-23 11:21 | 매일경제 | Korea’s 100 richest stockholders see wealth rise to $149bn | google:매일경제#16e89a23 | aen1
+2026-12-23 11:18 | 매일경제 | Korea ramps up investment in chips, robotics, AI data centers | google:매일경제#d07b95b6 | aen13
+2026-12-23 11:18 | 뉴시스 | 삼성물산, 스마트빌딩에 간편결제 도입…토스와 서비스 확장 | https://www.newsis.com/view/NISX20261223_0003920704 | a1
+2026-12-23 11:16 | iminju.net | [민주 부동산] 호반그룹·삼성물산·IPARK현대산업개발 | http://www.iminju.net/news/articleView.html?idxno=174575 | a1
+2026-12-23 11:16 | 헤럴드경제 | 삼성물산, 토스페이먼츠 손 잡았다…스마트빌딩에 결제기능 융합 | https://biz.heraldcorp.com/article/10978318?ref=naver | a1
+2026-12-23 11:16 | 이투데이 | 서울시, 건설현장 동영상 기록관리 우수사례 12곳 선정⋯내년 AI 기술 도입 | https://www.etoday.co.kr/news/view/2664232 | a1,a3
+2026-12-23 11:16 | MTN | 삼성물산, ‘1.7조’ 오금현대에 입찰제안서 제출…내년 첫 수주 눈앞 | https://news.mtn.co.kr/article/2026122311122341347 | a1
+2026-12-23 11:14 | 이코노미사이언스 | 삼성물산·토스페이먼츠, 출입부터 결제까지 앱 하나로…스마트빌딩의 진화 | https://www.e-science.co.kr/news/articleView.html?idxno=142959 | a1
+2026-12-23 11:14 | 머니투데이 | 사무실 출입부터 결제까지 앱 하나로…삼성물산, 토스페이먼츠와 맞손 | https://www.mt.co.kr/estate/2026/12/23/2026122309423953470 | a1
+2026-12-23 11:13 | Seoul Economic Daily | Jay Y. Lee's Stock Wealth Tops 39 Trillion Won, Far Ahead of Rivals | google:Seoul Economic Daily#0058244e | aen1
+2026-12-23 11:13 | 디지털타임스 | 삼성물산, 토스 손잡고 공간·핀테크 융합서비스 개발 | https://www.dt.co.kr/article/12102115?ref=naver | a1
+2026-12-23 11:13 | 파이낸셜뉴스 | SNS서 핫한 플롭 피자, 냉동 간편식으로...삼성웰스토리, 컬리 입점 지원 | https://www.fnnews.com/news/202612230916273719 | a12,ax6
+2026-12-23 11:12 | housingherald.co.kr | 정비사업 수주 키로 급부상한 이주비…삼성·현대·GS 자금력에 경쟁사들 눈치보기 | https://www.housingherald.co.kr/news/articleView.html?idxno=63813 | a1
+2026-12-23 11:04 | 뉴스웍스 | Samsung Biologics increases contract manufacturing agreement with European pharmaceutical company by 28.2 billion won | google:뉴스웍스#764f76d1 | aen3
+2026-12-23 11:02 | slist.kr | "내년 패션 키워드 'STRIDE'…장인정신·개성 부상" | https://www.slist.kr/news/articleView.html?idxno=791936 | a1,a5
+2026-12-23 10:56 | 뉴스웍스 | 삼성바이오로직스, 유럽 제약사 위탁생산 계약 282억원 증액 | https://www.newsworks.co.kr/news/articleView.html?idxno=907793 | a7,ax2
+2026-12-23 10:54 | 한스경제 | 삼성물산, 스마트빌딩 플랫폼 '바인드'에 결제 기능 탑재 | http://www.hansbiz.co.kr/news/articleView.html?idxno=897562 | a1
+2026-12-23 10:50 | newswell.co.kr | "출입부터 결제까지 앱 하나로"… 삼성물산, '스마트빌딩' 서비스 | http://www.newswell.co.kr/news/articleView.html?idxno=24791 | a1
+2026-12-23 10:48 | newspost.kr | 삼성웰스토리, '플롭' 개발 지원…아워홈, '당면쏙어묵탕' 출시 [유통 PICK] | https://www.newspost.kr/news/articleView.html?idxno=228765 | a12,ax6
+2026-12-23 10:46 | 허프포스트코리아 | 의약품 위탁생산 계약 2796억이 4289억 됐다 : 삼성바이오로직스 유럽 제... | https://www.huffingtonpost.kr/article/263183 | a7,ax2
+2026-12-23 10:46 | 토요경제 | 삼성바이오, 유럽 위탁생산 계약 53% 확대...올들어 3번째 증액 | https://sateconomy.co.kr/news/view/1065574620592627 | ax2
+2026-12-23 10:45 | 매일경제 | 출입부터 공과금 결제까지 한 번에…삼성물산 바인드에 토스페이 도입 | https://www.mk.co.kr/article/12241062 | a1
+2026-12-23 10:44 | 매일경제 | From Building Access to Utility Bill Payments, All in One... Samsung C&T Adds Toss Pay to Bynd | google:매일경제#f2c67f79 | aen1
+2026-12-23 10:44 | 비즈니스포스트 | 삼성물산 토스페이먼츠 협업, 대화형 AI로 빌딩 공과금 결제하고 상점 ... | https://www.businesspost.co.kr/BP?command=article_view&num=455132 | a1
+2026-12-23 10:44 | public25.com | 삼성물산, 토스페이먼츠와 공간·핀테크 융합서비스 개발 '맞손' | https://www.public25.com/news/articleView.html?idxno=60748 | a1
+2026-12-23 10:44 | ezyeconomy.com | 삼성물산, 토스페이먼츠와 스마트빌딩 결제 서비스 구축…'바인드' 적용 | https://www.ezyeconomy.com/news/articleView.html?idxno=243186 | a1
+2026-12-23 10:42 | 매일경제 | “Next Year’s Fashion Market Keyword Is ‘STRIDE (A Bold Leap)’” | google:매일경제#2ed911ae | aen1
+2026-12-23 10:41 | Seoul Economic Daily | Top 100 Stock Holders Gain 18 Trillion Won; Jay Y. Lee Leads With 39 Trillion | google:Seoul Economic Daily#28a3ef11 | aen1
+2026-12-23 10:36 | 베타뉴스 | 삼성물산 ‘바인드’, 토스페이먼츠와 손잡고 공간-핀테크 서비스 개발 | https://www.betanews.net/article/view/beta202612230051 | a1
+2026-12-23 10:34 | 파이낸셜포스트 | [프로필] 김용국 삼성전자 부사장, 삼성 바이오 자회사 에피스넥스랩 지휘봉 | https://www.financialpost.co.kr/news/articleView.html?idxno=308349 | ax2
+2026-12-23 10:32 | CNB뉴스 | 삼성물산, 스마트빌딩 '바인드'에 결제 기능 도입 | https://www.cnbnews.com/news/articleView.html?idxno=1030023 | a1
+2026-12-23 10:30 | 브릿지경제 | 삼성물산, 토스페이먼츠와 맞손…스마트빌딩에 핀테크 접목 | https://www.viva100.com/article/20261223500311 | a1
+2026-12-23 10:26 | 매일경제 | Samsung Electronics Vice President Kim Yong-guk Named CEO of Epis Nex Lab | google:매일경제#21853216 | aen4
+2026-12-23 10:23 | Businesskorea | South Korea’s 100 Richest Shareholders See Stock Holdings Near 200 Trillion Won | google:Businesskorea#ae55dfbb | aen1
+2026-12-23 10:21 | 연합뉴스 | 삼성패션연구소 "내년 패션 화두 STRIDE…장인정신·개성 부상" | https://www.yna.co.kr/view/AKR20261223037500030?input=1195m | a1,a5
+2026-12-23 10:20 | 미디어펜 | 삼성물산, 토스페이먼츠와 맞손…'바인드'에 결제 기능 탑재 | https://www.mediapen.com/news/view/1146659 | a1
+2026-12-23 10:20 | 토요경제 | 삼성물산, 빌딩 관리 플랫폼에 토스 결제 탑재 | https://sateconomy.co.kr/news/view/1065574045851418 | a1
+2026-12-23 10:15 | PPSS | 삼성물산, 스마트빌딩 플랫폼 '바인드'에 토스페이 결제 기능 도입 | https://www.ppss.kr/news/articleView.html?idxno=328191 | a1
+2026-12-23 10:12 | 핀포인트뉴스 | 유전·LNG 쟁탈전 불붙자 호가창 직행…포스코인터내셔널·삼성물산 상단 돌파 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=517098 | a1
+2026-12-23 10:12 | 아시아경제 | 삼성물산, 토스페이먼츠와 업무협약…'바인드'에 결제 기능 도입 | https://view.asiae.co.kr/article/2026122309512923130 | a1
+2026-12-23 10:10 | 파이낸셜뉴스 | Samsung C&T, Toss Payments Develop Bind's Smart Building Fintech Services | google:파이낸셜뉴스#c14d67e4 | aen1
+2026-12-23 10:10 | 이코노믹리뷰 | 삼성물산 패션의 2027년 전망 "수익성장·휴먼터치·목적소비 뚜렷" | https://www.econovill.com/news/articleView.html?idxno=762006 | a1
+2026-12-23 10:10 | weeklytoday.com | [건설업계 동향] 삼성물산ㆍIPARK현대산업개발ㆍ중흥건설그룹 (12.23) | http://www.weeklytoday.com/news/articleView.html?idxno=806633 | a1
+2026-12-23 10:10 | delighti.co.kr | 삼성바이오로직스, 유럽 제약사 CMO 계약 4289억원으로 증액 | https://www.delighti.co.kr/news/articleView.html?idxno=127267 | a7,ax2
+2026-12-23 10:08 | tjb.co.kr | 美 칩 수출통제법에 트럼프 선택은…中 "반격" 경고, 글로벌 파장 | https://www.tjb.co.kr/news05/bodo/view/id/107579 | ax2?
+2026-12-23 10:06 | 신아일보 | 삼성물산 패션, 내년 시장 키워드 '선택적 성장·목적 소비' | https://www.shinailbo.co.kr/news/articleView.html?idxno=5098436 | a1
+2026-12-23 09:57 | 아시아경제 | KOSPI Opens Higher... Up 2% on Foreign and Institutional Buying | google:아시아경제#de5e7049 | aen1,aen3
+2026-12-23 09:56 | Seoul Economic Daily | KOSPI Reclaims 5,200 Despite U.S. Export Curbs; Samsung Up 3% | google:Seoul Economic Daily#7f88b673 | aen1,aen3
+2026-12-23 09:55 | BigGo Finance | Samsung Biologics Adds ₩28.2 Billion to European CMO Contract, Extending Week's Total Increase to ₩107.6 Billion | google:BigGo Finance#bb6a3bf8 | aen3
+2026-12-23 09:54 | 글로벌이코노믹 | 출입·결제 한 번에…삼성물산·토스페이먼츠, 스마트빌딩 서비스 협업 | https://www.g-enews.com/view.php?ud=2026122309360647583d402397f_1 | a1
+2026-12-23 09:51 | AD HOC NEWS | Samsung C&T stock wins Singapore power plant contract on Dec. 18 | google:AD HOC NEWS#2f21c8de | aen1,aen3,aen5
+2026-12-23 09:50 | 소셜밸류 | 삼성물산, 토스와 ′스마트빌딩 결제′ 서비스 도입…뉴로메카 판교 사옥 첫 적용 | https://www.socialvalue.kr/news/view/1065573167969531 | a1
+2026-12-23 09:50 | globalepic.co.kr | 삼성물산 스마트빌딩 플랫폼 ‘바인드’, 토스페이먼츠와 손잡고 공간-핀테크 서비스 선보여 | https://www.globalepic.co.kr/view.php?ud=20261223094813334ee4ea3d05_29 | a1
+2026-12-23 09:47 | 파이낸셜뉴스 | fn Morning Market Update: South Korea's KOSPI Jumps 2.44% as Foreigners Return | google:파이낸셜뉴스#ccd6de78 | aen1,aen3
+2026-12-23 09:43 | Seoul Economic Daily | Samsung to Unveil Agentic AI TV That Answers and Acts at CES | google:Seoul Economic Daily#31013db4 | aen1,aen3
+2026-12-23 09:41 | 뉴스1 | Foreign Investors Return After 14 Days as KOSPI Rises More Than 2% Despite U.S. Chip Rout | google:뉴스1#c3a00c0f | aen1,aen3
+2026-12-23 09:40 | digitalchosun.dizzo.com | 삼성바이오로직스, 유럽 제약사 위탁생산 계약액 9개월 새 53.4% 증가 | http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/23/2026122380030.html | a7,ax2
+2026-12-23 09:35 | 매일경제 | KOSPI Reclaims the 5,200 Mark Despite U.S. Stock Declines; Foreign and Institutional Investors Buy in Tandem | google:매일경제#3018f9d3 | aen1,aen3
+2026-12-23 09:34 | Aju Press | Samsung Biologics lifts European manufacturing deal by 7% | google:Aju Press#e20744f8 | aen3
+2026-12-23 09:29 | Warta Suluh | Harga TBS Kelapa Sawit Mitra Swadaya Riau Periode 23 Desember 2026-12 Januari 2027 Naik Rp102,49 per Kg Jadi Rp3.688,92 per Kg | google:Warta Suluh#4ba3d1ac | aid6
+2026-12-23 09:27 | 뉴시스 | 삼성웰스토리, '플롭' 피자 간편식 개발·판로 확대 지원 | https://www.newsis.com/view/NISX20261223_0003920438 | a12,ax6
+2026-12-23 09:26 | 더팩트 | 건설과 핀테크의 만남…삼성물산, 스마트빌딩 서비스 확장 | https://news.tf.co.kr/read/economy/2404567.htm | a1
+2026-12-23 09:25 | 파이낸셜뉴스 | Semiconductor Boom Adds 18 Trillion Won to Fortunes of Top 100 Stockholders... How Much Is No. 1 Lee Jae-yong's Stock Wealth? | google:파이낸셜뉴스#694ee551 | aen1
+2026-12-23 09:24 | Aju Press | KOSPI Rises Despite NVIDIA Credit Rating Downgrade | google:Aju Press#37ec4ed2 | aen1
+2026-12-23 09:23 | bloomingbit | Kospi Gains 1.87% Despite US Chip Selloff as Foreign Investors Buy for First Time in 14 Sessions | google:bloomingbit#29ca3d04 | aen3
+2026-12-23 09:23 | 서울파이낸스 | [건설브리핑] 삼성물산 바인드, 토스페이먼츠와 협업 외 | https://www.seoulfn.com/news/articleView.html?idxno=646565 | a1
+2026-12-23 09:19 | sportsseoul.com | 출입·예약에 공과금 결제까지…삼성물산 ‘바인드’, 토스페이먼츠와 협력 | https://www.sportsseoul.com/news/read/1658272?ref=naver | a1
+2026-12-23 09:18 | inthenews.co.kr | 삼성물산, 토스페이먼츠와 스마트빌딩 ‘바인드’ 결제 서비스 첫 적용 | https://www.inthenews.co.kr/news/article.html?no=96284 | a1
+2026-12-23 09:18 | 이데일리 | 사옥 출입부터 결제까지 앱 하나로…삼성물산, 토스와 맞손 | https://www.edaily.co.kr/News/Read?newsId=02935606645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | a1
+2026-12-23 09:17 | PPSS | 삼성바이오로직스, 유럽 제약사 위탁생산 계약 4천289억원으로 확대 | https://www.ppss.kr/news/articleView.html?idxno=328174 | a7,ax2
+2026-12-23 09:12 | 한스경제 | 삼성바이오로직스, 연말 수주 곳간 더 채웠다…일주일 새 1077억↑ | http://www.hansbiz.co.kr/news/articleView.html?idxno=897489 | a7,ax2
+2026-12-23 09:12 | newsquest.co.kr | 삼성웰스토리, 피자 맛집 ‘플롭’과 손잡았다…냉동피자 만들어 컬리 입점 | https://www.newsquest.co.kr/news/articleView.html?idxno=307632 | a12,ax6
+2026-12-23 09:11 | Chosunbiz | Samsung Biologics expands European drug manufacturing contract by 28.2 billion won | google:Chosunbiz#7d208b65 | aen3
+2026-12-23 09:06 | 파이낸셜포스트 | 삼성물산, 스마트빌딩에 토스페이먼츠 결제 연동 | https://www.financialpost.co.kr/news/articleView.html?idxno=308311 | a1
+2026-12-23 09:06 | issuenbiz.com | 삼성물산 바인드, 토스페이먼츠와 빌딩 결제 서비스 확대 | http://www.issuenbiz.com/news/articleView.html?idxno=82937 | a1
+2026-12-23 09:02 | Seoul Economic Daily | Dividends Turn Samsung, SK hynix Shareholders From Sellers to Holders | google:Seoul Economic Daily#d56f8cad | aen3
+2026-12-23 09:02 | Seoul Economic Daily | KOSPI Opens Up 27.23 Points, or 0.53%, at 5,200.64 | google:Seoul Economic Daily#dd7aafa5 | aen3
+2026-12-23 09:02 | cstimes.com | 삼성물산, '바인드'에 토스 결제 도입…공간·핀테크 결합 | https://www.cstimes.com/news/articleView.html?idxno=733074 | a1
+2026-12-23 09:02 | 대한경제 | 삼성물산 스마트빌딩 플랫폼 ‘바인드’, 토스 결제 품는다 | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612230846256290517 | a1
+2026-12-23 08:56 | 뉴스1 | 삼성웰스토리, 식자재 고객사 '플롭' 피자 간편식 개발·판로 확대 지원 | https://www.news1.kr/industry/distribution/6395933 | a12,ax6
+2026-12-23 08:56 | 뉴시스 | 삼성바이오 "유럽 제약사와 CMO 282억원 증액" | https://www.newsis.com/view/NISX20261223_0003920447 | ax2
+2026-12-23 08:54 | ikld.kr | 삼성물산 스마트빌딩 플랫폼 '바인드', 구독료·공과금 결제서비스 제공 | http://www.ikld.kr/news/articleView.html?idxno=346345 | a1
+2026-12-23 08:54 | 메가경제 | 삼성웰스토리, 피자 브랜드 플롭과 협업 냉동피자 개발 | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570658476181 | a12,ax6
+2026-12-23 08:49 | Seoul Economic Daily | Y-Biologics Targets 2027 Trial Entry for Next-Generation Cancer Immunotherapy | google:Seoul Economic Daily#0347b8f4 | aen3
+2026-12-23 08:39 | 뉴시스 | 삼성물산 "패션시장 키워드 'STRIDE'…저성장 속 선택과 집중" | https://www.newsis.com/view/NISX20261223_0003920314 | a1
+2026-12-23 08:37 | SBSBiz | 외국인 매도에 다시 5200선 붕괴…반등은 '도돌이표' [어제장 오늘장] | https://biz.sbs.co.kr/article_hub/20000354539?division=NAVER | a7?,ax2?
+2026-12-23 08:34 | 핀포인트뉴스 | 삼성물산, 스마트빌딩에 핀테크 결합…바인드 결제 서비스 도입 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=517031 | a1
+2026-12-23 08:24 | 더팩트 | 삼성패션연구소 "2027년 패션시장 2%대 성장…수익성·브랜드 차별화 주목" - 경제 / 기사 | https://news.tf.co.kr/read/economy/2404528.htm | a1,a5
+2026-12-23 08:21 | 데일리안 | 삼성웰스토리, 외식 고객사 판로 확대…플롭 컬리 입점 지원 | https://www.dailian.co.kr/news/view/1730817/?sc=Naver | a12,ax6
+2026-12-23 08:14 | issuenbiz.com | 삼성웰스토리, 줄 서서 먹던 맛집 피자를 우리 집 식탁으로 | http://www.issuenbiz.com/news/articleView.html?idxno=82926 | a12,ax6
+2026-12-23 08:10 | 서울경제TV | 삼성바이오에피스, 비만 유전자치료제 연구…삼중작용 기술 특허 출원 | https://www.sentv.co.kr/article/view/sentv202612230022 | a10,ax2,ax5
+2026-12-23 08:01 | 전자신문 | 피자 맛집을 집으로…삼성웰스토리, '플롭' 냉동피자 상품화 지원 | https://www.etnews.com/20261222000398 | a12,ax6
+2026-12-23 08:00 | 연합뉴스 | 삼성바이오에피스, 삼중타깃 비만 유전자치료 기술 연구 | https://www.yna.co.kr/view/AKR20261222037000017?input=1195m | a10,ax2,ax5
+2026-12-23 07:05 | BigGo Finance | South Korea's Top 100 Stockholders Hold $149.5 Billion; Lee Jae-yong Leads at $29.3 Billion as Samsung Family's Share Rises to 37% | google:BigGo Finance#35d03eb2 | aen1
+2026-12-23 06:55 | BigGo Finance | South Korea's Urban Redevelopment Orders Hit Record 77 Trillion Won; Hyundai E&C Leads for 8th Straight Year, Top 3 Take Half | google:BigGo Finance#63133add | aen1
+2026-12-23 06:43 | 국민일보 | Samsung Electronics Chairman Lee Jae-yong remains South Korea's richest stockholder, with the value of his shares rising by KRW 14 trillion over the past year to KRW 39 trillion | google:국민일보#ea0a658c | aen1
+2026-12-23 02:17 | Yahoo Finance Australia | Samsung Biologics Co.,Ltd. (207940.KS) stock price, news, quote and history | google:Yahoo Finance Australia#b892db3c | aen3
+2026-12-23 01:00 | RiauAktual.com | 450 KK Terdampak Penertiban Tesso Nilo di Pelalawan Dapat Akses Kelola 1.292 Hektare | google:RiauAktual.com#c64e22ca | aid6

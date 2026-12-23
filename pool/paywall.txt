@@ -1,15 +1,14 @@
 # 임팩트온 유료(구독자 전용) 기사 제외 결과 — 수집기가 자동으로 만든다(루틴은 읽지 않고 /check 가 읽는다)
-collected: 2026-12-23 07:30 KST
+collected: 2026-12-24 07:30 KST
 mode: on
 status: ok
-checked: 16 (유료 6 · 무료 10 · 판정불가 0)
-excluded: 6건 (세트별 a 0 · b 6 · c 6 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
-reasons: free 10, paid 6
+checked: 15 (유료 5 · 무료 10 · 판정불가 0)
+excluded: 5건 (세트별 a 0 · b 5 · c 5 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
+reasons: free 10, paid 5
 
 # 제외한 기사(매체 | 제목 | 주소 | 세트)
-임팩트온 | 유럽은 지금 콩 사재기 중…EUDR 시행 앞두고 대두박 500만톤 공급 부족 우려 | https://www.impacton.net/news/articleView.html?idxno=31233 | bc
-임팩트온 | EU, 은행 ESG 보고서 생물다양성·오염 제외…기후 리스크는 소규모 은행까지 | https://www.impacton.net/news/articleView.html?idxno=31226 | bc
-임팩트온 | 네덜란드 대법원 자문단, 셸에 탄소감축률 강제 부과 반대…기업의 감축 책임은 인정 | https://www.impacton.net/news/articleView.html?idxno=31232 | bc
-임팩트온 | EU 이어 인도도 배터리 여권 추진…수입 배터리도 2029년 소재·2030년 탄소발자국 보고 | https://www.impacton.net/news/articleView.html?idxno=31229 | bc
-임팩트온 | 美 강제노동 수입규제 어떻게 풀었나…자이언트, 채용비 전액 반환·퇴직자까지 소급 보상 | https://www.impacton.net/news/articleView.html?idxno=31224 | bc
-임팩트온 | 【ESG Deal】아마존, 1872MW 원전 전력 구매·플루타스AI, 기후보험 기술 투자유치·아크와, 해수담수화 금융조달 | https://www.impacton.net/news/articleView.html?idxno=31219 | bc
+임팩트온 | 빅4 회계법인 출장 배출량 최대 61% 감축…숫자 뒤에 숨은 배출계수의 비밀 | https://www.impacton.net/news/articleView.html?idxno=31252 | bc
+임팩트온 | 녹색 투자 20% 넘어도 회사채 투자배제?…프랑스 연기금 기준 토탈에너지스에 적용해보니 | https://www.impacton.net/news/articleView.html?idxno=31249 | bc
+임팩트온 | 빅테크4사, 지역기반 배출량과 시장기반 배출량 격차 대폭 커져 | https://www.impacton.net/news/articleView.html?idxno=31246 | bc
+임팩트온 | EU PPWR 대응에 5년간 109억원…포장재 400종 보유 기업 비용 따져보니 | https://www.impacton.net/news/articleView.html?idxno=31244 | bc
+임팩트온 | 【ESG Deal】셈비전, 저탄소 시멘트 공장 건설 자금 조달·오릭스, 탄소 감축 연계 대출금리 인하·OMV, 심부 지열에너지 시설 투자 | https://www.impacton.net/news/articleView.html?idxno=31239 | bc
