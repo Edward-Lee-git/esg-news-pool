@@ -1,14 +1,12 @@
 # 임팩트온 유료(구독자 전용) 기사 제외 결과 — 수집기가 자동으로 만든다(루틴은 읽지 않고 /check 가 읽는다)
-collected: 2026-12-24 07:30 KST
+collected: 2026-12-25 07:30 KST
 mode: on
 status: ok
-checked: 15 (유료 5 · 무료 10 · 판정불가 0)
-excluded: 5건 (세트별 a 0 · b 5 · c 5 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
-reasons: free 10, paid 5
+checked: 15 (유료 3 · 무료 12 · 판정불가 0)
+excluded: 3건 (세트별 a 0 · b 3 · c 3 — 같은 기사가 여러 세트에 있으면 겹쳐 센다)
+reasons: free 12, paid 3
 
 # 제외한 기사(매체 | 제목 | 주소 | 세트)
-임팩트온 | 빅4 회계법인 출장 배출량 최대 61% 감축…숫자 뒤에 숨은 배출계수의 비밀 | https://www.impacton.net/news/articleView.html?idxno=31252 | bc
-임팩트온 | 녹색 투자 20% 넘어도 회사채 투자배제?…프랑스 연기금 기준 토탈에너지스에 적용해보니 | https://www.impacton.net/news/articleView.html?idxno=31249 | bc
-임팩트온 | 빅테크4사, 지역기반 배출량과 시장기반 배출량 격차 대폭 커져 | https://www.impacton.net/news/articleView.html?idxno=31246 | bc
-임팩트온 | EU PPWR 대응에 5년간 109억원…포장재 400종 보유 기업 비용 따져보니 | https://www.impacton.net/news/articleView.html?idxno=31244 | bc
-임팩트온 | 【ESG Deal】셈비전, 저탄소 시멘트 공장 건설 자금 조달·오릭스, 탄소 감축 연계 대출금리 인하·OMV, 심부 지열에너지 시설 투자 | https://www.impacton.net/news/articleView.html?idxno=31239 | bc
+임팩트온 | 日, 고급 철스크랩 자국 공급 확대 추진…포스코 원료 조달 변수로 | https://www.impacton.net/news/articleView.html?idxno=31273 | bc
+임팩트온 | AI 데이터센터 전력 공백 메우려 임시 발전기 가동…美 뉴저지주, 58대 철거 명령 | https://www.impacton.net/news/articleView.html?idxno=31260 | bc
+임팩트온 | 【ESG Deal】AGL·호주 연기금, 재생에너지 공동투자·라이튼, 노스볼트 독일 사업장 인수·어스라이즈 에너지, 태양광 금융조달 | https://www.impacton.net/news/articleView.html?idxno=31256 | bc
