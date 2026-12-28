@@ -386,10 +386,13 @@ def exclusion_sets(root, state, today):
     """오늘 실행이 제외 기준으로 삼을 키 집합과 출처 설명을 돌려준다."""
     if state:
         if state["date"] >= today:      # 오늘 이미 정기 수집이 있었다 -> 그 이전 날짜 기준을 계속 쓴다
-            src, keys = "직전 날짜 정기 수집본", state.get("prev_keys") or {}
-        else:
-            src, keys = f"{state['date']} 정기 수집본", state.get("keys") or {}
-        return {k: set(keys.get(k, [])) for k in STATE_SETS}, src
+            keys = state.get("prev_keys") or {}
+            return {k: set(keys.get(k, [])) for k in STATE_SETS}, "직전 날짜 정기 수집본"
+        # 2026-12-28 추가: 평일 공휴일 다음 날은 검색 기간이 공휴일 앞 평일까지 늘어난다(resolve_window). 직전 수집본(keys)은
+        # 그 앞 평일 기사를 이미 제외하고 만들어져 그 기사가 다시 들어오므로, 그 전 수집본(prev_keys)도 함께 제외한다.
+        keys, prev = state.get("keys") or {}, state.get("prev_keys") or {}
+        src = f"{state['date']} 정기 수집본" + ("+그 전 수집본" if any(prev.get(k) for k in STATE_SETS) else "")
+        return {k: set(keys.get(k, [])) | set(prev.get(k, [])) for k in STATE_SETS}, src
     d = pool_collected_date(root)           # 첫 실행: 저장소에 남은 수집본이 오늘 것이 아니면 그것을 기준으로
     if d and d < today:
         return keys_from_pool_files(root), f"{d} 수집본(초기값)"
@@ -403,8 +406,18 @@ def advance_state():
 
 
 def save_state(root, today, kept, base):
+    # base 는 exclusion_sets 의 합집합(직전+그 전 수집본)일 수 있다. prev_keys 에는 직전 정기 수집본 하나만 저장해
+    # 날마다 불어나지 않게 한다(기존 값과 같은 의미: 이 실행이 직전 수집본으로 삼은 키).
+    prev = base
+    try:
+        with open(_state_path(root), encoding="utf-8") as f:
+            old = json.load(f)
+        if isinstance(old, dict) and str(old.get("date", "")) < today and isinstance(old.get("keys"), dict):
+            prev = {k: set(old["keys"].get(k, [])) for k in STATE_SETS}
+    except Exception:
+        pass
     d = {"date": today,
          "keys": {k: sorted(kept.get(k, set())) for k in STATE_SETS},
-         "prev_keys": {k: sorted(base.get(k, set())) for k in STATE_SETS}}
+         "prev_keys": {k: sorted(prev.get(k, set())) for k in STATE_SETS}}
     with open(_state_path(root), "w", encoding="utf-8") as f:
         json.dump(d, f, ensure_ascii=False, separators=(",", ":"))
