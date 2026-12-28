@@ -1,93 +1,247 @@
-# collected: 2026-12-28 07:30 KST
-# window: 2026-12-24 00:00 ~ 2026-12-28 07:30 KST
-# part 1 of 1, lines: 87
+# collected: 2026-12-29 07:30 KST
+# window: 2026-12-28 00:00 ~ 2026-12-29 07:30 KST
+# part 1 of 1, lines: 241
 # format: date | media | title | url | tags
 # note: 직전 날짜 정기 수집본에 이미 실린 기사는 이 목록에서 제외되어 있음
 
-2026-12-28 07:02 | 이투데이 | [전일 주요공시] 삼성물산ㆍLIG디펜스앤에어로스페이스ㆍGS건설 등 | https://www.etoday.co.kr/news/view/2665524 | a1
-2026-12-28 07:01 | 이코노미스트 | 과징금 4.8조원 철퇴…주병기의 공정위, 기업 제재 공정했나 | https://economist.co.kr/article/view/ecn202612220016 | a12,ax6
-2026-12-28 07:00 | Seoul Economic Daily | Samsung, SK hynix Clash Over Who Mass-Produced HBM4E First | google:Seoul Economic Daily#1ad20643 | aen3
-2026-12-28 07:00 | 파이낸셜포스트 | 美 데이터센터 전력 병목…SK·HD현대·현대건설·삼성물산, SMR 정조준 | https://www.financialpost.co.kr/news/articleView.html?idxno=308953 | a1
-2026-12-28 06:50 | medicopharma.co.kr | 삼성바이오에피스 '임랄디' 80㎎ 유럽 허가…고용량 경쟁 가세 | https://www.medicopharma.co.kr/news/articleView.html?idxno=71102 | a10,ax2,ax5
-2026-12-28 06:16 | 소비자가만드는신문 | [2026 결산-패션] 새 옷 샀는데 얼룩 묻고 봉제선 터지고...품질 불량·검수 미흡 민원 속출 | https://www.consumernews.co.kr/news/articleView.html?idxno=771235 | a1,a5
-2026-12-28 06:04 | Betahita | Walhi Temukan Kebakaran Berulang di Konsesi Pemasok APRIL | google:Betahita#05c73931 | aid9
-2026-12-28 05:47 | 조선일보 | Fierce Customer Satisfaction Competition Sees 11 Sectors Change Leaders | google:조선일보#e2668c3c | aen1
-2026-12-28 00:06 | dailycar.co.kr | 삼성전자, ‘EHS 올인원’ 출시..고효율 히트펌프 냉난방시스템 차별화 | https://www.dailycar.co.kr/content/news.html?type=view&autoId=63560 | a1?
-2026-12-27 21:42 | METRORIAU.COM | Wabup Inhu Tinjau Banjir di Sejumlah Wilayah | google:METRORIAU.COM#f838b3b3 | aid1
-2026-12-27 21:42 | thedailypost.kr | 삼성물산, 스마트빌딩 앱 ‘바인드’에 결제 기능…뉴로메카 판교 사옥 첫 적용 | https://www.thedailypost.kr/news/articleView.html?idxno=118213 | a1
-2026-12-27 21:04 | MEDI:GATE NEWS | South Korea Certifies 10 More Innovative Pharmaceutical Companies, Bringing Total to 57 | google:MEDI:GATE NEWS#5655ded5 | aen4
-2026-12-27 20:07 | 머니투데이 | Samsung launches 'EHS All-in-One' heat pump for cooling, heating and hot water with a single outdoor unit | google:머니투데이#7b94502d | aen1
-2026-12-27 18:26 | 매일경제 | Dinner With the Boss on Jan. 2, the New Year’s First Weekend... ‘Makes Sense’ Once You Hear Who Convened It | google:매일경제#b6697914 | aen1
-2026-12-27 17:47 | Seoul Economic Daily | Retail Investors Shift From Leveraged ETFs to U.S. Index, Monthly Payouts | google:Seoul Economic Daily#ded09ea2 | aen3
-2026-12-27 17:42 | Riauterbit.com | Tokoh Muda Terantang Manuk Angkat Bicara : " Waka DPRD Kok Baper! " | google:Riauterbit.com#1b786b17 | aid6
-2026-12-27 17:33 | Seoul Economic Daily | After Robot Hands, the Next Frontier Is Touch: Hyundai, Samsung Eye Tactile Data | google:Seoul Economic Daily#d633a0e1 | aen3
-2026-12-27 17:31 | Seoul Economic Daily | Prosecutors Probe JoongAng Group Over Inter-Affiliate Fund Shuffling | google:Seoul Economic Daily#4cb5e8a8 | aen2
-2026-12-27 17:02 | 아시아타임즈 | [2026 10대 뉴스]① 삼성·SK하이닉스 반도체 질주…성과급 논란 산업계 강타 | https://www.asiatime.co.kr/article/20261227500052 | ax2?
-2026-12-27 17:00 | 매일경제 | China Courts South Korean Biotech Firms, Forms Samsung R&D Task Force | google:매일경제#dc8c2a90 | aen4,aen5
-2026-12-27 16:53 | BigGo Finance | South Korea's Samsung Electronics Launches 'EHS All-in-One' Home Heat Pump Combining Cooling, Heating and Hot Water | google:BigGo Finance#bf129842 | aen1
-2026-12-27 16:29 | kitakininews.co.id | Gugatan Tanah Alahan Panjang Resort Terdaftar di PN Koto Baru, Masyarakat Adat Malayu Minta Kepastian Hukum | google:kitakininews.co.id#ae9e1bf7 | aid9
-2026-12-27 15:35 | Business Upturn | Samsung launches a heat pump that cools, heats and makes hot water from one outdoor unit | google:Business Upturn#b9cdc547 | aen1
-2026-12-27 14:42 | Seoul Economic Daily | AI Boom Fuels Big Deals as Korea M&A Jumps 40% | google:Seoul Economic Daily#9ceb11d6 | aen3
-2026-12-27 14:41 | Seoul Economic Daily | Global Funds Sweep Trillion-Won Deals as Korean PEFs Focus on Exits | google:Seoul Economic Daily#5da409cb | aen3
-2026-12-27 14:06 | 머니투데이 | Lee Jae-yong, January 2 CEO Dinner…Review of New Year Business Direction | google:머니투데이#b2685867 | aen1
-2026-12-27 13:59 | 파이낸셜뉴스 | Samsung Electronics Chairman Lee Jae-yong to Discuss AI, Robotics at Jan. 2 Dinner | google:파이낸셜뉴스#6ee0627c | aen1
-2026-12-27 13:30 | 파이낸셜뉴스 | Samsung's EHS All-in-One Heat Pump to Bring Cooling, Heating and Hot Water to Korea | google:파이낸셜뉴스#ccf94f5b | aen1
-2026-12-27 13:13 | Chosunbiz | Samsung chairman to discuss growth strategy with affiliate heads at dinner | google:Chosunbiz#decddd8f | aen1
-2026-12-27 11:18 | Seoul Economic Daily | Jay Y. Lee to Host New Year Dinner With Samsung CEOs on Jan. 2 | google:Seoul Economic Daily#96b4f081 | aen3
-2026-12-27 11:16 | 뉴스1 | Lee Jae-yong to Hold New Year's Dinner With Samsung Presidents on Jan. 2 Ahead of CES | google:뉴스1#a703c256 | aen1
-2026-12-27 10:55 | BigGo Finance | South Korea's Lee Jae-yong Convenes Presidential New Year Dinner Over Weekend to Accelerate AI, Robotics, Cooling Businesses | google:BigGo Finance#6280b5a8 | aen1
-2026-12-27 10:50 | 아시아경제 | Lee Jaeyong to Host First New Year Dinner with Samsung Presidents on Jan. 2; AI and Robots on Agenda | google:아시아경제#b1320c89 | aen1
-2026-12-27 10:39 | 매일경제 | Lee Jae-yong: “Samsung’s Future Growth Strategy” ... Dinner With Presidents of All Affiliates Next Month Draws Attention | google:매일경제#55c4fc92 | aen1
-2026-12-27 10:26 | Seoul Economic Daily | Samsung Launches 'EHS All-in-One' Heat Pump for Korean Homes | google:Seoul Economic Daily#be92e2c6 | aen1,aen3
-2026-12-27 10:05 | 뉴스웍스 | Samsung Electronics, heating and hot water using outside air...Introducing a heat pump with cooling capabilities | google:뉴스웍스#21fd34b2 | aen1
-2026-12-27 10:00 | 아시아경제 | Samsung Electronics Launches 'EHS All-in-One' in Korea, Providing Heating, Cooling and Hot Water with One Outdoor Unit | google:아시아경제#225b58e6 | aen1
-2026-12-27 09:16 | SBS | Samsung's Lee Jae-yong Convenes First Executive Meeting of New Year, New Year Message in Focus | google:news.sbs.co.kr#dbfba239 | aen1
-2026-12-27 05:32 | Seoul Economic Daily | Nearly Half of New Korean Retail Investors Bought at Market Peak | google:Seoul Economic Daily#d43b7efb | aen3
-2026-12-27 05:00 | 블로터 | 삼성바이오에피스, 美 조기진입 이익도 '대가' 판단…특허합의 설계 변수 | https://www.bloter.net/news/articleView.html?idxno=682453 | a10,ax2,ax5
-2026-12-27 00:00 | BeritaOne.id | Balai Adat Datuk Kampar Diresmikan, Ditandai Penyembelihan Sapi | google:BeritaOne.id#3bf16e4d | aid2
-2026-12-26 17:47 | 이뉴스투데이 | [언더 로고] 한국인 옷장에 '브랜드' 심은 삼성물산 패션 | http://www.enewstoday.co.kr/news/articleView.html?idxno=2508776 | a1
-2026-12-26 16:01 | 서울경제 | “다른 상장사 지분 팔아라”…비핵심 자산 처분 압박 확산 [시그널] | https://www.sedaily.com/article/20131109?ref=naver | a1
-2026-12-26 16:00 | Seoul Economic Daily | Activist Funds Press Korean Firms to Sell Stakes in Other Listed Companies | google:Seoul Economic Daily#493d19da | aen1
-2026-12-26 15:26 | 매일경제 | “비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더니 | https://www.mk.co.kr/article/12243191 | a1
-2026-12-26 15:25 | 매일경제 | “You Sold Them at Such High Prices, and This Is All You Can Build?”... A Look at Defects at the Top 10 Construction Firms | google:매일경제#c9da067b | aen2
-2026-12-26 11:00 | Seoul Economic Daily | NNT Named Top Job Creator in Gangnam as Headcount Jumps 34% | google:Seoul Economic Daily#c6397870 | aen3
-2026-12-26 08:20 | medicopharma.co.kr | 삼성바이오에피스 '오스포미브' 美 메디케어 처방 문턱 낮아진다 | https://www.medicopharma.co.kr/news/articleView.html?idxno=71090 | a10,ax2,ax5
-2026-12-26 06:00 | 파이낸셜뉴스 | [This Week in the Stock Market?] South Korea Stocks Retreat From 5,300 as Santa Rally Fades | google:파이낸셜뉴스#e5bfabab | aen1
-2026-12-26 00:05 | Seoul Economic Daily | Comedian Kim Jin-soo Opens Up About Lyricist Wife's Royalty Income | google:Seoul Economic Daily#45ad005a | aen3
-2026-12-26 00:02 | Redaksi Jakarta | Mantan Calon Hakim MA Manotar Tampubolon Bela Pihak yang Dituding Mafia Tanah dalam Sengketa Sawit 500 Hektare | google:Redaksi Jakarta#97924c9b | aid9
-2026-12-25 22:35 | Mongabay.co.id | Kemitraan Masyarakat dengan PT Arara Abadi, Tepatkah jadi Solusi Konflik Lahan di Siak? | google:Mongabay.co.id#71f7c252 | aid9
-2026-12-25 15:33 | Haluan Riau | Ada Libur Natal, Tahun Baru dan Isra Mikraj, Cek Jadwal Pelayanan Kejari Pekanbaru - Haluan Riau | google:Haluan Riau#7f9a4129 | aid2
-2026-12-25 14:15 | Reformasi Aktual | Masyarakat Kepayang Sari dan Anak Talang Minta Kejelasan Pola Kemitraan 80:20, Aspirasi Disampaikan ke DPRD Inhu | google:Reformasi Aktual#af90e5a8 | aid8
-2026-12-25 12:04 | HaiSawit | Agrinas Palma Siapkan Kebun Plasma dan Beasiswa bagi Masyarakat Kampung Anggai, Boven Digoel, Papua Selatan | google:HaiSawit#1d3fd2f5 | aid6
-2026-12-25 10:55 | AD HOC NEWS | Samsung Epis Holdings stock names Kim Yong-kook EPIS NexLab CEO | google:AD HOC NEWS#29429aee | aen4,aen5
-2026-12-25 10:36 | Seoul Economic Daily | Smart Ring Market Grows 67% — Is Samsung's Galaxy Ring 2 Next? | google:Seoul Economic Daily#730736fd | aen3
-2026-12-25 08:00 | newswatch.kr | [초점] 삼성바이오로직스, CDMO 특별법 앞두고 수주·M&A 동시 진행 | http://www.newswatch.kr/news/articleView.html?idxno=82473 | a7,ax2
-2026-12-25 08:00 | medicopharma.co.kr | 셀트리온·삼성바이오에피스, 美 보험사 우선처방 확대…오리지널·후속 신약에 앞서 | https://www.medicopharma.co.kr/news/articleView.html?idxno=71081 | a10,ax2,ax5
-2026-12-25 06:10 | BigGo Finance | South Korea's Major Builders Plan 132,000 Home Sales Next Year, Supply Concentrated in Gangnam and Along the Han River; Samsung C&T Has Zero Seoul Volume | google:BigGo Finance#fec9b129 | aen1
-2026-12-24 18:29 | Reuters | Samsung Bioepis Co Ltd | google:Reuters#146ab69f | aen4
-2026-12-24 17:58 | Businesskorea | [Closing Market] Institutional Investors Defend KOSPI 5,200 Line | google:Businesskorea#e49ba689 | aen3
-2026-12-24 17:35 | 매일경제 | U.S. Biosimilar Bill Sends Samsung Bioepis Holdings Shares Up 16% | google:매일경제#75416be4 | aen3,aen4
-2026-12-24 17:00 | The Economic Times | Global Market: SK Hynix, Samsung lead South Korea stocks higher on AI boost | google:The Economic Times#5a5ec754 | aen3
-2026-12-24 17:00 | MoneyDJ理財網 | iShares MSCI核心新興市場ETF - 持股 - ETF | google:MoneyDJ理財網#823e5bb2 | aen3
-2026-12-24 15:30 | Yahoo! Finance Canada | Samsung Biologics Co.,Ltd. (207940.KS) Stock Price, News, Quote & History | google:Yahoo! Finance Canada#71771543 | aen3
-2026-12-24 15:30 | Yahoo Finance UK | Celltrion, Inc. (068270.KS) stock price, news, quote and history | google:Yahoo Finance UK#2b7fdeae | aen3
-2026-12-24 15:30 | Yahoo! Finance Canada | Samsung Electronics Co., Ltd. (005935.KS) Stock Price, News, Quote & History | google:Yahoo! Finance Canada#979d15a6 | aen3
-2026-12-24 15:04 | Chosunbiz | South Korea certifies 10 innovative drugmakers under revised rules | google:Chosunbiz#7c9c9a6c | aen5
-2026-12-24 11:25 | Businesskorea | [Opening Market] Seoul Stocks Sustain Gains on Christmas Eve Rally | google:Businesskorea#3b9aeed8 | aen3
-2026-12-24 11:03 | Sawit Indonesia | Resmi Berlaku 1 Januari 2027, PT DSI Tetapkan Tarif Layanan Ekspor Rp2,5 Juta per Kontrak dan 0,5 Persen Nilai FOB | google:Sawit Indonesia#59f946e9 | aid8
-2026-12-24 11:01 | 머니투데이 | US chip stocks give KOSPI a rebound gift, but can the rally gain momentum? - MoneyToday | google:머니투데이#6889c037 | aen1,aen3
-2026-12-24 10:36 | 파이낸셜뉴스 | “A Result of Communication Between Management and Employees”... Samsung Bioepis Wins Labor-Management Culture Award | google:파이낸셜뉴스#3bf6d620 | aen4
-2026-12-24 09:27 | 아시아경제 | Stock Market Gives Back Gains Again... Investors Want to Wait for a Rebound, but Repayment Is Just Around the Corner | google:아시아경제#e2e24c11 | aen5
-2026-12-24 09:12 | Tempo.co English | Indonesia Claims Readiness to Meet EU Deforestation Regulation | google:Tempo.co English#d758f914 | aen11
-2026-12-24 07:02 | 천지일보 | [천지일보 이슈종합] 헌재 첫 재판소원 인용·2차 지방이전 반발·고법판사 잇단 사표· ‘曺 탄핵 규탄’ 전국 대학생 총궐기 집회·출생아 7년 만에 최다·클린트 이스트우드 별세 | https://www.newscj.com/news/articleView.html?idxno=3460142 | a1
-2026-12-24 07:02 | 한국금융신문 | Samsung Bioepis Turns Biosimilar Savings Into Cancer Drug Push | https://www.fntimes.com/html/view.php?ud=20261223155519432141825007d_18 | a11
-2026-12-24 06:06 | it.chosun.com | 美 먼저 출시하고 유럽은 늦췄다?… 삼성바이오에피스, 伊서 반독점 제재 | https://it.chosun.com/news/articleView.html?idxno=3000000004074 | a10,ax2,ax5
-2026-12-24 04:00 | 더파마뉴스 | Korean drugmaker Samsung Bioepis files international patent for obesity gene therapy | google:더파마뉴스#e85fa9fe | aen4
-2026-12-24 03:57 | SBSBiz | "이탈리아, 삼성바이오에피스 등 4개사에 과징금 1.4억원" | https://biz.sbs.co.kr/article_hub/20000354748?division=NAVER | a10,ax2,ax3?,ax5
-2026-12-24 03:16 | 글로벌이코노믹 | EU 11월 의약품 허가 공표… 셀트리온·삼성바이오에피스 3건 반영 | https://www.g-enews.com/view.php?ud=202612231815047729fbbec65dfb_1 | a10,ax2,ax5
-2026-12-24 02:06 | FirstWord Pharma | Italian authorities find Roche, Novartis, Biogen, Samsung guilty of Lucentis pay-for-delay scheme | google:FirstWord Pharma#34522281 | aen4
-2026-12-24 01:24 | MLQ.ai | Italy finds Novartis, Genentech, Biogen, Samsung ran pay-for-delay deal | google:MLQ.ai#2139a9da | aen4
-2026-12-24 00:45 | Fierce Pharma | Italian antitrust regulator finds Genentech, Novartis and 2 other pharmas guilty of pay-for-delay scheme | google:Fierce Pharma#5ea9457d | aen4
-2026-12-24 00:26 | cbci.co.kr | 코스피 0.97% 상승 5,223…삼성물산 2.4% 상승·심텍 3.1% 하락 | https://www.cbci.co.kr/news/articleView.html?idxno=638809 | a1
-2026-12-24 00:05 | Billionaires.Africa | Billionaire Jay Y. Lee's stock wealth jumps 60% to $27bn | google:Billionaires.Africa#a017e010 | aen1
-2026-12-24 00:02 | Tribunpekanbaru.com | Satnarkoba Polres Inhu Bekali Para Pekerja Baru di PT Inecda Pemahaman tentang Bahaya Narkoba | google:Tribunpekanbaru.com#120aaab5 | aid2
+2026-12-29 07:10 | 메디컬월드뉴스 | 셀트리온·삼성바이오 등 4대 앵커기업, 바이오 스타트업과 ‘원팀’ | https://medicalworldnews.co.kr/news/view.php?idx=1510979219 | ax2
+2026-12-29 07:03 | Seoul Economic Daily | Global PE Exits Hit Six-Year Low; Goldman CEO Says Stop Complaining, Start Selling | google:Seoul Economic Daily#b3cfc2aa | aen1
+2026-12-29 06:45 | SBSBiz | 삼성바이오 대규모 유증에 11월 주식발행 3조원 육박 | https://biz.sbs.co.kr/article_hub/20000355472?division=NAVER | ax2
+2026-12-29 06:35 | Seoul Economic Daily | CJ Freshway Expands Menu Consulting for Restaurant Brands | google:Seoul Economic Daily#6f74b64b | aen1
+2026-12-29 06:18 | Seoul Economic Daily | Korea's Redevelopment Market Nears 100 Trillion Won in 2027 | google:Seoul Economic Daily#80dd11b7 | aen1
+2026-12-29 06:11 | 데일리안 | 삼바 유상증자 빼면…11월 기업 자금조달 '전방위 축소' | https://www.dailian.co.kr/news/view/1732808/?sc=Naver | a7,ax2
+2026-12-29 06:02 | 연합인포맥스 | 지난달 기업 유상증자 2.7兆…올들어 최대 | https://news.einfomax.co.kr/news/articleView.html?idxno=4451575 | a7,ax2
+2026-12-29 06:01 | 전자신문 | 삼성바이오 유상증자에 가려진 IPO 한파…11월 공모금액 49% 급감 | https://www.etnews.com/20261228000353 | a7,ax2
+2026-12-29 06:01 | 한경비즈니스 | 존 림 삼성바이오로직스 대표, 생산능력·포트폴리오·글로벌 거점 확장으로 글로벌 톱티어 입지 굳힌다[2026 올해의 CEO] | https://magazine.hankyung.com/business/article/202612213007b | a7,ax2
+2026-12-29 06:00 | Seoul Economic Daily | Korea Institute of Design Promotion Extends Support to Regional Growth Engine Industries | google:Seoul Economic Daily#c4a07415 | aen13
+2026-12-29 06:00 | Seoul Economic Daily | Samsung Biologics Rights Offering Lifts November Stock Issuance to 2026 High | google:Seoul Economic Daily#247084c4 | aen3
+2026-12-29 06:00 | 뉴시스 | 11월 주식 발행액 76.1% 증가…대규모 유상증자 영향 | https://www.newsis.com/view/NISX20261228_0003926354 | a7,ax2
+2026-12-29 06:00 | 아시아경제 | November Share Issuance Surges 76% on Samsung Biologics Rights Offering... Direct Corporate Financing Declines | google:아시아경제#fd872a13 | aen3
+2026-12-29 05:52 | TradeWinds News | Hanwha Ocean eyes production restart after Christmas Day fatality | google:TradeWinds News#e1d46bd7 | aen13
+2026-12-29 04:05 | MLQ.ai | New Fortress Energy says FLNG 1 is back online after turbine replacement | google:MLQ.ai#e9f1fca3 | aen3
+2026-12-29 03:01 | 더파마뉴스 | Samsung Biologics to present at JPMorgan conference for 11th straight year | google:더파마뉴스#68783d50 | aen3
+2026-12-29 03:01 | 더파마뉴스 | Korean drugmaker GC Biopharma investigates document leak after cyberattack | google:더파마뉴스#aed4d576 | aen3
+2026-12-29 02:45 | MLQ.ai | Samsung Biologics raises European pharma CMO deal 36.6% to $103M | google:MLQ.ai#53dd57ab | aen3
+2026-12-29 02:34 | detikkriminal.id | Konflik agraria sejak 2007 tak kunjung tuntas, mahasiswa dan masyarakat malindo desak pemerintah usut dugaan penguasaan lebih dari 1.000 hektare lahan oleh p cuan | google:detikkriminal.id#dfa701ac | aid9
+2026-12-29 00:26 | cbci.co.kr | 코스피 2.05% 하락 5,139…SK하이닉스 5.0% 하락·삼성바이오로직스 2.6% 상승 | https://www.cbci.co.kr/news/articleView.html?idxno=639627 | a7,ax2
+2026-12-29 00:16 | delighti.co.kr | 삼성바이오로직스 노사, 임단협 잠정합의…1년 만에 타결 수순 | https://www.delighti.co.kr/news/articleView.html?idxno=127503 | a7,ax2
+2026-12-29 00:01 | Seoul Economic Daily | Manufacturers Down 13% in Five Years: Halt the Industrial Collapse | google:Seoul Economic Daily#3f26390c | aen1
+2026-12-28 23:40 | Haluan Riau | 3.934 Rumah Terendam Banjir di Inhu, TMA Sungai Indragiri Capai 574 Cm - Haluan Riau | google:Haluan Riau#0c36219a | aid2
+2026-12-28 23:20 | 재경일보 | Samsung Electronics Invests 76 Trillion Won in Semiconductors, Plans Up to 75 Trillion Won in Shareholder Returns | google:재경일보#2bf5b6ae | aen1
+2026-12-28 23:17 | KiblatRiau.Com | Polda Riau Ungkap 2.893 Kasus Narkotika dengan Nilai Ekonomi Sebesar Rp1,11 Triliun | google:KiblatRiau.Com#47f0f977 | aid9
+2026-12-28 22:29 | HALLORIAU.COM | Banjir Kuansing Mulai Surut, Pemprov Riau Kembali Kirim Bantuan untuk Tiga Kecamatan | google:HALLORIAU.COM#a4b42d65 | aid9
+2026-12-28 22:00 | 이데일리 | [미리보는 이데일리 신문] 감독관 홀로 갑질 판단…불복 악순환 불렀다 | https://www.edaily.co.kr/News/Read?newsId=04952806645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | a7?,ax2?
+2026-12-28 21:59 | Howl.Link | Worker Killed in Fatal Accident at Hanwha Ocean Shipyard in South Korea | google:Howl.Link#fbe23742 | aen13
+2026-12-28 21:58 | medigatenews.com | 삼성바이오로직스·셀트리온 등 JPMHC 출격…글로벌 사업 전략 공개하고... | https://www.medigatenews.com/news/4265916885 | a7,ax2
+2026-12-28 21:45 | Seeking Alpha | SMNG: The Samsung Chaebol ETF | google:Seeking Alpha#1dca235d | aen1,aen2
+2026-12-28 21:30 | econonews.co.kr | 코스피, 2% 낙폭에 5200선 밑으로...셀트리온, 삼성바이오로직스 등 상승 | http://www.econonews.co.kr/news/articleView.html?idxno=449324 | a7,ax2
+2026-12-28 21:04 | HALLORIAU.COM | 37.779 Warga Rohil Terdampak Banjir, Pemprov Riau Baru Kebutan Integrasi Data | google:HALLORIAU.COM#2c6e5955 | aid9
+2026-12-28 21:00 | 파이낸셜포스트 | '창사 첫 전면파업' 삼성바이오 1년 노사 분규…잠정합의로 분수령 | https://www.financialpost.co.kr/news/articleView.html?idxno=309188 | a7,ax2
+2026-12-28 20:56 | 서울경제 | 두 차례 파업에 법정 공방까지…삼성바이오 노사 임단협 잠정 합의 | https://www.sedaily.com/article/20131869?ref=naver | a7,ax2
+2026-12-28 20:50 | AllSci | Italy finds Novartis, Genentech, Biogen and Samsung Bioepis breached EU competition rules | google:AllSci#a3dc5dee | aen4
+2026-12-28 20:28 | Potret24.com | PT Inecda Gelar Program CSR Bersama TP PKK Inhu di Desa Titian Resak | google:Potret24.com#35c4de92 | aid2
+2026-12-28 20:26 | 아이뉴스24 | 삼성바이오로직스 노사, 교섭 1년 만에 임단협 잠정합의 | http://www.inews24.com/view/9992706 | a7,ax2
+2026-12-28 20:10 | 더파마뉴스 | Samsung Biologics union and management reach tentative labor deal | google:더파마뉴스#698085ae | aen3
+2026-12-28 20:07 | 데일리안 | 삼성바이오로직스 노사, 임단협 잠정합의…30일 찬반투표 | https://www.dailian.co.kr/news/view/1732876/?sc=Naver | a7,ax2
+2026-12-28 20:02 | Livemint | Samsung hit by data breach: Hackers steal 1,625 employee records through vendor, South Korea launches probe | google:Livemint#298d03bc | aen13
+2026-12-28 19:44 | Escudo Digital | Hacker breaches Samsung Electronics cloud in two-day intrusion | google:Escudo Digital#98fc5f75 | aen13
+2026-12-28 19:44 | 한국경제TV | 삼성바이오로직스 오는 31일 노사갈등 마무리할까…1년만의 합의안 | http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280181&t=NN | a7,ax2
+2026-12-28 19:26 | newsquest.co.kr | 삼성바이오로직스 노사, 1년 혈투 끝 잠정합의…노조 집행부 ‘총사퇴’ 배수진 | https://www.newsquest.co.kr/news/articleView.html?idxno=307857 | a7,ax2
+2026-12-28 19:22 | 헤럴드경제 | 삼성바이오로직스 노사, 1년 만에 임단협 잠정합의…“모든 쟁의행위 중단” | https://biz.heraldcorp.com/article/10982133?ref=naver | a7,ax2
+2026-12-28 19:20 | 헤럴드경제 | Samsung Biologics, union reach tentative wage deal after year of disputes | google:헤럴드경제#40f0ee2e | aen3
+2026-12-28 19:19 | 문화일보 | 삼성바이오 노사, 교섭 1년만에 임단협 잠정합의…“모든 쟁의 중단” | https://www.munhwa.com/article/11641769?ref=naver | a7,ax2
+2026-12-28 19:16 | 인천일보 | 삼성바이오, 11년 연속 JP모건 콘퍼런스 출격 | https://www.incheonilbo.com/news/articleView.html?idxno=1340326 | ax2
+2026-12-28 19:11 | 아시아경제 | Samsung Biologics Labor and Management Reach Tentative Deal After a Year... Suspend Labor Action | google:아시아경제#e83e1ce3 | aen3
+2026-12-28 19:11 | 뉴시스 | 삼성바이오 노사 임단협 잠정합의…30일까지 조합원 투표 | https://www.newsis.com/view/NISX20261228_0003926558 | ax2
+2026-12-28 19:10 | 더파마뉴스 | Korean biotech Alteogen delays subsidiary merger again, to March 12 | google:더파마뉴스#8e1821fa | aen3
+2026-12-28 19:10 | 더파마뉴스 | Korean drugmaker Yuhan licenses three allergy candidates from GI Innovation | google:더파마뉴스#685a9769 | aen3
+2026-12-28 19:10 | mediafine.co.kr | 삼성바이오로직스 노사, 임단협 잠정 합의…1년 만에 분규 해결 실마리 | https://www.mediafine.co.kr/news/articleView.html?idxno=97585 | a7,ax2
+2026-12-28 19:08 | www.diarypoint.com | Everland’s Chiikawa Winter Event Adds 10 Limited-Edition Items in January | google:www.diarypoint.com#bba9badf | aen1
+2026-12-28 19:04 | 이투데이 | 삼성바이오로직스 노사, 임단협 잠정합의…1년 이어진 갈등 봉합되나 | https://www.etoday.co.kr/news/view/2666041 | a7,ax2
+2026-12-28 19:02 | 비즈니스포스트 | 삼성바이오로직스 노사 1년 만에 임단협 잠정합의안 마련, 노조 "부결 되... | https://www.businesspost.co.kr/BP?command=article_view&num=455466 | a7,ax2
+2026-12-28 18:58 | 파이낸셜뉴스 | 삼성바이오 노사, 1년 줄다리기 끝에 임단협 잠정합의…파업 멈춘다 | https://www.fnnews.com/news/202612281856013683 | a7,ax2
+2026-12-28 18:57 | 파이낸셜뉴스 | Samsung Biologics Labor and Management Reach Tentative Deal to Suspend Strike Action | google:파이낸셜뉴스#4b481b6a | aen3
+2026-12-28 18:57 | mydaily.co.kr | 삼성바이오로직스 노사, 1년 갈등 끝 잠정합의…쟁의행위 중단 | https://www.mydaily.co.kr/page/view/2026122818565884308 | a7,ax2
+2026-12-28 18:54 | 히트뉴스 | 삼성바이오 노사, 1년 갈등 끝 임단협 잠정합의 | https://www.hitnews.co.kr/news/articleView.html?idxno=82124 | ax2
+2026-12-28 18:52 | Windows Report | Samsung's chip division hit by data breach after hackers exploit third-party vendor | google:Windows Report#f2736e38 | aen13
+2026-12-28 18:46 | 뉴데일리경제 | 삼성바이오로직스 노사, 1년 만에 임단협 잠정합의 … 갈등 봉합 수순 | https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850370.html | a7,ax2
+2026-12-28 18:44 | pointdaily.co.kr | 삼성바이오 노사 임단협 잠정합의…1년만에 갈등 봉합 | https://www.pointdaily.co.kr/news/articleView.html?idxno=331571 | ax2
+2026-12-28 18:40 | 뉴시안 | 삼성바이오 노사 '잠정합의'…노조 집행부, 부결 땐 '총사퇴' 배수진 | https://www.newsian.co.kr/news/articleView.html?idxno=104007 | ax2
+2026-12-28 18:33 | 머니투데이 | Samsung Biologics Labor and Management Reach Provisional Agreement on Collective Bargaining… “Contents to Remain Non-Public; Member Vote Underway” | google:머니투데이#c90ca4bf | aen3
+2026-12-28 18:33 | 시대신문 | 삼성바이오, 임단협 잠정합의…노사 갈등 연내 마무리 | https://www.sidae.com/article/2026122818084139627 | ax2
+2026-12-28 18:33 | 머니투데이 | 삼성바이오 노사 단체협약 잠정합의…"내용 비공개·조합원 투표 진행" | https://www.mt.co.kr/thebio/2026/12/28/2026122818302497587 | ax2
+2026-12-28 18:32 | 뉴스웍스 | Samsung Biologics reaches tentative agreement on labor-management negotiations after one year…"30-Day Member Vote" | google:뉴스웍스#4f9ee6bc | aen3
+2026-12-28 18:31 | SBSBiz | 삼성바이오 노사, 1년 만에 잠정합의…두 차례 파업 끝에 갈등 봉합 수순 | https://biz.sbs.co.kr/article_hub/20000355439?division=NAVER | a7?,ax2
+2026-12-28 18:30 | 연합인포맥스 | 삼성바이오 노사, 잠정 합의안 도출…쟁의행위 중단 | https://news.einfomax.co.kr/news/articleView.html?idxno=4451548 | a7,ax2
+2026-12-28 18:30 | 뉴스웍스 | 삼성바이오로직스 임단협 1년 만에 잠정합의…"30일 조합원 투표" | https://www.newsworks.co.kr/news/articleView.html?idxno=908337 | a7,ax2
+2026-12-28 18:28 | insightkorea.co.kr | 삼성바이오로직스 노사, 1년 만에 잠정합의…30일까지 조합원 투표 | https://www.insightkorea.co.kr/news/articleView.html?idxno=262373 | a7,ax2
+2026-12-28 18:28 | 더나은미래 | [더나은미래 경제브리핑] ‘바가지 숙박 요금’ 막는다, 예약 일방 취소... | https://futurechosun.com/?p=170885 | a7?,ax2?
+2026-12-28 18:26 | 서울경제TV | 삼성바이오로직스 노사, 1년 갈등 끝 잠정합의 | https://www.sentv.co.kr/article/view/sentv202612280177 | a7,ax2
+2026-12-28 18:23 | 매일경제 | [속보] 삼성바이오 노사 잠정합의…조합원 투표 진행 | https://www.mk.co.kr/article/12244480 | ax2
+2026-12-28 18:22 | 매일경제 | [Breaking] Samsung Biologics Labor and Management Reach Tentative Deal as Members Vote | google:매일경제#af42e812 | aen3
+2026-12-28 18:20 | 조선일보 | Korea Expressway Corporation Proves Top Rank With Balanced Attack | google:조선일보#a43997ec | aen13
+2026-12-28 18:19 | 머니투데이 | [Breaking] Samsung Biologics Logistics reaches tentative labor-management agreement… Union: "All dispute actions suspended" | google:머니투데이#e5316981 | aen3
+2026-12-28 18:19 | 매일경제 | 삼성바이오로직스 임단협 잠정합의…1년 노사 갈등 봉합 수순 | https://www.mk.co.kr/article/12244477 | a7,ax2
+2026-12-28 18:19 | 머니투데이 | [속보]삼성바이오로직스 노사 잠정합의…노조 "모든 쟁의행위 중단" | https://www.mt.co.kr/thebio/2026/12/28/2026122818181660407 | a7,ax2
+2026-12-28 18:18 | 매일경제 | South Korea's Samsung Biologics, Union Reach Tentative Deal After Yearlong Dispute | google:매일경제#a557b886 | aen3
+2026-12-28 18:14 | Chosunbiz | Korea Expressway Corporation thrives on balanced attack to lead women’s league | google:Chosunbiz#d4d43525 | aen13
+2026-12-28 18:10 | 더파마뉴스 | Samsung Biologics raises European CMO contract value by 36.6% | google:더파마뉴스#b4f2119b | aen3
+2026-12-28 18:10 | 파이낸셜뉴스 | 생산기지 늘리는 삼성바이오, JP모건서 청사진 공개 | https://www.fnnews.com/news/202612281808439694 | ax2
+2026-12-28 18:08 | 아시아경제 | [Breaking] Samsung Biologics Labor and Management Reach Tentative Agreement... Suspend All Industrial Action | google:아시아경제#63086996 | aen3
+2026-12-28 18:08 | 포쓰저널 | 삼성바이오로직스 노사 잠정합의…1년 끈 분규 종식 수순 | http://www.4th.kr/news/articleView.html?idxno=2125063 | a7,ax2
+2026-12-28 18:06 | Seoul Economic Daily | U.S. Needs 5 to 10 Years to Rearm for China War, Report Says | google:Seoul Economic Daily#4fcf4acc | aen1
+2026-12-28 18:02 | 더벨 | [더벨][Sanction Radar] 삼성바이오에피스, 이탈리아 반독점 의혹 '위법 ... | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612231742291560105361 | a10,ax2,ax3?,ax5
+2026-12-28 17:54 | Seoul Economic Daily | Doosan Group Donates 2 Billion Won to Community Chest Campaign | google:Seoul Economic Daily#22da1492 | aen1
+2026-12-28 17:54 | 미디어펜 | 삼성바이오로직스, JPMHC서 글로벌 CDMO 초격차 전략 강조 | https://www.mediapen.com/news/view/1147554 | a7,ax2
+2026-12-28 17:50 | 머니투데이 | Kyobo Securities suffers hacking attack, personal information of 992 customers and employees leaked - MoneyToday | google:머니투데이#0e5af761 | aen3
+2026-12-28 17:41 | Seoul Economic Daily | Mokdong, Yeouido Redevelopment Round 2 Expands to Songpa, Bundang | google:Seoul Economic Daily#0a296532 | aen1
+2026-12-28 17:38 | International Business Times Australia | Is KOSPI Open Today? KOSPI Sank 2% as Samsung and SK Hynix Slid on Fears Over US Chip Export Curbs | google:International Business Times Australia#ba7d19bb | aen5
+2026-12-28 17:31 | Seoul Economic Daily | LH to Speed Up Construction Start for 10,000 Homes by Four Months | google:Seoul Economic Daily#b3128deb | aen1
+2026-12-28 17:27 | 한국경제 | hy·삼성물산 우수기업 선정 | https://www.hankyung.com/article/2026122864681 | a1
+2026-12-28 17:22 | biospectator.com | 삼성바이오, EU 제약사와 CMO계약 "1억弗로 확대" | https://www.biospectator.com/view/news_view.php?varAtcId=30838 | ax2
+2026-12-28 17:04 | 뉴스웍스 | KOSPI retreats to the 5100 level amid U.S. semiconductor regulation concerns…Individual 2.1 trillion 'Fate' | google:뉴스웍스#a6694d81 | aen3
+2026-12-28 16:59 | Riauin.com | Pelacakan CCTV dan Velg Merah Marun Ungkap Pencurian Motor di Pelalawan dalam Kurang dari 24 Jam | google:Riauin.com#dcdaf40e | aid6
+2026-12-28 16:55 | 머니투데이 | Caution as institutional investor selling floods in on ex-dividend date… Impact of U.S. Cuba supply is 'limited' | google:머니투데이#933a97d8 | aen1
+2026-12-28 16:51 | 뉴시스 | 삼성바이오 "유럽 제약사 CMO 계약 375억 증액" | https://www.newsis.com/view/NISX20261228_0003926362 | ax2
+2026-12-28 16:50 | 뉴스1 | Biotech Shares Rise as KOSPI Falls 2%, Samsung Epis Holdings Up 9% | google:뉴스1#3bdeddd8 | aen3,aen5
+2026-12-28 16:50 | PPSS | 삼성물산 호남 첫 ‘래미안 아파트’ 시공 눈앞 29일 시공사 선정 총회 열려 | https://www.ppss.kr/news/articleView.html?idxno=328892 | a1
+2026-12-28 16:42 | 뉴스1 | 코스피 2% 빠져도 바이오 '방긋'…삼성에피스홀딩스 9%↑[핫종목] | https://www.news1.kr/finance/market-exr/6400555 | a9,ax3,ax4
+2026-12-28 16:32 | 연합인포맥스 | 삼성바이오, 유럽 제약사와 위탁생산계약 1천400억으로 증액 | https://news.einfomax.co.kr/news/articleView.html?idxno=4451527 | ax2
+2026-12-28 16:30 | 헬스조선 | Korea Adds 10 Firms to Innovative Pharmaceutical Company Program, Raising Total to 57 | google:헬스조선#5cc47502 | aen4
+2026-12-28 16:20 | 더파마뉴스 | Korean biotech BioBytes secures first investment from Chuncheon fund | google:더파마뉴스#27858fd2 | aen3
+2026-12-28 16:20 | 더파마뉴스 | Korean biotech BioD raises 3.4 billion won to commercialize animal vaccines | google:더파마뉴스#97bce857 | aen3
+2026-12-28 16:14 | Seoul Economic Daily | Special Counsel Seeks Arrest of Two Election Commission Officials | google:Seoul Economic Daily#e7e8096a | aen1,aen2
+2026-12-28 16:14 | smartbizn.com | 삼성바이오로직스, JP모건 헬스케어 11년 연속 참가···CDMO 확장 전략 공개 | https://www.smartbizn.com/news/articleView.html?idxno=163660 | a7,ax2
+2026-12-28 16:11 | 매일경제 | Raemian Leads for 29th Straight Year ... Bithumb Takes First Place in Newly Added Category | google:매일경제#dfa96a80 | aen1
+2026-12-28 16:08 | 머니투데이 | A new market for AI-driven drug discovery opens… Bio stocks surge on JPM Healthcare Conference expectations | google:머니투데이#9b80315f | aen3,aen5
+2026-12-28 16:00 | 파이낸셜뉴스 | South Korea's KOSPI Falls 2.05% Below 5,140 as Semiconductor Stocks Slide [fn Closing Market Wrap] | google:파이낸셜뉴스#fbdc5599 | aen3
+2026-12-28 15:59 | Yonhap News Agency | (LEAD) Seoul shares fall over 2 pct on chip export curb woes | google:Yonhap News Agency#6f8ee4a2 | aen3
+2026-12-28 15:57 | 매일경제 | Institutions Buy 1.9 Trillion Won, but Samsung Electronics and SK hynix Drag KOSPI Below 5,200 | google:매일경제#cd96a7ad | aen1,aen3
+2026-12-28 15:57 | The Korea Times | KOSPI slides as US chip export curbs fuel trade fears | google:The Korea Times#15226ebc | aen5
+2026-12-28 15:54 | 머니투데이 | KOSPI closes down over 2% after retail investors dump shares worth 2 trillion won | google:머니투데이#7c00b0cc | aen1
+2026-12-28 15:44 | niceeconomy.co.kr | [제약 브리핑] DK센텔리안·대원제약·차병원·삼성바이오로직스 | https://www.niceeconomy.co.kr/news/articleView.html?idxno=92487 | a7,ax2
+2026-12-28 15:38 | 글로벌경제신문 | 삼성바이오로직스, JP모건 콘퍼런스 11년 연속 초청 | https://www.getnews.co.kr/news/articleView.html?idxno=892194 | a7,ax2
+2026-12-28 15:36 | 조선비즈 | 건설사 19곳 담합 배상금 합의 제동… 삼성중공업에 74억 반환 판결 | https://biz.chosun.com/topics/law_firm/2026/12/28/GRHNAAJ4FRE4ZEISKYTJFBDZNU/?utm_source=naver&utm_medium=original&utm_campaign=biz | a1
+2026-12-28 15:36 | biztribune.co.kr | 삼성바이오로직스, 2027 JP모건 헬스케어 콘퍼런스 참가…존림 대표 ‘그랜드 볼룸’서 발표 | http://www.biztribune.co.kr/news/articleView.html?idxno=365203 | a7,ax2
+2026-12-28 15:35 | Chosunbiz | Court orders firms to repay Samsung Heavy 7.4 billion won in bid-rigging case | google:Chosunbiz#e69c9f41 | aen1,aen2
+2026-12-28 15:21 | 뉴스1 | Samsung Biologics to Unveil Its Super-Gap CDMO Strategy at JPMorgan Next Year | google:뉴스1#2c374eb6 | aen3
+2026-12-28 15:17 | SabangMeraukeNEWS | Membongkar Potensi Bisnis Cangkang Sawit Riau: Diburu Jepang, Bernilai Ekonomi Tinggi, Bagaimana Pengawasan Ekspornya? | google:SabangMeraukeNEWS#41f4adf2 | aid11
+2026-12-28 15:13 | https://gardapos.com/ | Somasi 3x24 Jam Tak Mengakhiri Polemik: Siapa Menguasai Kebun 100 Hektare KTA? | google:https://gardapos.com/#7f1b0577 | aid6
+2026-12-28 15:12 | 매일경제 | South Korean Institutions Overhaul Year-End Picks, Resume Buying Hyundai Motor, Samsung Electro-Mechanics | google:매일경제#2f680011 | aen1,aen3
+2026-12-28 14:36 | s-journal.co.kr | 삼성바이오로직스, 11년 연속 JP모건 헬스케어 콘퍼런스 참가 | https://www.s-journal.co.kr/news/articleView.html?idxno=46826 | a7,ax2
+2026-12-28 14:32 | kihoilbo.co.kr | 삼성바이오로직스, 2027 JP모건 헬스케어 콘퍼런스 참여 | https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045411 | a7,ax2
+2026-12-28 14:32 | 비즈니스포스트 | 삼성바이오로직스 JP모건 헬스케어 콘퍼런스 참가, 존 림 성장전략 공개... | https://www.businesspost.co.kr/BP?command=article_view&num=455414 | a7,ax2
+2026-12-28 14:30 | 아시아타임즈 | '바이오시밀러 강자' 삼성바이오에피스, 신약 개발사로 체질 전환 속도 | https://www.asiatime.co.kr/article/20261228500299 | a10,ax2,ax5
+2026-12-28 14:24 | smedaily.co.kr | 삼성바이오로직스, JP모건 콘퍼런스 참가 | http://www.smedaily.co.kr/news/articleView.html?idxno=368121 | a7,ax2
+2026-12-28 14:21 | polinews.co.kr | 삼성바이오로직스, JP모건 헬스케어 콘퍼런스 11년 연속 참가 | https://www.polinews.co.kr/news/articleView.html?idxno=751771 | a7,ax2
+2026-12-28 14:19 | 파이낸셜뉴스 | KOSPI Falls 1.7% as Semiconductor Investor Sentiment Weakens; Institutions Net Buy in the 1 Trillion Won Range [fn Afternoon Market] | google:파이낸셜뉴스#50148418 | aen3
+2026-12-28 14:18 | 잡포스트 | 삼성바이오로직스 146만3000원…JP모건 행사서 성장 전략 발표 | https://www.job-post.co.kr/news/articleView.html?idxno=248114 | a7,ax2
+2026-12-28 14:10 | 더파마뉴스 | Korean biotech CHA AI Healthcare ships first hair-loss product to Japan | google:더파마뉴스#dd5c2019 | aen3
+2026-12-28 14:04 | 뉴스필드 | Samsung Electronics cites game streaming and home loans in probe into researcher's death… Bereaved family protests | google:뉴스필드#cde3d14f | aen13
+2026-12-28 14:00 | e코노미톡뉴스 | 삼성바이오로직스, JP모건서 ‘초격차’ 전략 공개… 223억달러 수주 넘어선다 | https://www.economytalk.kr/news/articleView.html?idxno=426126 | a7,ax2
+2026-12-28 13:58 | 잡포스트 | 삼성에피스홀딩스 45만2500원…키트루다 시밀러 개발 진행 | https://www.job-post.co.kr/news/articleView.html?idxno=248074 | a9,ax3,ax4
+2026-12-28 13:56 | RiauPagi.com | PT Tunggal Perkasa Plantations Sikapi Curah Hujan yang Semakin Meningkat, ADM Victor Aybund: Bersih-bersih Saluran Air untuk Antisipasi Banjir | google:RiauPagi.com#43a6b372 | aid8
+2026-12-28 13:48 | 뉴스락 | 삼성물산-제일모직 합병비율 손배소송서 소액주주 패소 확정 | http://www.newslock.co.kr/news/articleView.html?idxno=143553 | a1
+2026-12-28 13:42 | 뉴데일리경제 | 글로벌 빅파마와 나란히 핵심 무대에 … 삼성바이오로직스, JP모건 '11년 연속' 초청 | https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850215.html | a7,ax2
+2026-12-28 13:42 | insight.co.kr | 글로벌 빅파마와 어깨 나란히... 삼성바이오로직스, JP모건 핵심 무대 선다 | https://www.insight.co.kr/news/587714 | a7,ax2
+2026-12-28 13:28 | RiauAktual.com | 428 Petani Sawit Rokan Hulu Kantongi Sertifikat RSPO, Raih Tambahan Pendapatan Rp1,4 Miliar | google:RiauAktual.com#6fc0c84e | aid8
+2026-12-28 13:20 | 베타뉴스 | 삼성바이오로직스, 내년 1월 JP모건 헬스케어 콘퍼런스서 중장기 전략 발표 | https://www.betanews.net/article/view/beta202612280034 | a7,ax2
+2026-12-28 13:18 | 더파마뉴스 | Korean biotech Quracle to discuss licensing four drug candidates at JPM Week | google:더파마뉴스#1d498b1b | aen3
+2026-12-28 13:18 | 더파마뉴스 | Korean biotech TiumBio to discuss further merigolix licensing at JPMorgan conference | google:더파마뉴스#7af80c8f | aen3
+2026-12-28 13:18 | 더파마뉴스 | Korean biotech AprilBio to pitch pipeline, discuss licensing at JPM conference | google:더파마뉴스#f7c3b1f4 | aen3
+2026-12-28 13:16 | RiauAktual.com | Kapolda Riau Soroti Karhutla hingga Konflik Lahan, Minta Semua Elemen Bersinergi | google:RiauAktual.com#e4668ebb | aid9
+2026-12-28 13:08 | 매일경제 | Samsung Electronics' 2027 Sale Festa Covers 23 Categories, Including Smartphones | google:매일경제#e0684b01 | aen1
+2026-12-28 13:01 | 중앙일보 | 삼성바이오, 11년 연속 JPM 참가…노보·릴리 등과 나란히 발표 | https://www.joongang.co.kr/article/25491288 | ax2
+2026-12-28 12:54 | HaiSawit | Harga TBS Sawit Swadaya Riau Periode 2–8 Desember 2026 Turun, Berikut Daftarnya | google:HaiSawit#739456b4 | aid2,aid8
+2026-12-28 12:40 | SuluhOnline | PT TPP Bersama Pemerintah dan Warga Bersihkan Saluran Air | google:SuluhOnline#791d6d1d | aid2
+2026-12-28 12:22 | globalepic.co.kr | 삼성바이오로직스, JP모건 헬스케어 콘퍼런스서 기업발표… 11년 연속 초청 | https://www.globalepic.co.kr/view.php?ud=2026122812210438724ee4ea3d05_29 | a7,ax2
+2026-12-28 12:18 | koreabiomed.com | Samsung Biologics to unveil growth strategy at 2027 J.P. Morgan Healthcare Conference | https://www.koreabiomed.com/news/articleView.html?idxno=34330 | a8,aen3
+2026-12-28 12:10 | 더파마뉴스 | Korean drugmaker Daewoong reports 2.9% drop in fasting glucose in Seoul pilot | google:더파마뉴스#df545ec2 | aen3
+2026-12-28 12:04 | delighti.co.kr | 삼성바이오로직스, 2027 JP모건 헬스케어 콘퍼런스 참가…글로벌 협력 확대 | https://www.delighti.co.kr/news/articleView.html?idxno=127448 | a7,ax2
+2026-12-28 12:04 | cbci.co.kr | 삼성바이오로직스, 11년 연속 JP모건 헬스케어 콘퍼런스 그랜드볼룸 발표 | https://www.cbci.co.kr/news/articleView.html?idxno=639534 | a7,ax2
+2026-12-28 12:02 | datanews.co.kr | 삼성바이오로직스, JP모건 헬스케어 콘퍼런스서 중장기 성장 전략 공개 | http://www.datanews.co.kr/news/article.html?no=148370 | a7,ax2
+2026-12-28 12:01 | Seoul Economic Daily | Fine Dust Forecasts Alone Save 100 Billion Won in Emergency Care Yearly | google:Seoul Economic Daily#c688c70b | aen2
+2026-12-28 11:56 | lcnews.co.kr | 삼성바이오로직스, JP모건서 중장기 사업 전략 발표 | https://www.lcnews.co.kr/news/articleView.html?idxno=213719 | a7,ax2
+2026-12-28 11:43 | Chosunbiz | KOSPI falls on foreign selling and chip concerns as KOSDAQ rises | google:Chosunbiz#deac1bbb | aen3
+2026-12-28 11:40 | 전자신문 | 삼성바이오로직스, 11년 연속 JPMHC 핵심 무대 선다…존 림 대표 '초격차' 전략 공개 | https://www.etnews.com/20261228000217 | a7,ax2
+2026-12-28 11:39 | Sawitku | Walhi Ungkap Aktivitas Latihan Militer di Lahan Konsesi Pemasok RAPP - Sawitku Id | google:Sawitku#b78dab8a | aid10
+2026-12-28 11:38 | klikmx.com | Hutan Gundul di Kawasan PHR: Ketika Kepentingan Ekonomi Mengancam Alam dan Habitat Harimau | google:klikmx.com#e1c4f9a0 | aid9
+2026-12-28 11:37 | SBSBiz | 삼성바이오로직스, JP모건 헬스케어 11년 연속 참가…글로벌 수주 확대 나선다 | https://biz.sbs.co.kr/article_hub/20000355296?division=NAVER | a7,ax2
+2026-12-28 11:32 | 이코노미사이언스 | 삼성바이오로직스, 항체에서 펩타이드까지…글로벌 CDMO 영토 넓힌다 | https://www.e-science.co.kr/news/articleView.html?idxno=143212 | a7,ax2
+2026-12-28 11:30 | apnews.kr | 빅파마와 어깨 나란히…삼성바이오, JPMHC서 '초격차' 청사진 펼친다 | https://www.apnews.kr/news/articleView.html?idxno=3054649 | ax2
+2026-12-28 11:26 | Korea Biomedical Review | [2026 Year in Review] After a mixed 2026, Korean drugmakers await FDA decisions on liver cancer and reflux drugs | google:Korea Biomedical Review#bb8b5a8b | aen4
+2026-12-28 11:24 | 서울신문 | 삼성바이오로직스, JP모건 헬스케어 11년 연속 초청…글로벌 CDMO ‘초격차’ 굳힌다 | https://www.seoul.co.kr/news/society/health-medical/2026/12/28/20261228500077?wlog_tag3=naver | a7,ax2
+2026-12-28 11:22 | The Economic Times | Hackers breached Samsung Electronics' systems by infiltrating vendor: South Korean MP | google:The Economic Times#461cdd16 | aen13
+2026-12-28 11:21 | 한국경제 | 삼성바이오로직스, JP모간서 글로벌 성장 전략 공개 | https://www.hankyung.com/article/202612285166i | a7,ax2
+2026-12-28 11:15 | 내외경제TV | Samsung Biologics to present at JPM 2027 — NBNTV Global | google:내외경제TV#69f74c01 | aen3
+2026-12-28 11:10 | 더파마뉴스 | Korean biotech CG MedTech targets higher profits in 2027 with in-house production, CDMO | google:더파마뉴스#a5d46877 | aen3
+2026-12-28 11:10 | 더파마뉴스 | Korean drugmaker Hugel wins toxin and filler approvals in Turkey and Brazil | google:더파마뉴스#038b3c06 | aen3
+2026-12-28 11:10 | 뉴시안 | [Biz 포커스] 삼성바이오, ‘2027 JPMHC’ 출격…“경쟁력 과시·성장 전략 모색” | https://www.newsian.co.kr/news/articleView.html?idxno=103952 | ax2
+2026-12-28 11:06 | 삼성물산 뉴스룸 | Hot Moments Come Together to Make a Shining Record: Hot Rolled Steel Group | google:삼성물산 뉴스룸#cdfb253f | aen1
+2026-12-28 11:04 | 한스경제 | 존림 대표 JP모건 출격…삼성바이오로직스의 내년 청사진은 | http://www.hansbiz.co.kr/news/articleView.html?idxno=898638 | a7,ax2
+2026-12-28 11:02 | 인더스트리뉴스 | 삼성바이오, JP모건 헬스케어 콘퍼런스서 2027년 사업계획 공개 | https://www.industrynews.co.kr/news/articleView.html?idxno=92343 | ax2
+2026-12-28 10:58 | goodkyung.com | [굿모닝! 28일 제약바이오 소식] 대웅제약·DK센텔리안·삼성바이오·셀트리온 | https://www.goodkyung.com/news/articleView.html?idxno=294883 | ax2
+2026-12-28 10:57 | 파이낸셜뉴스 | 美 생산기지 넓히는 삼성바이오...내년 JP모건서 청사진 공개 | https://www.fnnews.com/news/202612280903341786 | ax2
+2026-12-28 10:56 | 파이낸셜뉴스 | Samsung Biologics to Detail U.S. Expansion Plans at JPMorgan Healthcare Conference | google:파이낸셜뉴스#3a3885ad | aen3
+2026-12-28 10:50 | 뉴스락 | 삼성바이오로직스, JP모건 콘퍼런스 참가…중장기 전략 제시 | http://www.newslock.co.kr/news/articleView.html?idxno=143521 | a7,ax2
+2026-12-28 10:47 | Chosunbiz | Gwangju redevelopment project considers Samsung C&T amid higher cost concerns | google:Chosunbiz#4ffb8dae | aen1
+2026-12-28 10:42 | 포쓰저널 | 사진 찍어 올리면 AI가 분류..아파트 하자관리의 진화 | http://www.4th.kr/news/articleView.html?idxno=2124990 | a1,a3
+2026-12-28 10:40 | businessplus.kr | [제약·바이오 브리핑]삼성바이오로직스·셀트리온·휴젤·대웅제약 | https://www.businessplus.kr/news/articleView.html?idxno=122140 | a7,ax2
+2026-12-28 10:38 | smedaily.co.kr | 경쟁 없는 재건축 수주전 논란 | http://www.smedaily.co.kr/news/articleView.html?idxno=368093 | a1,a3
+2026-12-28 10:37 | 머니투데이 | Biotech stocks rally as chip shares lose momentum; JPM Healthcare Conference puts AI in the spotlight | google:머니투데이#892d5f8c | aen3,aen5
+2026-12-28 10:26 | press9.kr | 바이넥스, 삼성에피스 '에피스클리' 브라질 GMP 인증 | https://www.press9.kr/news/articleView.html?idxno=91089 | ax3
+2026-12-28 10:24 | 바이오타임즈 | 삼성바이오로직스, 연 매출 5조 원 눈앞∙∙∙이익률∙신규 수주∙6공장 변수 | https://www.biotimes.co.kr/news/articleView.html?idxno=37274 | a7,ax2
+2026-12-28 10:21 | 헤럴드경제 | Kospi hovers near 5,200 with 3 sessions left; rare-earth stocks surge to daily limit | google:헤럴드경제#c18a6327 | aen3
+2026-12-28 10:12 | 비즈니스코리아 | Samsung Biologics to Reveal Super-Gap Strategy | https://www.businesskorea.co.kr/news/articleView.html?idxno=284723 | a8,aen3
+2026-12-28 10:10 | 더파마뉴스 | Korean biotech iBeam Technology to supply custom IVM-FS to Sungkyunkwan University | google:더파마뉴스#d441b3d2 | aen3
+2026-12-28 10:10 | livebiz.today | 삼성바이오, 내년 1월 JP모건 헬스케어 11년 연속 참가 '3대축 성장 전략' 발표 | https://www.livebiz.today/news/articleView.html?idxno=208097 | ax2
+2026-12-28 10:01 | 파이낸셜뉴스 | FN Morning Market Update: Chip Weakness Pushes KOSPI Below 5,200 Despite Foreign and Institutional Buying | google:파이낸셜뉴스#a653672c | aen3
+2026-12-28 10:00 | ddaily.co.kr | 삼성바이오로직스, JP모건 헬스케어 참가…‘초격차’ 전략 공개 | https://www.ddaily.co.kr/page/view/2026122808573087916 | a7,ax2
+2026-12-28 09:59 | 매일경제 | China rolls out red carpet for Korean biotech firms | google:매일경제#041df30b | aen5
+2026-12-28 09:53 | 이데일리 | 삼성바이오로직스, 내년 JP모건 헬스케어 출격…11년 연속 초청 | https://www.edaily.co.kr/News/Read?newsId=02266486645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | a7,ax2
+2026-12-28 09:52 | 머니투데이 | Samsung Biologics Logistics to Attend JPMorgan Healthcare Conference… “Uncovering Global Business Opportunities” | google:머니투데이#7b4c4cd6 | aen3
+2026-12-28 09:52 | 머니투데이 | 삼성바이오로직스, JP모건헬스케어 참가…"글로벌 사업기회 발굴" | https://www.mt.co.kr/thebio/2026/12/28/2026122809491916878 | a7,ax2
+2026-12-28 09:52 | 아시아타임즈 | 삼성바이오로직스, 11년 연속 JPM 참가…'초격차' 성장 전략 제시 | https://www.asiatime.co.kr/article/20261228500043 | a7,ax2
+2026-12-28 09:51 | 데일리안 | "도약에서 초격차로"…삼성바이오로직스, JP모건서 내년 사업 구상 밝힌다 | https://www.dailian.co.kr/news/view/1732496/?sc=Naver | a7,ax2
+2026-12-28 09:50 | pharmnews.com | 삼성바이오로직스, 내년 1월 JP모건 헬스케어 콘퍼런스 참가 | https://www.pharmnews.com/news/articleView.html?idxno=309321 | a7,ax2
+2026-12-28 09:50 | startuptoday.co.kr | [Weekly 제약·바이오] 삼성바이오로직스·GC녹십자·중외제약·심평원 | https://www.startuptoday.co.kr/news/articleView.html?idxno=823128 | a7,ax2
+2026-12-28 09:47 | 조선비즈 | 삼성바이오로직스 “JP모건 헬스케어 행사서 초격차 전략 발표” | https://biz.chosun.com/science-chosun/bio/2026/12/28/2QZZIMKPUBFERJ4TQFB2ETIQZQ/?utm_source=naver&utm_medium=original&utm_campaign=biz | a7,ax2
+2026-12-28 09:46 | Chosunbiz | Samsung Biologics to outline strategy at JPMorgan Healthcare Conference | google:Chosunbiz#aacd5b3a | aen3
+2026-12-28 09:40 | en.yna.co.kr | Samsung Biologics to introduce future biz strategy at JP Morgan Healthcare Conference next month | https://en.yna.co.kr/view/AEN20261228001700320?input=2106m | a8,aen3
+2026-12-28 09:39 | 뉴스1 | U.S. Semiconductor Rules Weigh on KOSPI, Which Slips Below 5,200; Samsung and SK Hynix Fall Around 1% | google:뉴스1#d8e1c363 | aen1,aen3
+2026-12-28 09:37 | 연합뉴스 | 삼성바이오, 내년 JP모건 헬스케어 참가…11년 연속 | https://www.yna.co.kr/view/AKR20261228028100017?input=1195m | ax2
+2026-12-28 09:36 | 서울경제TV | 삼성바이오로직스, JP모건 11년 연속 초청…중장기 전략 공개 예정 | https://www.sentv.co.kr/article/view/sentv202612280032 | a7,ax2
+2026-12-28 09:35 | 매일경제 | KOSPI Opens 1.4% Lower as Foreigners, Institutions Sell 350 Billion Won | google:매일경제#9c1efd13 | aen1,aen3
+2026-12-28 09:34 | 아시아경제 | Samsung Biologics to Participate in 2027 J.P. Morgan Healthcare Conference | google:아시아경제#042fa6be | aen3
+2026-12-28 09:34 | 스트레이트뉴스 | 삼성바이오로직스, JP모건서 글로벌 CDMO 확장 전략 제시 | https://www.straightnews.co.kr/news/articleView.html?idxno=318647 | a7,ax2
+2026-12-28 09:34 | catchnews.kr | “비만약 원료 ‘펩타이드 CDMO’로 확장” 삼성바이오로직스, 1월 JPMHC서 글로벌 수주전 | https://www.catchnews.kr/news/articleView.html?idxno=132070 | a7,ax2
+2026-12-28 09:33 | 매일경제 | Korean fast-fashion brands look overseas as Uniqlo regains domestic dominance | google:매일경제#0457243a | aen1
+2026-12-28 09:33 | Koreabizwire | From Skims to Emerging Labels, South Korea’s Fashion Market Looks Abroad | google:Koreabizwire#4e4a73d2 | aen1
+2026-12-28 09:30 | 데일리한국 | 삼성바이오로직스, JPM 11년 연속 초청…중장기 성장 전략 발표 | https://daily.hankooki.com/news/articleView.html?idxno=1439186 | a7,ax2
+2026-12-28 09:28 | 아시아경제 | Everland Winter Festival Draws "Open-Run" Crowds as Chiikawa Collaboration Boosts Visitors 20% | google:아시아경제#55b1ddb3 | aen1
+2026-12-28 09:24 | 비즈니스코리아 | 삼성바이오로직스, JPMHC 참가 초격차 전략 발표 | https://www.businesskorea.co.kr/news/articleView.html?idxno=284717 | a7,ax2
+2026-12-28 09:20 | 파이낸셜뉴스 | South Korea's KOSPI May Dodge Ex-Dividend Drop Tomorrow as Brokerages Urge Sector Rotation | google:파이낸셜뉴스#62b89ac0 | aen1
+2026-12-28 09:20 | 뉴시스 | "11년 연속 공식초청"…삼성바이오, 'JP모건' 뜬다 | https://www.newsis.com/view/NISX20261228_0003925304 | ax2
+2026-12-28 09:19 | 매일경제 | Samsung chief to host New Year’s dinner with affiliate heads | google:매일경제#8c2bde5f | aen1
+2026-12-28 09:19 | 뉴스1 | 삼성바이오로직스, 내년 JP모건서 '초격차 CDMO' 전략 공개 | https://www.news1.kr/bio/pharmaceutical-bio/6399851 | a7,ax2
+2026-12-28 09:18 | 파이낸셜포스트 | 삼성바이오로직스, JP모건서 글로벌 CDMO 경쟁력 알린다 | https://www.financialpost.co.kr/news/articleView.html?idxno=308998 | a7,ax2
+2026-12-28 09:18 | 핀포인트뉴스 | 삼성바이오로직스, 2027 JP모건 헬스케어 콘퍼런스 참가…중장기 성장 전략 공개 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=518212 | a7,ax2
+2026-12-28 09:16 | Chosunbiz | KOSPI opens over 1% lower as US chip export bill weighs on stocks | google:Chosunbiz#bead686d | aen3
+2026-12-28 09:13 | 데일리팜 | 데일리팜코리아, 데일리팜 영문뉴스, dailypharmkorea | google:데일리팜#72372823 | aen4
+2026-12-28 09:10 | 더파마뉴스 | Korean AI firm Lunit selected for Egypt’s national breast cancer screening program | google:더파마뉴스#f390deb8 | aen3
+2026-12-28 09:10 | biospectator.com | 삼성바이오로직스, 'JPM 헬스케어 컨퍼런스' 2027 참가 | https://www.biospectator.com/view/news_view.php?varAtcId=30831 | a7,ax2
+2026-12-28 09:08 | press9.kr | 삼성바이오로직스, JP모건 핵심 무대서 글로벌 성장전략 공개 | https://www.press9.kr/news/articleView.html?idxno=91064 | a7,ax2
+2026-12-28 09:02 | medipana.com | 삼성바이오로직스, JPM 11년 연속 공식 초청 | https://www.medipana.com/news/articleView.html?idxno=425182 | a7,ax2
+2026-12-28 09:02 | 연합인포맥스 | 삼성바이오, JP모건 헬스케어 참가…중장기 성장 전략 제시 | https://news.einfomax.co.kr/news/articleView.html?idxno=4451412 | ax2
+2026-12-28 09:00 | housingherald.co.kr | 재개발 재건축 시공자 수의계약 방관하더니…이제 와서 입찰담합 씌우나 | https://www.housingherald.co.kr/news/articleView.html?idxno=63815 | a1
+2026-12-28 08:56 | 파이낸셜투데이 | 삼성바이오로직스, ‘2027 JP모건 헬스케어 콘퍼런스’ 11년 연속 초청…핵심 무대서 발표 | http://www.ftoday.co.kr/news/articleView.html?idxno=372966 | a7,ax2
+2026-12-28 08:54 | 헤럴드경제 | Everland visits jump 20% after 'Chiikawa' winter festival launch | google:헤럴드경제#d6e199ac | aen1
+2026-12-28 08:52 | 한국정경신문 | 삼성바이오로직스, JP모건서 내년 성장 전략 제시 | https://kpenews.com/View.aspx?No=4375971 | a7,ax2
+2026-12-28 08:41 | 헤럴드경제 | Samsung Biologics invited to JP Morgan Healthcare Conference for 11th consecutive year | google:헤럴드경제#d6072486 | aen3
+2026-12-28 08:22 | 글로벌이코노믹 | [개장 전 주요 공시] 삼성물산·IPARK현대산업개발·SK스퀘어·자이에스앤디 등 | https://www.g-enews.com/view.php?ud=202612280808016535923c501012_1 | a1
+2026-12-28 08:02 | 딜사이트 | 서울 정비사업 91% 수의계약…공정위, 건설사 담합 겨눈 칼끝 | https://dealsite.co.kr/articles/175297 | a1
+2026-12-28 07:58 | public25.com | [코스피·코스닥, SK하이닉스 GS건설 삼성물산 IPARK현대산업개발 우리은행 파두 금호건설 시노펙스등 24일 주요공시] | https://www.public25.com/news/articleView.html?idxno=61002 | a1
+2026-12-28 07:31 | 헤럴드경제 | Lee Jae-yong to host New Year's dinner for Samsung presidents on Jan. 2 | google:헤럴드경제#04274afa | aen1
+2026-12-28 07:00 | Seoul Economic Daily | From Obesity Drugs to Cancer Therapies, K-Bio Widens China Partnerships | google:Seoul Economic Daily#3c306d90 | aen4,aen5
+2026-12-28 07:00 | Seoul Economic Daily | K-Bio Joins Cancer Combination Therapy Race for $326 Billion Market | google:Seoul Economic Daily#5024b389 | aen4
+2026-12-28 05:47 | 조선일보 | Fierce Customer Satisfaction Race Sees 11 Industries Swap Leaders | google:조선일보#e2668c3c | aen1
