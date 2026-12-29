@@ -1,256 +1,256 @@
-# collected: 2026-12-29 07:30 KST
-# window: 2026-12-28 00:00 ~ 2026-12-29 07:30 KST
+# collected: 2026-12-30 07:30 KST
+# window: 2026-12-29 00:00 ~ 2026-12-30 07:30 KST
 # part 4 of 5, lines: 250
 # format: date | media | title | url | tags
 # note: 직전 날짜 정기 수집본에 이미 실린 기사는 이 목록에서 제외되어 있음
 
-2026-12-28 16:06 | 인천일보 | [사설] 회기 마지막까지 국회 책무 다해야 | https://www.incheonilbo.com/news/articleView.html?idxno=1340294 | b15,b42
-2026-12-28 16:06 | 이데일리 | DL노조, '오후 10시 직원 심야 소집' 이해욱 DL 회장 고발 | https://www.edaily.co.kr/News/Read?newsId=03532566645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | b17?
-2026-12-28 16:05 | ESG News | Germany Passes 3 Million Battery Storage Systems | google:ESG News#2402b755 | bgb4
-2026-12-28 16:05 | 이뉴스투데이 | 진천군·우석대, 탄소중립 지원센터 운영 업무협약 | http://www.enewstoday.co.kr/news/articleView.html?idxno=2509150 | b1
-2026-12-28 16:05 | 뉴스1 | 송옥주, 관계성 범죄 피해자 보호 11개 법안 발의…"위해 우려도 구속" | https://www.news1.kr/local/gyeonggi/6400519 | b42
-2026-12-28 16:04 | 스트레이트뉴스 | 철도·고속도로 따라 전력망 깐다… '레일에너지웨이' 추진 본격화 | https://www.straightnews.co.kr/news/articleView.html?idxno=318706 | b5
-2026-12-28 16:04 | 국제뉴스 | 강화군, 민간업체·공무원 대상 산업재해 예방 교육 실시 | https://www.gukjenews.com/news/articleView.html?idxno=3794522 | b20
-2026-12-28 16:04 | 중앙이코노미뉴스 | 경상원, 안전보건경영 국제표준 'ISO 45001' 인증 취득…선제적 '안전경영' 선도 | https://www.joongangenews.com/news/articleView.html?idxno=573841 | b20
-2026-12-28 16:04 | 한국경제 | 194㎞ 도보행진 마친 장동혁…"아이들 위해 행동할 때" | https://www.hankyung.com/article/202612286012H | b42
-2026-12-28 16:04 | 서울신문 | ‘심야 소집’ 이해욱 회장 노조도 고소…DL 계열사 괴롭힘 신고 31건 | https://www.seoul.co.kr/news/society/2026/12/28/20261228500177?wlog_tag3=naver | b17?
-2026-12-28 16:03 | 더구루 | [영상] 유럽 이어 캐나다군도 현대차 ‘스팟’ 군사 활용 검증 | https://www.theguru.co.kr/news/article.html?no=111586 | sw
-2026-12-28 16:00 | weeklytoday.com | [위클리오늘] 경상원, 안전보건경영시스템(ISO 45001) 인증 현판식 진행 | http://www.weeklytoday.com/news/articleView.html?idxno=807056 | b20
-2026-12-28 16:00 | newstomato.com | (2026 증시 결산)자본시장 개혁 이면, 꽉 막힌 상장·퇴출 | http://www.newstomato.com/ReadNews.aspx?no=1325516&inflow=N | b27
-2026-12-28 16:00 | 스마트투데이 | [2027 산업 대전망] ①10년 만에 최대 수출 앞둔 韓 자동차…내년엔 생산... | https://www.smarttoday.co.kr/ko-kr/articles/114937 | b42
-2026-12-28 16:00 | YTN | '과잠' 이어 '교복' 행진...김민석 "탄핵 역풍 심각" [정치ON] | https://www.ytn.co.kr/_ln/0101_202612281600568458 | b42
-2026-12-28 15:59 | 더구루 | 현대트랜시스, 기아와 손잡고 인도 안드라프라데시에 '인재 요람' 기술교육원 구축 | https://www.theguru.co.kr/news/article.html?no=111584 | sw
-2026-12-28 15:57 | 경향신문 | 전자제품 속 희토류, 버리지 않고 다시 쓰려면…“재활용 ‘무게’ 중심서 벗어나야” | https://www.khan.co.kr/article/202612281557001 | b6
-2026-12-28 15:57 | imaeil.com | 추경호 "TK 행정통합 내년 상반기 매듭…신공항은 국가 주도해야" | https://www.imaeil.com/page/view/2026122814505989893 | b42
-2026-12-28 15:57 | 더팩트 | [단독] 인천공항 자회사 임금 체불 지속… 지급 회피 논란까지 | https://news.tf.co.kr/read/economy/2406129.htm | b17?
-2026-12-28 15:56 | todayenergy.kr | [2026 전력·원자력 결산] 메가프로젝트 전력수요 ‘관심’…원전 확대 바람 불어 | https://www.todayenergy.kr/news/articleView.html?idxno=307582 | b42,b5
-2026-12-28 15:56 | nbntv.co.kr | 전국도시형소공인연합회, 소공인 산업안전 강화…예방 캠페인 전개 | https://www.nbntv.co.kr/news/articleView.html?idxno=4029811 | b20
-2026-12-28 15:56 | mediawatch.kr | [미디어 이슈] ‘한국은행 세금 운영’ 李 발언 논란… 청와대 해명에도 노조 반발 격화 | https://www.mediawatch.kr/news/article.html?no=262271 | b17?
-2026-12-28 15:55 | 서울신문 | 청년은 경력 쌓고 기업은 인재 얻고…마포형 인턴십 신설 | https://www.seoul.co.kr/news/publicnews/2026/12/28/20261228500168?wlog_tag3=naver | b16
-2026-12-28 15:55 | 파이낸셜뉴스 | '직원 심야 소집' 이해욱 DL그룹 회장 피고발…건설노조 셧다운 경고 | https://www.fnnews.com/news/202612281336544129 | b17?
-2026-12-28 15:52 | 뉴스펭귄 | [2027 기후·멸종숙제] ① 빈손 국제기후총회, 한국 서약만 앞장 감축은 뒷줄 | https://www.newspenguin.com/news/articleView.html?idxno=22641 | b11
-2026-12-28 15:49 | 뉴스1 | 여당 행안위, 국힘에 "지방세 감면 일몰법 볼모삼지 말라…필버 중단을... | https://www.news1.kr/politics/assembly/6400488 | b42?
-2026-12-28 15:48 | 이코노믹리뷰 | 영암군, 조직개편…미래산업·지역소멸 대응 강화 | https://www.econovill.com/news/articleView.html?idxno=762489 | b6
-2026-12-28 15:48 | 국제뉴스 | 송옥주, '스토킹·가정폭력'에 철퇴…피해자 보호 11법 발의 | https://www.gukjenews.com/news/articleView.html?idxno=3794501 | b42
-2026-12-28 15:46 | jnilbo.com | 전남광주시, 세계 지방정부 환경협의회 '이클레이' 유치 | https://www.jnilbo.com/news/articleView.html?idxno=90000099730 | b6
-2026-12-28 15:46 | SBS | [인터뷰] 박성준 "조희대 탄핵심판 시계 돌고 있다…이제 하나하나 짚어 볼 시간" | https://news.sbs.co.kr/news/endPage.do?news_id=N1008912778&plink=ORI&cooper=NAVER | b42
-2026-12-28 15:46 | 서울경제TV | DL이앤씨 노조, ‘심야 소집 갑질’ 이해욱 회장 고소 | https://www.sentv.co.kr/article/view/sentv202612280151 | b17?
-2026-12-28 15:44 | 아주경제 | 이기형 김포시장, 지역 국회의원과 맞손...436억 원 추가 확보 총력 | https://www.ajunews.com/view/20261228153025268 | b42
-2026-12-28 15:44 | 핀포인트뉴스 | AI 전력난에 원전 몸값 급등…한전KPS·우진에 눈여겨 봐라 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=518405 | b5
-2026-12-28 15:44 | 한국일보 | 김민석 "청년에게 가장 시급한 건 일자리"… 탄핵·인사 후폭풍에 2030 이탈 막기 나선 당정-정치ㅣ한국일보 | https://www.hankookilbo.com/news/article/A2026122815220001032?did=NA | b15
-2026-12-28 15:44 | 공감신문 | 김민석 '청년 문제에 국가 명운 걸려'…청년들 '알바·창업 보호' 요구 | https://www.gokorea.kr/news/articleView.html?idxno=890763 | b15
-2026-12-28 15:41 | KBC뉴스 | 전남광주특별시, 이클레이(ICLEI) 한국사무소 유치 확정 | https://www.ikbc.co.kr/article/view/kbc202612280043 | b6
-2026-12-28 15:40 | 이데일리 | [포토] '마포형 청년 인턴십 일자리 사업' 추진 | https://www.edaily.co.kr/News/Read?newsId=03407926645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | b16
-2026-12-28 15:40 | 블로터 | [거버넌스 리포트] LG, 집중투표제 원년…생건·엔솔 셈법에 쏠린 눈 | https://www.bloter.net/news/articleView.html?idxno=682524 | b27
-2026-12-28 15:40 | 세계일보 | DL이앤씨 노조, 이해욱 회장 ‘강요 혐의’ 고발… “직접 사과하고 경영서 물러나라” | https://www.segye.com/newsView/20261228511356?OutUrl=naver | b17?
-2026-12-28 15:38 | ilyosisa.co.kr | <윤준 대표의 부동산 판 읽기> 강남의 주인이 바뀌는 시장 | https://www.ilyosisa.co.kr/news/article.html?no=259795 | b42
-2026-12-28 15:36 | MaxPreps | Keniyah Green's Stat Leader Rankings | google:MaxPreps#857d734c | bgb6
-2026-12-28 15:34 | 파이낸셜뉴스 | Food Firms Make Packaging the New Competitive Front | google:파이낸셜뉴스#965d90f4 | bgb7
-2026-12-28 15:34 | 아주경제 | 청해부대 임무 구역 확대 본회의 처리 임박…대이란 외교 '과제' | https://www.ajunews.com/view/20261228091746784 | b42
-2026-12-28 15:34 | 파이낸셜뉴스 | 잘 만든 식품 넘어 잘 만든 '포장'으로…식품업계 새 경쟁축 | https://www.fnnews.com/news/202612221418567913 | b8
-2026-12-28 15:33 | 뉴시스 | 울산 폐기물 수거사업장서 60대 사망…중대재해법 수사 착수 | https://www.newsis.com/view/NISX20261228_0003926158 | b20
-2026-12-28 15:32 | 서울파이낸스 | 충남시민사회 "초광역특구법·메가프로젝트, 전력·환경 부담만 떠넘겨" - 서울파이낸스 | https://www.seoulfn.com/news/articleView.html?idxno=647004 | b5
-2026-12-28 15:32 | 매일일보 | [기획] 정부, 공급 늘리겠다더니 정비사업 '속도' 조절 | https://www.m-i.kr/news/articleView.html?idxno=2035929 | b41
-2026-12-28 15:32 | bizwnews.com | [금융 HOT 뉴스] “프리랜서 세금 덜 떼고, 카드공제는 그대로”… 2027년 달라지는 사장님 세금 | http://www.bizwnews.com/news/articleView.html?idxno=156741 | b42
-2026-12-28 15:31 | 뉴시스 | 삼정KPMG "탄소중립시대 전환금융 본격화…기업 자금조달 새 기회" | https://www.newsis.com/view/NISX20261228_0003926159 | b1
-2026-12-28 15:28 | ibabynews.com | [ESG 트렌드] 2027년부터 아파트 종이팩 분리배출 시행… 배출 방법 간소화 外 | https://www.ibabynews.com/news/articleView.html?idxno=159087 | b2
-2026-12-28 15:28 | aflnews.co.kr | 세종시의회, 출범 15주년 '만절필해'…행정수도 완성에 의정 역량 집중 | https://www.aflnews.co.kr/news/articleView.html?idxno=334505 | b42
-2026-12-28 15:28 | obsnews.co.kr | [99.9MHz]안광률 경기도의회 민주당 대표 "고통 분담으로 민생 예산 790억 확보… 역차별 없어야" | https://www.obsnews.co.kr/news/articleView.html?idxno=1548517 | b42
-2026-12-28 15:26 | 천지일보 | 돌아선 청년 민심 잡으려다… 與, 고용정책 '엇박자' | https://www.newscj.com/news/articleView.html?idxno=3461263 | b15
-2026-12-28 15:24 | 데일리안 | 무역휴전 연장 사흘 만에 美 압박 나선 中…"무역장벽 조사 완료" | https://www.dailian.co.kr/news/view/1732733/?sc=Naver | b24
-2026-12-28 15:23 | 경향신문 | “사회적 상속은 가족 넘어 다음 세대로 ‘가치’ 물려주는 것”···[만나듣다]⑯연구활동가 정건화 | https://www.khan.co.kr/article/202612281523001 | b6,sw
-2026-12-28 15:23 | 서울신문 | 기울어진 ‘노조 울타리’…조직률 공공 71.4% vs 민간 9.9% | https://www.seoul.co.kr/news/society/2026/12/28/20261228500154?wlog_tag3=naver | b15
-2026-12-28 15:22 | FreedomUnited | Call to end slavery in Libya | google:FreedomUnited#a63429ce | ben2,bgb2
-2026-12-28 15:22 | 서울경제TV | 영암군, 새해 조직개편 단행 "기업·이주민 지원 강화" | https://www.sentv.co.kr/article/view/sentv202612280145 | b6
-2026-12-28 15:22 | joseilbo.com | 국내주식 범위 넓히고 성과급은 '지수 대비'로…국민연금 적극 운용 이... | http://www.joseilbo.com/news/news_read.php?uid=582696&class=53&grp= | b27
-2026-12-28 15:20 | 에너지데일리 | [초점] 가습기살균제 배상기준 공개…사망 위자료 기준 4억원·신청기간 연장 | https://www.energydaily.co.kr/news/articleView.html?idxno=206572 | b15?
-2026-12-28 15:17 | ccdn.co.kr | 진천군·우석대학교, 탄소중립 실현 '맞손' | https://www.ccdn.co.kr/news/articleView.html?idxno=1120095 | b1
-2026-12-28 15:17 | ccdn.co.kr | 충남 서산시, 2026년 혁신 우수사례 7건 선정 | https://www.ccdn.co.kr/news/articleView.html?idxno=1120091 | b6?
-2026-12-28 15:16 | idaegu.com | 추경호 시장, “TK 행정통합 데드라인 내년 상반기...양질 일자리 많이 만들 것” | https://www.idaegu.com/news/articleView.html?idxno=668018 | b42
-2026-12-28 15:16 | ccdn.co.kr | 세종시의회, 정미년 새해 사자성어 '만절필해' 선정 | https://www.ccdn.co.kr/news/articleView.html?idxno=1120128 | b42
-2026-12-28 15:14 | pennmike.com | 자유북한방송, "코로나 팬데믹 이후 탈북자 9할 가까이 탈북 전 외부 라디오 청취 경험" | https://www.pennmike.com/news/articleView.html?idxno=135422 | b24
-2026-12-28 15:14 | ccreview.co.kr | 세종시의회, 새해 사자성어 '만절필해(萬折必海)' | https://www.ccreview.co.kr/news/articleView.html?idxno=366114 | b42
-2026-12-28 15:10 | 매일경제 | 대법원장 탄핵에 경남서도 5개大 학생총회…전세버스까지 동원 | https://www.mk.co.kr/article/12244156 | b42
-2026-12-28 15:08 | 한국경제 | 당정 "청년 취업 총력" 외쳤지만…여당서도 "말뿐인 대책" 우려 | https://www.hankyung.com/article/202612285735H | b15
-2026-12-28 15:08 | 국제뉴스 | 마포구, 청년 일자리 지원 강화…인턴 5명에 6개월 근무 기회 | https://www.gukjenews.com/news/articleView.html?idxno=3794444 | b16
-2026-12-28 15:07 | 데일리안 | 태림포장, 업계 최초 순환자원 인증 포장재 상용화 | https://www.dailian.co.kr/news/view/1732714/?sc=Naver | b6
-2026-12-28 15:06 | 아주경제 | 진보 4당 "일몰법 일괄 처리를…필리버스터 종결 협조 않겠다" | https://www.ajunews.com/view/20261228145759113 | b42
-2026-12-28 15:06 | news.bbsi.co.kr | 교직원공제회 노조·임직원, 지방이전 반대 야외 시위 돌입 | https://news.bbsi.co.kr/news/articleView.html?idxno=4127469 | b17?
-2026-12-28 15:06 | 에너지경제 | 정부, 한은 세종행 ‘보복 이전’ 의혹 일축…“허위사실 유포 수사 의뢰” | https://www.ekn.kr/web/view.php?key=20261228026048757 | b30?
-2026-12-28 15:05 | 블로터 | 상호금융 이어 예보도 세종 이전 반발…'금융위기 대응 약화' 우려 | https://www.bloter.net/news/articleView.html?idxno=682513 | b17?
-2026-12-28 15:04 | biztribune.co.kr | 태림포장, 순환자원 인증 골판지 박스 공급… 친환경 포장재 시장 확대 | http://www.biztribune.co.kr/news/articleView.html?idxno=365161 | b6
-2026-12-28 15:04 | bokuennews.com | 식품업계, 노동이슈 등 대응전략 모색 | http://www.bokuennews.com/news/article.html?no=289318 | b15,b20
-2026-12-28 15:04 | siminsori.com | 앰코코리아 송도공장 화학물질 누출…금속노조, 진상 규명 촉구 | https://www.siminsori.com/news/articleView.html?idxno=402987 | b17?
-2026-12-28 15:02 | 글로벌이코노믹 | 자사주 한도 풀어도 '제자리'…내년 1분기 소각·매입 여력株 주목 | https://www.g-enews.com/view.php?ud=202612281446471978923c501012_1 | b27
-2026-12-28 15:02 | 한경비즈니스 | 수협 노조도 총파업 카드···지방이전 반발, 연대투쟁으로 번지나 | https://magazine.hankyung.com/business/article/202612285952b | b17?
-2026-12-28 15:01 | 더구루 | 중국 ICY 테크, 'HBM 한계 극복' uHBM 아키텍처 개발 박차 | https://www.theguru.co.kr/news/article.html?no=111583 | sw
-2026-12-28 15:01 | 전자신문 | 日·홍콩 스테이블코인 영토 확장…韓은 첫발도 못 뗐다 | https://www.etnews.com/20261228000255 | b42
-2026-12-28 15:00 | OneFootball | CAMARA OFFER SENT! BALDE INTEREST DENIAL + MACCA CLAIM MADE! Liverpool Latest Transfer News | google:OneFootball#b3287a28 | bgb6
-2026-12-28 14:58 | 천지일보 | 연금연구회 "21개월간 합의안 0건… 국회연금특위 문 닫지 말라" | https://www.newscj.com/news/articleView.html?idxno=3461255 | b42
-2026-12-28 14:58 | seouland.com | [서울&] 청년의 첫 경력, 마포구가 지역기업과 함께 만듭니다 | http://www.seouland.com/arti/society/society_general/25232.html | b16
-2026-12-28 14:58 | kmaeil.com | 강화군, 산업재해 예방 역량 강화 교육 실시 | https://www.kmaeil.com/news/articleView.html?idxno=663573 | b20
-2026-12-28 14:58 | 더벨 | [더벨][자본시장 대전환 시동] MSCI 선진국지수, 원화 개방이 최대 관문 | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612231131106480104972 | b27,b29
-2026-12-28 14:58 | newstnt.com | 민선 9기 경기도 출범 6개월…재정위기 극복·광역교통망 확충에 집중 | https://www.newstnt.com/news/articleView.html?idxno=735763 | b42
-2026-12-28 14:57 | weekly.khan.co.kr | 내년부터 우유팩 종이함에 버리면 과태료 30만원?…사실 아니다 | https://weekly.khan.co.kr/article/202612281457001 | b13
-2026-12-28 14:56 | ESG경제 | [인사] 금융감독원 수석부원장에 안창국 전 금융위 상임위원 | https://www.esgeconomy.com/news/articleView.html?idxno=17930 | sw
-2026-12-28 14:56 | 전자신문 | 이차전지 재활용 음극재·텅스텐에 국가 품질기준 생긴다 | https://www.etnews.com/20261228000329 | b6
-2026-12-28 14:56 | SR타임스 | 공공기관 지방이전에 금융권 반발 확산…한은, 대응 TF 가동 | http://www.srtimes.kr/news/articleView.html?idxno=221451 | b17?
-2026-12-28 14:54 | 이코노믹리뷰 | 전남광주, 이클레이 한국사무소 유치 확정 | https://www.econovill.com/news/articleView.html?idxno=762466 | b6
-2026-12-28 14:53 | 세계일보 | 가습기살균제 사망자 위자료 4억원… 유가족 정신적 고통도 배상 | https://www.segye.com/newsView/20261228510041?OutUrl=naver | b15?
-2026-12-28 14:52 | dynews.co.kr | 진천군·우석대 진천캠퍼스, 탄소중립 실현 '맞손' | https://www.dynews.co.kr/news/articleView.html?idxno=880245 | b1
-2026-12-28 14:52 | cstimes.com | 태림포장, 대상에 '순환자원사용제품' 인증 골판지 박스 첫 공급 | https://www.cstimes.com/news/articleView.html?idxno=733510 | b6
-2026-12-28 14:52 | 아시아타임즈 | “대형 신작에 정책 지원까지”…게임업계 정미년 기대감 | https://www.asiatime.co.kr/article/20261228500343 | b42
-2026-12-28 14:51 | 이뉴스투데이 | 제16회 원자력 안전·진흥의 날···배경훈 "SMR 개발·실증 앞당겨야" | http://www.enewstoday.co.kr/news/articleView.html?idxno=2509098 | b5
-2026-12-28 14:50 | ESG News | Sweden Joins UN High Seas Treaty | google:ESG News#2808c19e | bgb11,bgb4
-2026-12-28 14:49 | 더구루 | 포스코인터, 케냐 8500만 달러 스마트 교통망 사업 수주 눈앞 | https://www.theguru.co.kr/news/article.html?no=111581 | sw
-2026-12-28 14:48 | 더구루 | 현대차, 쿠웨이트에 '세계 최대' 판매·서비스 복합 거점 오픈…포니로 맺은 50년 인연 '결실' | https://www.theguru.co.kr/news/article.html?no=111565 | sw
-2026-12-28 14:48 | bizwnews.com | 자사주 소각 시대에도…증권사, '성과급' 물량 챙긴다 | http://www.bizwnews.com/news/articleView.html?idxno=156210 | b27,b29
-2026-12-28 14:46 | ESG경제 | LIG D&A, 5000억 규모 신종자본증권 발행...K-방산 상생경영 박차 | https://www.esgeconomy.com/news/articleView.html?idxno=17929 | sw
-2026-12-28 14:46 | 서울경제 | 소방재정 늘리려다 지방세수 펑크 날 판…탄핵 정국에 월 1300억 원 증발 위기 | https://www.sedaily.com/article/20131663?ref=naver | b42
-2026-12-28 14:42 | 파이낸셜투데이 | ﻿[2026 산업결산-에너지] 정유는 웃고 석화는 울었다…갈라진 에너지산업 | http://www.ftoday.co.kr/news/articleView.html?idxno=372870 | b5
-2026-12-28 14:40 | autodaily.co.kr | 한국교직원공제회도 지방 이전 반대⋯300여명 여의도 본사 앞서 시위 | https://www.autodaily.co.kr/news/articleView.html?idxno=603263 | b17?
-2026-12-28 14:39 | TradingView | Google bars Gemini from helping crack encryption | google:TradingView#5161775b | bgb11
-2026-12-28 14:39 | 머니투데이 | "한은에 '발권력' 요구한 적 없다"...국토부, '보복 이전' 의혹 반박 | https://www.mt.co.kr/estate/2026/12/28/2026122813464051872 | b17?
-2026-12-28 14:38 | MTN | 보험사 해약환급금준비금 39조원 줄어든다…사업비 규제는 강화 | https://news.mtn.co.kr/article/2026122810540559707 | b27
-2026-12-28 14:38 | 메트로신문 | BNK금융, 부산·경남銀 통합 논의 속도…지역·노조 반발 과제 | https://www.metroseoul.co.kr/article/20261228500664 | b16?
-2026-12-28 14:36 | sisunnews.co.kr | 가습기살균제 사망자 위자료 4억원…배상 신청기한 고시 후 6개월 | http://www.sisunnews.co.kr/news/articleView.html?idxno=252401 | b15?
-2026-12-28 14:36 | 로이슈 | 한은·예보 등 6개 기관 노조, 31일 광화문 공동집회…지방이전 반발 확산 | https://www.lawissue.co.kr/view.php?ud=202612281401175341f34b3b3f63_12 | b17?
-2026-12-28 14:34 | newstomato.com | (2026 증시 결산)거품은 꺼지고 개혁은 남았다 | http://www.newstomato.com/ReadNews.aspx?no=1325511&inflow=N | b26,b27,b29,b42
-2026-12-28 14:32 | asiaa.co.kr | 금융권 지방이전 반발 확산...한은·예보 노조, 31일 공동집회 | https://www.asiaa.co.kr/news/articleView.html?idxno=277908 | b17?
-2026-12-28 14:31 | 헤럴드경제 | ‘순환경제 모델’ 고려아연 계열 이웃돕기 2000만원 내놓다 | https://biz.heraldcorp.com/article/10981779?ref=naver | b6,sw
-2026-12-28 14:29 | ESG경제 | 세계 폐배터리 43% 처리 경로 불명…자원순환 관리 사각지대 | https://www.esgeconomy.com/news/articleView.html?idxno=17913 | sw
-2026-12-28 14:28 | 데일리브리프 | 재경부-국토부, '한은 세종이전 5대 의혹' 조목조목 반박 [전문] | https://www.dailybrief.co.kr/news/articleView.html?idxno=7712 | b17?
-2026-12-28 14:23 | 매일경제 | 가습기살균제 사망자 위자료 4억원 확정…배상 신청기한도 연장 | https://www.mk.co.kr/article/12244111 | b15?
-2026-12-28 14:23 | 아시아경제 | 국토부 "한은 세종 이전, 발권력 거절 보복 아냐"…허위사실 수사 의뢰 예고 | https://view.asiae.co.kr/article/2026122814231497334 | b17?,sw
-2026-12-28 14:19 | kizmom.com | 내년부터 은행서 인감증명서 대신 전자본인서명확인서 쓴다 | https://www.kizmom.com/news/articleView.html?idxno=114944 | b46
-2026-12-28 14:16 | 쿠키뉴스 | 추경호 “내년 상반기 내 행정통합 매듭…신공항TF 구성안 청와대 전달... | https://www.kukinews.com/article/view/kuk202612280094?mtm_campaign=naver | b42
-2026-12-28 14:14 | 시사위크 | 청년 일자리로 2030 민심 달랠 수 있을까 | https://www.sisaweek.com/news/articleView.html?idxno=239751 | b15
-2026-12-28 14:12 | 그린포스트 | 퇴직연금사업자의 조치사항과 업무 처리시 유의사항 | https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308488 | b15
-2026-12-28 14:12 | cctimes.kr | "만 번 굽이쳐도 끝내 바다로"… 세종시의회, 2027년 화두는 '만절필해' | http://www.cctimes.kr/news/articleView.html?idxno=944472 | b42
-2026-12-28 14:10 | gg.newdaily.co.kr | [인터뷰] 구재이 한국세무사회장 “고향사랑기부로 나눔과 절세 함께 챙기세요” | https://gg.newdaily.co.kr/site/data/html/2026/12/28/2026122850158.html | b42
-2026-12-28 14:10 | 시사위크 | [대학가가 묻는 민주주의] 민주당, 입증 책임 다했나 | https://www.sisaweek.com/news/articleView.html?idxno=239748 | b42
-2026-12-28 14:10 | 파이낸셜뉴스 | 한은 노조 "세종 이전 강행 중단…막대한 비용·위험부터 국민에 알려야" - 파이낸셜뉴스 | https://www.fnnews.com/news/202612281406062622 | b17?
-2026-12-28 14:09 | 매일경제 | 국토부 “한은 이전 ‘정부 보복설’ 사실 아냐…가짜뉴스 경찰 수사 의뢰” | https://www.mk.co.kr/article/12244094 | b17?
-2026-12-28 14:08 | 시사위크 | '탄핵 발언' 교통정리 안 되는 민주당 | https://www.sisaweek.com/news/articleView.html?idxno=239750 | b42
-2026-12-28 14:06 | 스트레이트뉴스 | 탄핵 정국에 발 묶인 청년고용법…'3% 의무고용' 일몰 위기 | https://www.straightnews.co.kr/news/articleView.html?idxno=318688 | b42
-2026-12-28 14:06 | 조선비즈 | 공공기관 아닌데 세종行… 법 개정도 필요 없는 신복위 ‘반발’ | https://biz.chosun.com/stock/finance/2026/12/28/E7PVLXLRJFEAXHBBALRHUTXMPA/?utm_source=naver&utm_medium=original&utm_campaign=biz | b17?
-2026-12-28 14:02 | 뉴시안 | [2026 K-산업 결산 ⑤ 철강] ‘감산·파업’ 넘기며 고비…내년도 ‘첩첩산중 관세·탄소 벽’ 과제 | https://www.newsian.co.kr/news/articleView.html?idxno=103966 | b3,b4
-2026-12-28 14:01 | 전자신문 | '원자력 안전 및 진흥의 날'…정부, 글로벌 SMR 공급망 핵심 거점 육성 | https://www.etnews.com/20261228000158 | b5
-2026-12-28 14:01 | 서울경제 | 가습기살균제 사망자 위자료 4억 원 책정…유족에 소득 손실도 배상 | https://www.sedaily.com/article/20131575?ref=naver | b15?
-2026-12-28 14:00 | 비건뉴스 | EU 선별 폐섬유 약 10%만 재사용 준비 | https://www.vegannews.co.kr/news/article.html?no=432191 | b6
-2026-12-28 14:00 | biztribune.co.kr | 조폐공사, 지역사회부터 자회사까지… 상생경영 보폭 확대 | http://www.biztribune.co.kr/news/articleView.html?idxno=365158 | b17
-2026-12-28 14:00 | 뉴시스 | 해약환급금준비금 39조 줄인다…보험사 배당 여력 확대 | https://www.newsis.com/view/NISX20261228_0003925809 | b27
-2026-12-28 14:00 | intn.co.kr | 금융위, IFRS17 내실화로 보험산업 지속가능한 성장 뒷받침 | https://www.intn.co.kr/news/articleView.html?idxno=3001259 | b27
-2026-12-28 14:00 | 이투데이 | 가습기살균제 사망자 위자료 기준 4억원 | https://www.etoday.co.kr/news/view/2665729 | b15?
-2026-12-28 14:00 | 뉴스1 | 가습기살균제 사망자 위자료 기준 3억→4억…배상 신청기한 연장 | https://www.news1.kr/economy/env-policy/6400100 | b15?
-2026-12-28 13:58 | startuptoday.co.kr | [이슈] 태림포장, 미원 상자에 '순환자원'마크 찍는다 | https://www.startuptoday.co.kr/news/articleView.html?idxno=823205 | b6
-2026-12-28 13:58 | sports.donga.com | 인천시사회복지사협회, 교육복지사 갑질 피해 계기로 ‘5대 제도개선’ 촉구 | https://sports.donga.com/region/article/all/20261228/135275701/1 | b6?
-2026-12-28 13:56 | inews365.com | 진천군 탄소중립지원센터 새해 1월 가동 | https://www.inews365.com/news/article.html?no=949600 | b1
-2026-12-28 13:53 | 머니투데이 | 블랙야크아이앤씨, 실적급증+고배당 쌓인 매력 주목받으며 강세 | https://www.mt.co.kr/stock/2026/12/28/2026122813475411163 | b20
-2026-12-28 13:52 | jbnews.com | 보령 해안길, 대한민국 관광도로 선정… 천수만권 명품가도 중심축 부상 | https://www.jbnews.com/news/articleView.html?idxno=1518996 | b6?
-2026-12-28 13:51 | 한경비즈니스 | 삼성전자는 오늘까지, SK하이닉스는 내년… 달라진 배당 공식 | https://magazine.hankyung.com/business/article/202612285662b | b27
-2026-12-28 13:51 | 오마이뉴스 | '갑질 논란' 회장에 경고 "31일까지 사과 없으면 셧다운" | https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297984&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news | b17?
-2026-12-28 13:50 | Avi-Go | WTO Establishes Panel on US Section 301 Duties on Brazilian Goods as USTR Proposes 10% Tariff on Embraer Aircraft | google:Avi-Go#d5598280 | ben2
-2026-12-28 13:50 | insightkorea.co.kr | 최태원 SK 회장, 이혼자금 9440억 주고도 경영권 강화된 까닭은 | https://www.insightkorea.co.kr/news/articleView.html?idxno=262243 | b27
-2026-12-28 13:48 | 핀포인트뉴스 | “이제는 배터리 차례”... 에코프로비엠·포스코퓨처엠 들썩이자 매수 버튼 과열 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=518321 | b6
-2026-12-28 13:46 | tournews21.com | 민주당·대학생위원회, ‘청년고용촉진 특별법’ 연내 처리 촉구... “국민의힘, 장외투쟁 멈추고 복귀하라” | https://www.tournews21.com/news/articleView.html?idxno=151252 | b15,b42
-2026-12-28 13:45 | ESG News | Keolis Buys Electric Buses for 10-Year Stockholm Deal | google:ESG News#c47d912b | bgb4
-2026-12-28 13:44 | vop.co.kr | 삼성전자 김치엽 연구원 산재 불승인 유족 “업무상 스트레스 외면” | https://vop.co.kr/A00001698342.html | b42
-2026-12-28 13:42 | 한스경제 | 관계성범죄 피해자 보호법안 11건 발의…가해자 관리·주소 노출 차단 | http://www.hansbiz.co.kr/news/articleView.html?idxno=898908 | b42
-2026-12-28 13:40 | koit.co.kr | [디지털 나침반] 정년 연장을 둘러싼 고민 | https://www.koit.co.kr/news/articleView.html?idxno=210644 | b15
-2026-12-28 13:38 | 뉴스1 | 노동부·경찰, 평택 창고 붕괴 2명 사망 파운드리더블유 압수수색 | https://www.news1.kr/economy/employment-labor/6399935 | b20
-2026-12-28 13:36 | Manila Standard | The fourth arm of defense: Accounting for the cost of war | google:Manila Standard#f403860e | bgb4
-2026-12-28 13:36 | ESG경제 | 코웨이, 음식물처리기 제품군 다각화…주방가전 새 성장동력 확보 | https://www.esgeconomy.com/news/articleView.html?idxno=17927 | sw
-2026-12-28 13:34 | 팝콘뉴스 | 유통·식품 지주사도 '주가 누르기 방지법' 영향권...주주환원 압박 커지나 | http://www.popcornnews.net/news/articleView.html?idxno=145603 | b42
-2026-12-28 13:32 | kihoilbo.co.kr | 당정, 청년일자리 확대 총력…조 탄핵 청년층 민심 달래기 | https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045388 | b15
-2026-12-28 13:32 | kihoilbo.co.kr | 범여권 4당, 청해부대 파견연장안 제동…필버 협조 거부 | https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045389 | b42
-2026-12-28 13:32 | 공감신문 | 한국교직원공제회 노사, 강제 지방이전 반대 야외 시위 돌입…“97만 교육가족 재산권 지켜내겠다” | https://www.gokorea.kr/news/articleView.html?idxno=890736 | b17?
-2026-12-28 13:30 | The Defense Post | Shield’s Hivemind AI Pilot Flew Green Wolf Drones in Hunt for Mock Enemy Radar | google:The Defense Post#315e4036 | bgb6
-2026-12-28 13:30 | 브릿지경제 | [사설] ‘첫 경력’ 쌓기 힘든 청년, 일자리 정책 이상 없나 | https://www.viva100.com/article/20261228500581 | b15
-2026-12-28 13:30 | 글로벌이코노믹 | 하도급대금 60일보다 줄인다지만…‘15일 지급’도 안 지켜진다 | https://www.g-enews.com/view.php?ud=202612281141136266d6c92cbcc5_1 | b41
-2026-12-28 13:28 | 로이슈 | 당정, 청년 연석회의 열고 일자리 확대 논의… 고용 지원 강화·정년연장 여파 대응책 마련 총력 | https://www.lawissue.co.kr/view.php?ud=202612281325158016b3279dfb36_12 | b15
-2026-12-28 13:26 | game.donga.com | 게임동아가 선정한 2026년 온라인, 모바일 게임 10대 뉴스 | https://game.donga.com/125767/ | b42
-2026-12-28 13:24 | 포쓰저널 | 현대차 중국산 부품 라벨갈이 의혹..경찰 정의선 등 수사 착수 | http://www.4th.kr/news/articleView.html?idxno=2125023 | b17?
-2026-12-28 13:22 | 글로벌이코노믹 | 두산에너빌리티, 고점 대비 주가 '반토막'…증권가도 목표가 잇단 하향 | https://www.g-enews.com/view.php?ud=202612281306213157923c501012_1 | b5
-2026-12-28 13:22 | 메트로신문 | 당정, 청년 고용난 해법 모색…與 일각선 “허울뿐인 구호 우려” | https://www.metroseoul.co.kr/article/20261228500408 | b15
-2026-12-28 13:21 | infovaticana | ADF International denounces that Christians in Egypt face prison for blasphemy and that a convert, Said Abdelrazek, faces the death penalty | google:infovaticana#742d3b76 | ben2
-2026-12-28 13:20 | ESG News | Hengtong Connects 2 GWh Battery in China | google:ESG News#10314035 | bgb4
-2026-12-28 13:20 | ESG News | EDF Signs $10.7 Billion of Nuclear Fuel Contracts | google:ESG News#247deef9 | bgb4
-2026-12-28 13:16 | cstimes.com | 지방 이전 반발…한은·예보 등 6개 기관 노조 공동 대응 | https://www.cstimes.com/news/articleView.html?idxno=733520 | b17?
-2026-12-28 13:06 | 더구루 | 한세엠케이 '모이몰른', 日서 정미년 양띠 컬렉션 출시…기프트 시장 공략 | https://www.theguru.co.kr/news/article.html?no=111580 | sw
-2026-12-28 13:06 | 내일신문 | [촉법소년 연령 하향, 국가의 책임은 ②]정원 넘긴 ‘콩나물’ 소년원,... | https://www.naeil.com/news/read/613852?ref=naver | b28
-2026-12-28 13:06 | 내일신문 | 민생 앞세운 거대 양당 민생법안 볼모로 ‘정쟁’ | https://www.naeil.com/news/read/613858?ref=naver | b42
-2026-12-28 13:04 | 임팩트온 | EU, 그린수소 전력 규제 5년 연기 추진…태양광·풍력 발전 시간에 맞춰 생산 땐 비용 14%↑ | https://www.impacton.net/news/articleView.html?idxno=31279 | sw
-2026-12-28 13:02 | 내일신문 | 청년 고용하면 인건비 80% 지원 | https://www.naeil.com/news/read/613796?ref=naver | b16
-2026-12-28 12:56 | newsmp.com | 의료용 대마 국내 제조ㆍ공급 길 열려, 의협 “안전관리 사각지대 없어야” - 의약뉴스 | http://www.newsmp.com/news/articleView.html?idxno=260180 | b42
-2026-12-28 12:51 | SBSBiz | 공공기관 활용하던 전자본인서명확인서 은행서도 쓴다…온라인 제출도 가능 | https://biz.sbs.co.kr/article_hub/20000355314?division=NAVER | b46
-2026-12-28 12:48 | 파이낸셜포스트 | 집단대출 풀렸지만…반포 대단지 청약, 자금 조달 관건 | https://www.financialpost.co.kr/news/articleView.html?idxno=309043 | b30
-2026-12-28 12:45 | 중앙일보 | 한은·예보 등 6개 기관 노조, 지방 이전에 반발해 31일 대규모 집회 예고 | https://www.joongang.co.kr/article/25491284 | b17?
-2026-12-28 12:39 | 이코노미스트 | 하위법규 확정 앞둔 토큰증권…내년 2월 개막 앞두고 ‘상품 경쟁’ 본... | https://economist.co.kr/article/view/ecn202612280006 | b42
-2026-12-28 12:38 | ESG경제 | [사설] 금감원은 서울, 한국은행은 세종?…원칙 잃은 공공기관 지방이전 | https://www.esgeconomy.com/news/articleView.html?idxno=17926 | sw
-2026-12-28 12:38 | ilyosisa.co.kr | 민주당이 다시 연 광장 ‘무섭다’ | https://www.ilyosisa.co.kr/news/article.html?no=259820 | b42
-2026-12-28 12:37 | ESG News | ADB Lends Indonesia $500 Million to Cut Plastic Waste | google:ESG News#eaaf9dcc | bgb4
-2026-12-28 12:30 | 녹색경제신문 | 부천시, 사회연대경제 활성화 정책 모색…시민·기업 수요 조사 | https://www.greened.kr/news/articleView.html?idxno=358757 | b6?
-2026-12-28 12:26 | thefairnews.co.kr | 광산구, 장록습지 보전부터 탄소중립까지…환경행정 성과 | https://www.thefairnews.co.kr/news/articleView.html?idxno=99060 | b1
-2026-12-28 12:25 | 뉴스핌 | 靑, 마러라고 기자 소통 행사 '받글' 유포에 "허위 조작 뉴스 엄중 경고... | https://www.newspim.com/news/view/20261228000598 | b17?
-2026-12-28 12:24 | Korea JoongAng Daily | Japanese favorability toward Korea reaches new milestone | google:Korea JoongAng Daily#3afe2a1a | ben2
-2026-12-28 12:23 | Daily Voice Of Asia | China ends two US trade barrier probes, withholds findings | google:Daily Voice Of Asia#10cd12aa | ben2
-2026-12-28 12:23 | 한국경제 | 청년인턴 인건비 80% 지원…마포구, 취업 문턱 낮춘다 [구청 브리프] | https://www.hankyung.com/article/202612285477i | b16
-2026-12-28 12:22 | itdaily.kr | 배터리 음극재·텅스텐 재생분말, GR 인증 대상 추가 | https://www.itdaily.kr/news/articleView.html?idxno=244005 | b6
-2026-12-28 12:20 | ESG경제 | 최태원의 질문…한국은 지속가능한 성장의 길을 찾을 수 있을까 | https://www.esgeconomy.com/news/articleView.html?idxno=17924 | b2,sw
-2026-12-28 12:20 | kdfnews.com | 행안부, 전자본인서명확인서 금융권 확대..."인감증명서 대신 온라인 제출"... | http://www.kdfnews.com/news/articleView.html?idxno=192814 | b46
-2026-12-28 12:18 | jeonmin.co.kr | 강경숙, 농협법 개정안 대표발의…서울 소재 주사무소 전북 이전 명문화 | http://www.jeonmin.co.kr/news/articleView.html?idxno=452969 | b42
-2026-12-28 12:12 | 파이낸셜뉴스 | 청년 취업난에 '당·정·청년 연석회의'.."청년 소득세 공제 확대" 요구 | https://www.fnnews.com/news/202612281035365404 | b15
-2026-12-28 12:10 | inews365.com | 세종시의회, '만절필해(萬折必海)'… 행정수도 완성 의지 담아 | https://www.inews365.com/news/article.html?no=949676 | b42
-2026-12-28 12:08 | 문화일보 | ‘청년 일자리 마련’ 연석회의 연 민주… 내부서도 “허울뿐인 구호 불과 우려” | https://www.munhwa.com/article/11641693?ref=naver | b15
-2026-12-28 12:06 | ESG경제 | 미국 민주당 중간선거 승리, 지속가능성 전문가 채용에 미칠 영향은 | https://www.esgeconomy.com/news/articleView.html?idxno=17923 | sw
-2026-12-28 12:06 | 데일리환경 | 중국, 미국 무역장벽 조사 2건 완료…한국도 통상 불확실성 | https://www.dailyt.co.kr/article/view/dlt202612280014 | b24
-2026-12-28 12:06 | SR타임스 | [거수기 이사회①] 현대백화점 사외이사 늘렸지만 13개 상장사 안건 '무사통과' | http://www.srtimes.kr/news/articleView.html?idxno=221402 | b26,b27
-2026-12-28 12:06 | 문화일보 | 교복입은 10대까지 분노케한 ‘부끄러운 한국 정치’ | https://www.munhwa.com/article/11641680?ref=naver | b15
-2026-12-28 12:05 | thescoop.co.kr | 종부세 '신규 면세' 주택 4채 중 3채는 서울, 그중 1채는 강남3구에 있다 | https://www.thescoop.co.kr/news/articleView.html?idxno=312782 | b42
-2026-12-28 12:05 | 이데일리 | 정부, 한은 세종행 의혹 반박…"보복성 이전 아냐" | https://www.edaily.co.kr/News/Read?newsId=02801126645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | b17?
-2026-12-28 12:04 | newsworker.co.kr | 영암군, '고효율 현장밀착형 개편'... 본청 실무팀 3개 늘려 대응력 강화 | https://www.newsworker.co.kr/news/articleView.html?idxno=522019 | b6
-2026-12-28 12:04 | 전자신문 | 당정, 청년 일자리 확대 총력전…청년들 “고용·창업 보호책 마련해야” - 전자신문 | https://www.etnews.com/20261228000219 | b15
-2026-12-28 12:03 | 세계일보 | 인감증명서 대신 ‘전자본인서명확인서’ 은행 제출 가능해진다 | https://www.segye.com/newsView/20261228504760?OutUrl=naver | b46
-2026-12-28 12:02 | new.dailypharm.com | 급여적정성·기등재 재평가 윤곽...공단 특사경 본회의 문턱 | https://new.dailypharm.com/user/news/346148?REFERER=NP | b42
-2026-12-28 12:02 | 메트로신문 | 희토류·리튬, 버리지 말고 되살려야…핵심광물 순환공급망 구축 시급 | https://www.metroseoul.co.kr/article/20261228500393 | b6
-2026-12-28 12:02 | dailypharm.com | 규제냐 경쟁이냐…부처 이견에 해 넘기는 창고형약국 명칭규제 | https://www.dailypharm.com/user/news/346017?REFERER=NP | b42
-2026-12-28 12:02 | 이데일리 | 은행에 인감증명서 안 내도 된다…전자본인서명확인서 확대 추진 | https://www.edaily.co.kr/News/Read?newsId=02765046645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | b46
-2026-12-28 12:02 | 데일리안 | 은행·새마을금고도 전자본인서명확인서 받는다…행안부, 제출기관 확대 추진 | https://www.dailian.co.kr/news/view/1732583/?sc=Naver | b46
-2026-12-28 12:02 | 노컷뉴스 | 은행에서도 '전자본인서명확인서', 온라인으로 간편하게! | https://www.nocutnews.co.kr/news/6627696?utm_source=naver&utm_medium=article&utm_campaign=20261228120103 | b46
-2026-12-28 12:00 | Al-Bawaba | Ooredoo Kuwait Emphasizes the Importance of Governance and Government Partnership at the Sustainability Reporting System Launch Conference | google:Al-Bawaba#596f6be3 | bgb4
-2026-12-28 12:00 | SR타임스 | [2026 건설·부동산 결산] 10대 건설사 도시정비 수주 60조 '훌쩍'…전국 아파트 월세 100만원 시대 | http://www.srtimes.kr/news/articleView.html?idxno=220977 | b17
-2026-12-28 12:00 | 뉴스핌 | 지난해 노조 조합원 282만5000명…노조 조직률 13.1% | https://www.newspim.com/news/view/20261228000467 | b17
-2026-12-28 12:00 | 연합뉴스 | 전자본인서명확인서 은행서도 쓴다…온라인 제출도 가능해져 | https://www.yna.co.kr/view/AKR20261228051400530?input=1195m | b46
-2026-12-28 12:00 | 뉴시스 | 은행·새마을금고서도 인감 대신 전자서명확인서 쓴다 | https://www.newsis.com/view/NISX20261228_0003925251 | b46
-2026-12-28 12:00 | 뉴스1 | 은행·새마을금고서 인감증명 대신 전자본인서명확인서…온라인 제출 추... | https://www.news1.kr/local/moi/6399711 | b46
-2026-12-28 12:00 | public25.com | 전자본인서명확인서, 은행에도 온라인으로 낸다 | https://www.public25.com/news/articleView.html?idxno=61009 | b46
-2026-12-28 12:00 | 머니투데이 | 경찰, LGU+ 수사 마무리 단계…강호동 농협회장 추가 소환 가능성도 | https://www.mt.co.kr/society/2026/12/28/2026122811300668818 | b16?
-2026-12-28 12:00 | 뉴시스 | 경찰, '갑질 의혹' DL 회장 소환 검토…한준호 고발 11건으로 늘어 | https://www.newsis.com/view/NISX20261228_0003925716 | b16?
-2026-12-28 12:00 | 뉴스1 | 경찰, LG유플 서버 폐기 의혹 수사 마무리…'갑질 의혹' DL그룹 회장 소... | https://www.news1.kr/society/incident-accident/6400208 | b16?
-2026-12-28 11:58 | 청년일보 | '청년 민심 이반' 속 당정 연석회의…'고용 확대' 총력 다짐 | https://www.youthdaily.co.kr/news/article.html?no=231713 | b15
-2026-12-28 11:56 | 쿠키뉴스 | 청년 의무고용제 일몰 임박…與, 野에 협력 촉구 | https://www.kukinews.com/article/view/kuk202612280066?mtm_campaign=naver | b15
-2026-12-28 11:50 | Nation Thailand | Think EUDR. Think STA. | google:Nation Thailand#1d1920c7 | bgb1
-2026-12-28 11:47 | 뉴스1 | 이클레이 한국사무소, 내년부터 전남광주에 들어선다. | https://www.news1.kr/local/gwangju-jeonnam/6400187 | b6
-2026-12-28 11:47 | 뉴스핌 | 진보4당 "민생보다 파병안부터 처리하면 필버 종결 불참"...민주 "깊이 고민" | https://www.newspim.com/news/view/20261228000553 | b42
-2026-12-28 11:47 | 노컷뉴스 | 박원석 "曺 탄핵, 李 동의 없이 가능했겠나…최대 타격은 김민석"[뉴스연구소] | https://www.nocutnews.co.kr/news/6627819?utm_source=naver&utm_medium=article&utm_campaign=20261228114602 | b42
-2026-12-28 11:42 | 임팩트온 | 국내 환경대출 114조원 중 42%는 금융사 자체기준…K-택소노미 적용은 35% | https://www.impacton.net/news/articleView.html?idxno=31278 | sw
-2026-12-28 11:41 | PPSS | 수협중앙회 노조, 전남·광주 이전 반발…"강행 땐 총파업" | https://www.ppss.kr/news/articleView.html?idxno=328836 | b17?
-2026-12-28 11:40 | 한스경제 | 비즈넵, 프리랜서 원천징수 2.2%… 카드공제 우대 유지 | http://www.hansbiz.co.kr/news/articleView.html?idxno=898786 | b42
-2026-12-28 11:36 | goodmorningcc.com | 일몰 법안 8건, 29일 본회의 처리 '불투명' | https://www.goodmorningcc.com/news/articleView.html?idxno=458415 | b42
-2026-12-28 11:36 | 이투데이 | ‘조희대 탄핵’에 들끓는 대학가…與, 일자리로 청년 민심 달래기 | https://www.etoday.co.kr/news/view/2665808 | b15,b42,sw
-2026-12-28 11:34 | yonhapnewstv.co.kr | 범여권 4당 "일몰법보다 파병안 우선된다면 필버 종결 협조 못해" | http://www.yonhapnewstv.co.kr/news/AKR20261228113341si1 | b42
-2026-12-28 11:33 | joseilbo.com | 당·정·청년 '일자리 연석회의'...연공→직무 임금체계, 상생형 정년연... | http://www.joseilbo.com/news/news_read.php?uid=582679&class=32&grp= | b15
-2026-12-28 11:30 | jibs.co.kr | 제주 생활지원사, '69세 정년' 연장 합의.. 연말 대량해고 위기 벗어나 | https://www.jibs.co.kr/news/articles/articlesDetail/69212?feed=na | b15
-2026-12-28 11:29 | KPI뉴스 | 태림포장, 순환자원 인증 박스 첫 공급…친환경 사업 확대 | https://www.kpinews.kr/newsView/1065580022074210 | b6
-2026-12-28 11:28 | MTN | "법적 대응 불사"…교사·군인공제회 지방이전 잇단 반발 | https://news.mtn.co.kr/article/2026122811271439328 | b17?
-2026-12-28 11:26 | 국제뉴스 | 진천군, 우석대와 탄소중립 지원센터 운영 협약…내년 1월 개소 | https://www.gukjenews.com/news/articleView.html?idxno=3793921 | b1
-2026-12-28 11:26 | 헤럴드경제 | 유용원 “핵잠 특별법 1월 본회의 통과 목표” | https://biz.heraldcorp.com/article/10981603?ref=naver | b42
-2026-12-28 11:26 | newstnt.com | [특징주] 한전KPS, 원전 정비 확대 주목…4분기 영업익 410억 전망 | https://www.newstnt.com/news/articleView.html?idxno=735959 | b5
-2026-12-28 11:26 | m-economynews.com | 당정 “청년 일자리 해결에 총력...AI 시대 첫 취업 장벽 낮춰야” | https://www.m-economynews.com/news/article.html?no=74862 | b14,b15
-2026-12-28 11:26 | e코노미톡뉴스 | [사회공헌 특집 (198)] "30년 사고 피해가정 지원·헌혈뱅크 19년" 韓도로공사…"다자녀 장학 문턱 없애고 국내외 CSR 확대" | https://www.economytalk.kr/news/articleView.html?idxno=426122 | b6?
-2026-12-28 11:25 | 노컷뉴스 | 전남광주통합특별시, 세계 최대 지방정부 환경협력기구 한국사무소 유치 | https://www.nocutnews.co.kr/news/6627787?utm_source=naver&utm_medium=article&utm_campaign=20261228112402 | b6
-2026-12-28 11:24 | 헤럴드경제 | 曺탄핵 성난 청년들에…與 “일자리 해결” | https://biz.heraldcorp.com/article/10981587?ref=naver | b15
-2026-12-28 11:24 | 머니투데이 | 교직원공제회 노조, 지방이전 반발…28일 여의도 집회·행진 | https://www.mt.co.kr/stock/2026/12/28/2026122811130361121 | b17?
-2026-12-28 11:23 | 더구루 | 현대차, 13개 권역 중 10곳서 역성장…美·인도가 감소폭 방어 '선봉' | https://www.theguru.co.kr/news/article.html?no=111579 | sw
-2026-12-28 11:23 | 이데일리 | 음료 페트병 재생원료 의무비율 상향…업계, 원가 부담·수급 확보 ‘이중고’ | https://www.edaily.co.kr/News/Read?newsId=02646966645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | b6
+2026-12-29 15:14 | 이투데이 | 민주 “여야, 일몰법 3건 통과 합의…나머지는 한건씩 처리” | https://www.etoday.co.kr/news/view/2666442 | b42
+2026-12-29 15:14 | 파이낸셜뉴스 | [속보]예금자보호법 개정안 국회 본회의 통과...저축은행 부실사태 해결 이어간다 | https://www.fnnews.com/news/202612291444117094 | b42
+2026-12-29 15:13 | 파이낸셜뉴스 | [속보]청년고용촉진법 본회의 통과...공공기관 청년 의무고용 29년말까지 연장 | https://www.fnnews.com/news/202612291437469871 | b42
+2026-12-29 15:12 | s-journal.co.kr | 한국환경공단, '올바로시스템' 국제인증 동등성 인정… 아시아 최초 | https://www.s-journal.co.kr/news/articleView.html?idxno=46875 | b6
+2026-12-29 15:12 | 파이낸셜포스트 | [신년사] 손경식 경총 회장 "정치 불확실성…반도체 호황에 안주 말아야" - 파이낸셜포스트 | https://www.financialpost.co.kr/news/articleView.html?idxno=309323 | b15
+2026-12-29 15:11 | 이데일리 | [속보]파병동의안 4건 국회 본회의 통과 | https://www.edaily.co.kr/News/Read?newsId=03991766645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | b42
+2026-12-29 15:10 | 파이낸셜뉴스 | [속보]청해부대 파견 연장안 국회 본회의 통과...2027년 말까지 활동 | https://www.fnnews.com/news/202612291441217090 | b42
+2026-12-29 15:10 | polinews.co.kr | 공공기관 지방 이전 반발 확산…한은·예보 등 6개 기관 노조 공동투쟁 돌입 | https://www.polinews.co.kr/news/articleView.html?idxno=751838 | b17?
+2026-12-29 15:09 | KBS | 국군 파견 연장 동의안·청년고용 일몰법 등 국회 본회의 통과 | https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750817&ref=A | b42
+2026-12-29 15:08 | 머니투데이 | '필리버스터 강행'서 한발 물러선 국민의힘…민생 일몰법 3건 철회 | https://www.mt.co.kr/politics/2026/12/29/2026122914470086564 | b42
+2026-12-29 15:08 | 매일경제 | 파병 연장·일몰법 7건 통과…국힘, 남은 5건은 필리버스터 | https://www.mk.co.kr/article/12245049 | b42
+2026-12-29 15:05 | 뉴스1 | 연내 마련한다던 전남광주 통합특별법 개정안, 결국 해 넘긴다 | https://www.news1.kr/local/gwangju-jeonnam/6401780 | b42
+2026-12-29 15:04 | Virakesari | Climate Risk is No Longer Just an Environmental Issue – It is a Financial Risk | google:Virakesari#47cdede9 | bgb4
+2026-12-29 15:04 | womentimes.co.kr | 기후부, 조직 확대개편…1실 2국 4과 신설·총 56명 증원 | https://www.womentimes.co.kr/news/articleView.html?idxno=109223 | b6
+2026-12-29 15:04 | ccdn.co.kr | 천안 반도체 공장 추락사고…노동당국 조사·천안시 안전관리 점검 | https://www.ccdn.co.kr/news/articleView.html?idxno=1120459 | b20
+2026-12-29 15:04 | 조선비즈 | [기자수첩] 신뢰를 잃은 시장에 ‘코리아 디스카운트’는 계속된다 | https://biz.chosun.com/opinion/journalist/2026/12/29/GPNQNV6KSZGARI5FKY5XPTV6RU/?utm_source=naver&utm_medium=original&utm_campaign=biz | b27
+2026-12-29 15:04 | 뉴스1 | 전남광주 국가사무 이양 1월1일 시행 불투명…특별법 해 넘겨 | https://www.news1.kr/local/gwangju-jeonnam/6401741 | b42
+2026-12-29 15:03 | 매일경제 | 집값 잡기 총력전?…세금·공급 진통 속 지방 이전 승부수 [2026 여의섬 결산⑤] | https://www.mk.co.kr/article/12245045 | b42,sw
+2026-12-29 15:02 | 더구루 | 르네사스, 휴머노이드 기업 '아톰'과 전방위 협력…"피지컬 AI에 반도체 날개 단다" | https://www.theguru.co.kr/news/article.html?no=111642 | sw
+2026-12-29 15:02 | joongdo.co.kr | 행정수도법 패스트트랙, 1월 분수령되나…"민주당 용단 내려야" | https://www.joongdo.co.kr/web/view.php?key=20261229010009861 | b42
+2026-12-29 15:02 | 안전신문 | 서소문고가 붕괴사고, ‘노후화·구조검토 없는 시공계획 변경·이상징후 대응 미흡’ | https://www.safetynews.co.kr/news/articleView.html?idxno=252356 | b16?
+2026-12-29 15:01 | ESG News | Japan Budgets $1.85 Billion for Home Energy Upgrades | google:ESG News#ce55bd27 | bgb11
+2026-12-29 15:01 | 아시아경제 | N잡러도 월 80만원 벌면 고용보험…건설·조선 임금체불 막는다 | https://view.asiae.co.kr/article/2026122909215962771 | b14
+2026-12-29 15:00 | 세정일보 | 한세회, '2026 핵심 개정세법' 발간…전 국민 무료 배포 | https://www.sejungilbo.com/news/articleView.html?idxno=61770 | b42
+2026-12-29 14:59 | 머니투데이 | "수출 1조 달러 넘어 AI 대전환으로"…재계 2027년 비전 | https://www.mt.co.kr/industry/2026/12/30/2026122913411243971 | b15
+2026-12-29 14:59 | 한국일보 | 예산 화학공장서 화재··· 1명 사망, 2명 전신 화상 | https://www.hankookilbo.com/news/article/A2026122912130005945?did=NA | b20
+2026-12-29 14:56 | 경북매일 | 소비 침체에 시름한 대구기업…새해 화두는 ‘AI 전환·내수 회복’ | https://www.kbmaeil.com/article/20261229500501 | b15
+2026-12-29 14:56 | jbnews.com | 행정수도특별법, 패스트트랙·관습헌법 쟁점 | https://www.jbnews.com/news/articleView.html?idxno=1519069 | b42
+2026-12-29 14:55 | The Crypto Times | Putin Signs Law Setting Up to 5 Years in Prison for Illegal Crypto Mining in Russia | google:The Crypto Times#b4347987 | ben2
+2026-12-29 14:55 | 헤럴드경제 | 화학산업협회, 폐플라스틱 화학적 재활용 평가지침 첫 발간 | https://biz.heraldcorp.com/article/10983100?ref=naver | b6,b7
+2026-12-29 14:55 | imnews.imbc.com | [맞수다] 주호영 "비대위 길 열어달라"‥"보수가 살 길은 대동단결" | https://imnews.imbc.com/replay/2026/nw1400/article/10003918_36974.html | b42
+2026-12-29 14:54 | 더구루 | 두산에너빌리티, 中 초합금·터빈 부품 기업 '웨지 에비에이션'과 기술·공급망 협력 모색 | https://www.theguru.co.kr/news/article.html?no=111596 | sw
+2026-12-29 14:54 | tjb.co.kr | 기후부, 메가프로젝트 전력 공급 전담조직 신설…56명 증원 | https://www.tjb.co.kr/news05/bodo/view/id/107769 | b6
+2026-12-29 14:54 | hidomin.com | 경북동부FTA통상진흥센터, 수출업체 해외 마케팅 지원 | https://www.hidomin.com/news/articleView.html?idxno=735857 | b8
+2026-12-29 14:54 | efnews.co.kr | [신년사] 손경식 경총 회장 "국가 경쟁력 원천은 기업... 기업하기 좋은 환경 만들어야" | http://www.efnews.co.kr/news/articleView.html?idxno=135153 | b15
+2026-12-29 14:52 | asiaa.co.kr | EU·영국 CBAM·국내 배출권 부담...韓 철강, 저탄소 전환 속도 | https://www.asiaa.co.kr/news/articleView.html?idxno=277996 | b3,b4
+2026-12-29 14:52 | smartbizn.com | 새해 아파트 관리 확 바뀐다···종이팩부터 입찰·회계감사까지 '대수술' | https://www.smartbizn.com/news/articleView.html?idxno=163758 | b12,b41,b42,b46
+2026-12-29 14:52 | 위키트리 | 2027년 공무원 월급 확정…9급 초봉은 과연 얼마? | https://www.wikitree.co.kr/articles/1187346 | b15
+2026-12-29 14:50 | newscham.net | 성탄절 한화오션 노동자 추락사…금속노조 “생산 우선이 참사 불렀다” | https://newscham.net/130364/ | b20
+2026-12-29 14:49 | kormedi.com | 간협, 간호사 적정 배치기준 조기 시행 촉구⋯전담간호사 국가자격 신설도 요구 | https://kormedi.com/?p=2933359 | b42
+2026-12-29 14:48 | 이로운넷 | 그림자 취급받는 라이더...플랫폼에 요구할 수 있는 것들 | https://www.eroun.net/news/articleView.html?idxno=100899 | b18,b41
+2026-12-29 14:48 | 조선일보 | 국힘, 필리버스터 일부 철회... 파병안·민생법안 3건 표결 | https://www.chosun.com/politics/assembly/2026/12/29/KR5DOHMIBNHULIDHCBZOUK3JVU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news | b42
+2026-12-29 14:46 | Kalkine India | Tube Investments of India ESG Rating 70.5 by SES ESG Research | google:Kalkine India#ae467df6 | bgb11
+2026-12-29 14:46 | EBN | 탄소값 안전판 생겼지만…철강사엔 '부족분' 청구서 | https://www.ebn.co.kr/news/articleView.html?idxno=1735386 | b2
+2026-12-29 14:46 | 아주경제 | [종합] 중기부, 출범 9년 만에 '4실→5실' 체제 개편…'기업성장정책실' 신설·21명 증원 | https://www.ajunews.com/view/20261229143735923 | b4,b42
+2026-12-29 14:45 | thisisgame.com | [지스타를 묻다④] 선장도, 항해사도 없는 배, 지스타 | https://www.thisisgame.com/articles/434658 | b31
+2026-12-29 14:44 | 이데일리 | [속보]與 "청년고용·예금자보호 등 처리 협의…파병동의안 당론 채택" | https://www.edaily.co.kr/News/Read?newsId=03899926645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | b42
+2026-12-29 14:44 | news-s.kr | '싼 내 집' 유혹 뒤 추가 분담금… 용인시, 지역주택조합 14곳 점검해 1곳 고발 | https://news-s.kr/view.html?id=L2612291437480875 | b42
+2026-12-29 14:42 | kdpress.co.kr | AI 반도체부터 차세대 원자로까지…중견기업 이끌 10대 초격차 기술 확정 | https://www.kdpress.co.kr/news/articleView.html?idxno=210543 | b6
+2026-12-29 14:42 | 뉴스웍스 | [신년사] 손경식 한국경영자총협회 회장 | https://www.newsworks.co.kr/news/articleView.html?idxno=908441 | b15
+2026-12-29 14:41 | 더구루 | 포스코 아르헨티나 노조, 하반기 물가 상승에 추가 임금 인상 요구…파업 가능성 예고 | https://www.theguru.co.kr/news/article.html?no=111592 | sw
+2026-12-29 14:41 | 뉴시스 | 4대 경제단체장 새해 화두는 'AI·신산업'…"제도 뒷받침돼야 한국 경제 재도약" | https://www.newsis.com/view/NISX20261229_0003927747 | b17
+2026-12-29 14:39 | ddaily.co.kr | 손경식 경총 회장 "정년연장 논의 앞서 청년과 고령자가 상생할 수 있는 해법 마련돼야" | https://www.ddaily.co.kr/page/view/2026122914114427275 | b15
+2026-12-29 14:39 | 중앙일보 | 국힘, 필리버스터 철회…파병안·일몰법 3건 표결 나선다 | https://www.joongang.co.kr/article/25491642 | b42
+2026-12-29 14:38 | news.dealsitetv.com | [신년사] [경총] 손경식 회장 "경쟁력 원천은 기업…좋은 환경 만들어야... | https://news.dealsitetv.com/articles/180627 | b15
+2026-12-29 14:36 | 한국경제TV | 한국전기안전공사, 스마트 안전관리체계로 중대재해 인증 A등급 | http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290088&t=NN | b20
+2026-12-29 14:34 | 브릿지경제 | 기후부 순환경제실 신설⋯ 56명 증원 | https://www.viva100.com/article/20261229500642 | b6
+2026-12-29 14:34 | 헤럴드경제 | [속보] 국힘, 청년고용·예금자보호·지방세특례법 3건 필버 철회 | https://biz.heraldcorp.com/article/10983069?ref=naver | b42
+2026-12-29 14:34 | intn.co.kr | 세무사회, 올해도 '핵심 개정세법' 가장 먼저 발간…무료 배포 | https://www.intn.co.kr/news/articleView.html?idxno=3001307 | b42
+2026-12-29 14:34 | hidomin.com | 국민의힘, 필리버스터 일부 철회…민생 일몰법 3건 처리 협조 | https://www.hidomin.com/news/articleView.html?idxno=735850 | b42
+2026-12-29 14:33 | 동아일보 | 손경식 경총 회장 “정년연장 앞서 퇴직후 재고용 논의해야” | https://www.donga.com/news/Economy/article/all/20261229/135283331/1 | b15
+2026-12-29 14:32 | www.suaralandak.co.id | Green Catch Ends Cummins Drought Amid Review Controversy | google:www.suaralandak.co.id#953d250b | bgb6
+2026-12-29 14:32 | kbsm.net | 대구기업, 내년 경제 화두는 ‘AI 전환·내수 소비 회복’ 등 | https://www.kbsm.net/news/view.php?idx=547974 | b15
+2026-12-29 14:32 | 뉴스웍스 | '붕괴' 서소문고가 강선 최대 96% 부식…설계와 다르게 절단 | https://www.newsworks.co.kr/news/articleView.html?idxno=908436 | b16?
+2026-12-29 14:30 | MLQ.ai | Putin signs law making unregistered crypto mining a crime in Russia | google:MLQ.ai#8ac70959 | ben2
+2026-12-29 14:28 | 파이낸셜포스트 | 메가프로젝트 전력·용수 지원 조직 신설...재생에너지 100GW 전담단 출범 | https://www.financialpost.co.kr/news/articleView.html?idxno=309327 | b6
+2026-12-29 14:28 | 프레시안 | 국민의힘 "탄핵소추 취소 결의안, 국회전원위 소집 요구" | https://www.pressian.com/pages/articles/2026122912532576307?utm_source=naver&utm_medium=search | b42
+2026-12-29 14:25 | 전자신문 | 서소문고가 붕괴, 안전성 검토 없이 해체공법 변경…고위험 철거 별도 관리 | https://www.etnews.com/20261229000336 | b16?
+2026-12-29 14:24 | discoverynews.kr | 덩치 커진 기후부 조직 개편…첨단산업 전력·태양광·순환경제 기능 강화 | https://www.discoverynews.kr/news/articleView.html?idxno=1111122 | b6
+2026-12-29 14:22 | the-biz.co.kr | '탈석유' 시동 거는 석유화학… 정부, 75억원 지원·규제 완화 | http://www.the-biz.co.kr/news/articleView.html?idxno=734277 | b6
+2026-12-29 14:20 | 뉴시스 | 대구기업 올해 경제 이슈는 '소비 침체·자영업 위기' 등 | https://www.newsis.com/view/NISX20261229_0003927667 | b15
+2026-12-29 14:18 | newsfreezone.co.kr | 대구 기업들, 내년 최대 화두는 'AI 전환'..내수 회복도 주목 | https://www.newsfreezone.co.kr/news/articleView.html?idxno=726409 | b15
+2026-12-29 14:17 | ESG News | Canada Puts C$10.5 Million Into Critical Minerals From Mine Waste | google:ESG News#5e6a06b8 | bgb4
+2026-12-29 14:16 | ESG경제 | 사모펀드 품에 안긴 CDP…환경공시의 공공성과 수익성 충돌하나 | https://www.esgeconomy.com/news/articleView.html?idxno=17942 | b32,b34,sw
+2026-12-29 14:15 | 데일리안 | 고려아연 가처분 기각에 시간 번 최윤범…3월 주총서 '9석' 재격돌 | https://www.dailian.co.kr/news/view/1733220/?sc=Naver | b27
+2026-12-29 14:15 | news.tvchosun.com | "오토바이 세우고 걸어와라"…'배달 갑질' 아파트 263곳 중 절반이 '이곳... | https://news.tvchosun.com/site/data/html_dir/2026/12/29/2026122990165.html | b17?
+2026-12-29 14:14 | 머니투데이 | 첨단산업 전력공급부터 태양광 보급까지…기후부 전담조직 신설 | https://www.mt.co.kr/economy/2026/12/29/2026122910441510486 | b6
+2026-12-29 14:14 | 헤럴드경제 | 메가프로젝트 전력공급 전담 조직 생긴다…2030년까지 변전소 113곳 추가 | https://biz.heraldcorp.com/article/10983032?ref=naver | b6
+2026-12-29 14:11 | 한국일보 | 손경식 "반도체 호황에 안주 말아야… 다른 산업 경쟁력 회복 시급" | https://www.hankookilbo.com/news/article/A2026122911400004784?did=NA | b15
+2026-12-29 14:10 | 데일리한국 | [안희민의 에너지산책] 배출권 시장안정 예비분 정비…가격 현실화 ‘시동’ | https://daily.hankooki.com/news/articleView.html?idxno=1439699 | b2
+2026-12-29 14:10 | 한스경제 | [2026 생활경제 결산-식품] K푸드 수출 신기록 속 원가·규제 부담 | http://www.hansbiz.co.kr/news/articleView.html?idxno=899311 | b8
+2026-12-29 14:10 | 뉴스핌 | 원주 첨복단지 추가 지정 법안, 연내 처리 어렵다…내년 상반기 전망 | https://www.newspim.com/news/view/20261229000741 | b42
+2026-12-29 14:10 | 노동과세계 | "파업했다고 송년회 배제"… 건보고객센터 노동자들, 유안HR 규탄 | http://worknworld.kctu.org/news/articleView.html?idxno=510523 | b17?
+2026-12-29 14:08 | ttlnews.com | 같아도 '동(洞)'이라서 탈락…광주 농촌동 차별 대응하는 특별법 개정 추진 - 퍼블릭뉴스통신(Public news-network for TTL) | http://www.ttlnews.com/news/articleView.html?idxno=3176385 | b42
+2026-12-29 14:08 | 1conomynews.co.kr | [현장+] "협동조합 자율성 짓밟았다"…농협중앙회 노조, 총파업 경고 | https://www.1conomynews.co.kr/news/articleView.html?idxno=52399 | b17?
+2026-12-29 14:06 | 한겨레 | 기후부, ‘태양광 보급’ 조직 확대…순환경제정책실·국립기후과학원 신설 | https://www.hani.co.kr/arti/society/environment/1294152.html | b6
+2026-12-29 14:06 | 이데일리 | 기후부, 태양광보급추진단·순환경제정책실 신설…전력·용수 공급인력 등 56명 보강 | https://www.edaily.co.kr/News/Read?newsId=03768726645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | b6
+2026-12-29 14:06 | 중앙이코노미뉴스 | 손경식 경총 회장 "임금체계 개편 없는 정년연장, 청년 고용 위축 우려" - 중앙이코노미뉴스 | https://www.joongangenews.com/news/articleView.html?idxno=574014 | b15
+2026-12-29 14:06 | 한겨레 | 청소년 쉼터 ‘입소 기간 상한’ 없앤다…성착취 정황 땐 아청센터 즉시 통지 | https://www.hani.co.kr/arti/society/women/1294153.html | b42
+2026-12-29 14:06 | 아시아투데이 | 서소문고가 붕괴 원인 '복합 부실'…해체공사 안전기준 강화 | https://www.asiatoday.co.kr/kn/view.php?key=20261229010011311 | b16?
+2026-12-29 14:04 | jasm.co.kr | [신년사] 손경식 경총 회장 " '기업하기 좋은 환경' 만들어야…노동·규제 혁신 중요" | https://www.jasm.co.kr/news/view/329405/?sc=Naver | b15
+2026-12-29 14:04 | inews365.com | "행정수도특별법, 내년에 패스트트랙 상정 시도" | https://www.inews365.com/news/article.html?no=949851 | b42
+2026-12-29 14:02 | 에너지데일리 | 전기안전공사, 현장 중심 안전경영 결실… 중대재해처벌법 준수 인증 A등급 | https://www.energydaily.co.kr/news/articleView.html?idxno=206640 | b20
+2026-12-29 14:02 | handmk.com | [금융트렌드] 올 2분기 최고가 찍고 내려온 LS 주가...12월 '반등' 이유는 | https://www.handmk.com/news/articleView.html?idxno=46413 | b29
+2026-12-29 14:02 | 아주경제 | 서소문고가 붕괴 원인은 노후화·안전관리 부실… 정부, 해체공사 기준 강화 | https://www.ajunews.com/view/20261229115753331 | b16?
+2026-12-29 14:02 | 이투데이 | 서소문고가 붕괴는 ‘총체적 부실’⋯고위험 해체공사 안전관리 강화 | https://www.etoday.co.kr/news/view/2666287 | b16?
+2026-12-29 14:01 | 전자신문 | 기후부, 메가프로젝트 지원 전담·순환경제정책실 신설 | https://www.etnews.com/20261229000221 | b6
+2026-12-29 14:01 | 조선비즈 | 국토부 “서소문고가 붕괴, 노후화·부실 대응 겹쳐” | https://biz.chosun.com/policy/policy_sub/2026/12/29/PEHLOZIQAFC5RGQHR24XC2CEJ4/?utm_source=naver&utm_medium=original&utm_campaign=biz | b16?
+2026-12-29 14:01 | 노컷뉴스 | 3명 숨진 서소문고가 붕괴…설계와 다르게 자르고 보고도 안했다 | https://www.nocutnews.co.kr/news/6628428?utm_source=naver&utm_medium=article&utm_campaign=20261229140016 | b16?
+2026-12-29 14:00 | 서울파이낸스 | 경제계 '수출 1조 달러' 성과 지속 고민···"투자·혁신 확대, 규제 개혁 이뤄져야" | https://www.seoulfn.com/news/articleView.html?idxno=647107 | b15,b17
+2026-12-29 14:00 | biztribune.co.kr | 조폐공사, 자회사 2곳 통합… 경영 효율화·노사상생 추진 | http://www.biztribune.co.kr/news/articleView.html?idxno=365274 | b17
+2026-12-29 14:00 | 신아일보 | 정점식 "조희대 탄핵 재검토할 전원위 소집 요구" | https://www.shinailbo.co.kr/news/articleView.html?idxno=5100415 | b42
+2026-12-29 14:00 | 더팩트 | 서소문고가 붕괴의 전말…설계·시공·감리 총체적 부실 | https://news.tf.co.kr/read/economy/2406478.htm | b16?
+2026-12-29 14:00 | 뉴시스 | 붕괴 12시간 전 위험 상태였던 서소문고가…강선 96% 부식 | https://www.newsis.com/view/NISX20261229_0003927498 | b16?
+2026-12-29 14:00 | 뉴스핌 | '3명 사망' 서소문고가 붕괴…시공변경·단차발생시 대응 미흡이 사고 불러 | https://www.newspim.com/news/view/20261229000601 | b16?
+2026-12-29 13:59 | 전자신문 | 경제계 “수출 1조달러 안주 안 돼, AI·제도 혁신으로 재도약”...주요 단체 신년사 | https://www.etnews.com/20261229000305 | b15,b17
+2026-12-29 13:58 | sisajournal-e.com | 중노위, 네이버 '통합교섭' 재심 결론 못 내···내달 7일 추가 심판 | https://www.sisajournal-e.com/news/articleView.html?idxno=426069 | b17
+2026-12-29 13:58 | 파이낸셜뉴스 | "양육비 30일 안 주면 감치"...'가사소송법' 35년만 전면 개정 | https://www.fnnews.com/news/202612291350516447 | b42
+2026-12-29 13:57 | EIN Presswire | Overcoming EUDR Supply Chain Bottlenecks with JIKEWOOD, a China Leading Birch Plywood Factory | google:EIN Presswire#fdd52328 | bgb1
+2026-12-29 13:56 | 이투데이 | 월 80만원 넘는 N잡러도 고용보험 가입…실업급여 보험료율 2.0%로 | https://www.etoday.co.kr/news/view/2666241 | b14
+2026-12-29 13:56 | 이코노미사이언스 | 하나금융연구소, 53세 퇴직·65세 연금…12년의 '소득의 크레바스' 어떻게 넘을까 | https://www.e-science.co.kr/news/articleView.html?idxno=143369 | b15
+2026-12-29 13:56 | 제민일보 | 브레이크 없는 픽시자전거, 내년 1월 8일부터 과태료 4만원 | https://www.jemin.com/news/articleView.html?idxno=855989 | b42
+2026-12-29 13:55 | 더구루 | 美 공습에 쿠바 핵심광물 공급망 '촉각'…귀금속 광석 전량 中으로 수출 | https://www.theguru.co.kr/news/article.html?no=111598 | sw
+2026-12-29 13:55 | BigGo Finance | Putin Signs New Law: Unregistered Crypto Mining Carries Up to 5 Years in Prison, Fines of Up to RUB 1.5 Million | google:BigGo Finance#48d3ba83 | ben2
+2026-12-29 13:54 | mediafine.co.kr | 기후부 전담조직 신설, 순환경제·첨단산업 전력공급 등 56명 증원 | https://www.mediafine.co.kr/news/articleView.html?idxno=97643 | b6
+2026-12-29 13:54 | 브릿지경제 | 한국화학산업협회, 폐플라스틱 재활용 평가 기준 마련 | https://www.viva100.com/article/20261229500609 | b7
+2026-12-29 13:54 | 경향신문 | 기후부 메가프로젝트 전담 조직 신설…인력 56명 증원 | https://www.khan.co.kr/article/202612291354001 | b6
+2026-12-29 13:53 | Glen Arbor Sun | Michigan AG concludes investigation, brings no charges against Twin Flames. Survivors express “rage and disappointment” | google:Glen Arbor Sun#e2a1aa1f | ben2
+2026-12-29 13:52 | 더구루 | 日미즈호 "美 연료전지 기업 블룸에너지, 대중국 반도체 수출통제법 수혜주" | https://www.theguru.co.kr/news/article.html?no=111626 | sw
+2026-12-29 13:52 | 토요경제 | 순환경제·기업성장 정책 힘 실린다…기후부·중기부, 전담室 신설 | https://sateconomy.co.kr/news/view/1065587636771674 | b6
+2026-12-29 13:52 | 뉴스펭귄 | [2027 기후·멸종숙제] ② 1.5도 결국 넘는데, 탈탄소와 화석연료에 양다리 걸친 한국 | https://www.newspenguin.com/news/articleView.html?idxno=22649 | b5
+2026-12-29 13:52 | 비즈니스포스트 | [부광우의 정곡] '질 수 없는 주총' 만든 LF, 허울뿐인 그들의 '경청' | https://www.businesspost.co.kr/BP?command=article_view&num=455476 | b27
+2026-12-29 13:51 | 더구루 | 돈나무 언니 캐시 우드, 대중국 반도체 수출 통제 강화에 엔비디아 비중 절반 축소 | https://www.theguru.co.kr/news/article.html?no=111631 | sw
+2026-12-29 13:50 | efnews.co.kr | 기업은행, 한화솔루션과 재생에너지 정산 협약 ... 정부 탄소중립 정책에 기여 | http://www.efnews.co.kr/news/articleView.html?idxno=135141 | b1
+2026-12-29 13:50 | 글로벌이코노믹 | [2026 증시 결산] 9000선 환희에서 역대급 폭락까지…'롤러코스터'의 한 해 | https://www.g-enews.com/view.php?ud=202612291320168034923c501012_1 | b27
+2026-12-29 13:49 | 부산일보 | 월세 세액공제 1000만→1400만원으로…다음 연말정산부터 적용 | https://www.busan.com/view/busan/view.php?code=2026122913470408687 | b42
+2026-12-29 13:49 | 한국경제 | [포토] 의원총회 집결한 민주당…"법안 통과" 한목소리 | https://www.hankyung.com/article/202612298342i | b42
+2026-12-29 13:48 | 더구루 | 美법원, SEC 합의로 조성된 머스크·테슬라 기금 종결…잔액 재무부에 이관 | https://www.theguru.co.kr/news/article.html?no=111621 | sw
+2026-12-29 13:48 | 연합인포맥스 | 담합 조사 시작되면 자진신고 1순위도 과징금 낸다 | https://news.einfomax.co.kr/news/articleView.html?idxno=4451709 | b45
+2026-12-29 13:48 | 이뉴스투데이 | [신년사] 최진식 중견련 회장 “반도체 이후 준비해야···성장역진형 제도 일소” | http://www.enewstoday.co.kr/news/articleView.html?idxno=2509603 | b27,b42
+2026-12-29 13:48 | newstomato.com | 중기부, '기업성장정책실' 신설…유망 중기 집중 육성 | http://www.newstomato.com/ReadNews.aspx?no=1325644&inflow=N | b42
+2026-12-29 13:44 | SBS | 국민의힘 "조희대 탄핵 추진 원점 재검토"…국회 전원위 소집 요구 방침 | https://news.sbs.co.kr/news/endPage.do?news_id=N1008914419&plink=ORI&cooper=NAVER | b42
+2026-12-29 13:44 | 비즈한국 | [단독] ‘갑질 논란’ DL이앤씨, 부당해고 등 구제신청 급증…10대 건설사 중 최다 | https://bizhankook.com/articles/dl-enc-unfair-dismissal-complaints.html | b17?
+2026-12-29 13:43 | 데일리안 | 고용보험 가입 기준 ‘월 60시간→월 80만원’…내년부터 시행 | https://www.dailian.co.kr/news/view/1733200/?sc=Naver | b14
+2026-12-29 13:42 | 오마이뉴스 | 기술관료주의의 함정에 빠진 대한민국 | https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297910&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news | b5
+2026-12-29 13:42 | kmaeil.com | 인천환경공단, 공공기관 ESG 경영 활성화 위한 공동세미나 개최 | https://www.kmaeil.com/news/articleView.html?idxno=663676 | b36
+2026-12-29 13:42 | 아시아경제 | 정점식 "曺 탄핵추진 원점 재검토 해야…국회 전원위 소집 요구" | https://view.asiae.co.kr/article/2026122911494994143 | b42,sw
+2026-12-29 13:42 | kgnews.co.kr | 항만공사 통합에 200억 원 청구서…“경쟁력 강화 예산 잠식” 반발 확... | https://www.kgnews.co.kr/news/article.html?no=925504 | b17?
+2026-12-29 13:40 | 중앙이코노미뉴스 | 예보, 세종 이전 제동…김재섭 "서울 있어야 할 기관엔 예외를" | https://www.joongangenews.com/news/articleView.html?idxno=574011 | b17?
+2026-12-29 13:38 | 미디어펜 | 기후부 조직 개편, 1실 2국 4과 신설…메가프로젝트 속도낸다 | https://www.mediapen.com/news/view/1147669 | b6
+2026-12-29 13:36 | The Block | Putin signs law imposing up to five years in prison for illegal crypto mining | google:The Block#18ca3746 | ben2
+2026-12-29 13:36 | SBSBiz | 대학생 이어 중고등학생까지 거리로…왜? [직설] | https://biz.sbs.co.kr/article_hub/20000355522?division=NAVER | b15
+2026-12-29 13:36 | m-economynews.com | 중기부, 출범 9년 만에 ‘기업성장정책실’ 신설...혁신기업 집중 육성 | https://www.m-economynews.com/news/article.html?no=74912 | b42
+2026-12-29 13:33 | 서울경제 | 기후부, 태양광 전담과 1→4개로 확대…첨단산업전력공급과도 신설 | https://www.sedaily.com/article/20132079?ref=naver | b6
+2026-12-29 13:32 | 아시아타임즈 | 최진식 "반도체 호황 넘어 지속 가능한 성장 기반 마련해야" | https://www.asiatime.co.kr/article/20261229500256 | b17,b27
+2026-12-29 13:32 | 오마이뉴스 | 류기준 "같은 군비 내고 기본소득은 절반... 구조 개선해야" | https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298238&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news | b42
+2026-12-29 13:32 | newsworker.co.kr | 이해욱 DL그룹 회장 ‘직원 심야 소집’ 논란 계속…시민단체 이어 노조도 경찰 고발 | https://www.newsworker.co.kr/news/articleView.html?idxno=522259 | b16?,b17?
+2026-12-29 13:31 | 머니투데이 | 고용보험, 내년부터 월 80만원 벌면 가입…실업급여 보험료율 2%로 | https://www.mt.co.kr/economy/2026/12/29/2026122913113370108 | b14
+2026-12-29 13:30 | 신소재경제 | 산업부, 중견기업 성장 이끌 10대 초격차 기술 확정 | http://amenews.kr/news/view.php?idx=69295 | b6
+2026-12-29 13:29 | ESG News | India Extends Environmental Permits for Ports to 30 Years | google:ESG News#fa6220f7 | bgb11,bgb4
+2026-12-29 13:29 | 톱데일리 | [신년사 점검] [롯데건설] 조직 슬림 외친 오일근, '비용 다이어트' 결실 | https://www.topdaily.kr/articles/113674 | b20
+2026-12-29 13:28 | 소셜밸류 | 손경식 경총 회장 “기업하기 좋은 환경 조성해야…노동·규제 혁신 시급” | https://www.socialvalue.kr/news/view/1065587147435039 | b15,b17
+2026-12-29 13:26 | koreaittimes.com | [2026 현장 결산] AI에 일을 맡긴 해, 기업의 기준이 바뀌었다 | https://www.koreaittimes.com/news/articleView.html?idxno=160626 | b3,b4
+2026-12-29 13:26 | 아주경제 | 중기부, 출범 9년 만에 '실' 단위 신설...'기업성장정책실'로 혁신기업 육성 가속 | https://www.ajunews.com/view/20261229131924563 | b4,b42
+2026-12-29 13:25 | 파이낸셜뉴스 | 기후부, 메가프로젝트 전력공급과·태양광보급추진단 신설…56명 증원 | https://www.fnnews.com/news/202612291323288211 | b6
+2026-12-29 13:22 | 뉴스1 | 경제단체장 2027년 신년사…'성장 다변화·AI·제도개혁' 4대 화두 | https://www.news1.kr/industry/general-industry/6401528 | b15
+2026-12-29 13:20 | smedaily.co.kr | 기후부 첨단산업 전력·태양광·순환경제 전담 조직 신설 | http://www.smedaily.co.kr/news/articleView.html?idxno=368184 | b6
+2026-12-29 13:20 | todayenergy.kr | '한국형 배출권 시장안정화제도(K-MSR)' 내년 1월 시행 | https://www.todayenergy.kr/news/articleView.html?idxno=307619 | b2
+2026-12-29 13:20 | bosa.co.kr | 기후에너지환경부 조직 커진다 | https://www.bosa.co.kr/news/articleView.html?idxno=3019917 | b6
+2026-12-29 13:20 | 뉴스클레임 | 대구지역기업 2027년 경제 키워드 'AI 전환·내수 회복' 주목 | https://www.newsclaim.co.kr/news/articleView.html?idxno=3088983 | b15
+2026-12-29 13:20 | 팝콘뉴스 | [미리보는 2027] ② 2월 4일 토큰증권 개막…기관은 MMF, 개인은 조각투자부터 | http://www.popcornnews.net/news/articleView.html?idxno=145795 | b42,b47
+2026-12-29 13:19 | 아시아경제 | 기후부, '첨단산업전력공급과' 신설…메가프로젝트 지원 강화 | https://view.asiae.co.kr/article/2026122909055872021 | b6
+2026-12-29 13:14 | livebiz.today | 기후부 '순환경제정책실' 1급 조직 신설…국립기후과학원 신설 | https://www.livebiz.today/news/articleView.html?idxno=208164 | b6
+2026-12-29 13:14 | ccnnews.co.kr | 대전과기대, 건설안전기사 국가기술자격 과정 2년 연속 지정 | http://www.ccnnews.co.kr/news/articleView.html?idxno=420176 | b20
+2026-12-29 13:14 | press9.kr | 2027년 코스피 반등 기대…반도체 쏠림 완화 전망 | https://www.press9.kr/news/articleView.html?idxno=91155 | b27
+2026-12-29 13:14 | 메트로신문 | 정점식 “조희대 탄핵 원점 재검토…국회 전원위원회 소집 요구할 것” | https://www.metroseoul.co.kr/article/20261229500504 | b42
+2026-12-29 13:14 | siminsori.com | 해수부, 항만공사 통합 후속 용역비 200억 원 전가 논란…4개 항만지역 공동 반발 | https://www.siminsori.com/news/articleView.html?idxno=403005 | b17?
+2026-12-29 13:12 | 조선일보 | 가맹점주 5명만 모이면... 본사와 협상할 수 있다 | https://www.chosun.com/economy/economy_general/2026/12/29/R5JRTJFP75HY7EDDYOGLR7Z7XQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news | b42
+2026-12-29 13:12 | jbnews.com | 강준현 “세종시법 무산 땐 내년 1월 소급 재발의… 한은 노조와 당내 컨트롤타워로 소통” | https://www.jbnews.com/news/articleView.html?idxno=1519052 | b42
+2026-12-29 13:10 | 더구루 | 中 지리차, SMR·핵물리학 전문가 공개 채용…우주·신에너지까지 '포석' | https://www.theguru.co.kr/news/article.html?no=111591 | sw
+2026-12-29 13:08 | 매일일보 | [2026 국회결산 下] 825조 예산 합의한 국회, 민생법은 표류 | https://www.m-i.kr/news/articleView.html?idxno=2036200 | b27,b29,b42
+2026-12-29 13:08 | 한스경제 | 탄소배출권 3만원 시대…기업 감축투자 늘어날까 | http://www.hansbiz.co.kr/news/articleView.html?idxno=899290 | b2
+2026-12-29 13:06 | 내일신문 | DL이앤씨 노조 ‘심야 소집’ 이해욱 회장 고발 | https://www.naeil.com/news/read/613981?ref=naver | b17?
+2026-12-29 13:02 | 내일신문 | 민주당·국민의힘·소수 4당 갈라져…일몰법안 연내처리 난항 | https://www.naeil.com/news/read/613962?ref=naver | b42
+2026-12-29 13:01 | 세계일보 | 기후부, 조직개편… 메가프로젝트 전기·물 공급 전담 인력 50명 증원 | https://www.segye.com/newsView/20261229508570?OutUrl=naver | b6
+2026-12-29 13:00 | Al-Bawaba | Burgan Bank Highlights its ESG Strategy and Sustainability Reporting Experience at EPA Conference | google:Al-Bawaba#d1a0aead | bgb4
+2026-12-29 12:59 | 뉴스1 | 고용보험 가입 기준 월 60시간에서 월 80만 원으로…내년 1월 시행 | https://www.news1.kr/economy/employment-labor/6401284 | b14
+2026-12-29 12:58 | 뉴스1 | 기후부, 첨단산업 전력공급 전담조직 신설…56명 증원 | https://www.news1.kr/economy/trend/6401398 | b6
+2026-12-29 12:58 | 서울경제TV | 중기부, 9년 만에 실 단위 조직 신설…기업 성장 전 주기 지원 | https://www.sentv.co.kr/article/view/sentv202612290072 | b42
+2026-12-29 12:56 | 파이낸셜뉴스 | 조승환 "'부모 찬스' 없이 자산 쌓는 사회…계층 사다리 복원해야"[일문일답] | https://www.fnnews.com/news/202612281028547975 | b15,b16
+2026-12-29 12:56 | 머니투데이 | 국민의힘, 전원위 제안·필리버스터 고수…'曺 탄핵' 원점 재검토 압박 | https://www.mt.co.kr/politics/2026/12/29/2026122911532151280 | b42
+2026-12-29 12:50 | 에너지경제 | 메가프로젝트 지원에 힘 싣는 기후부…조직 개편 단행 | https://www.ekn.kr/web/view.php?key=20261229020339107 | b6
+2026-12-29 12:48 | 이투데이 | 기후부, 순환경제실·태양광추진단 등 1실·2국·4과 신설…정원 42명 순증 | https://www.etoday.co.kr/news/view/2666187 | b6
+2026-12-29 12:48 | 전기신문 | 반도체 전력 공급부터 태양광 100GW까지…기후부 조직 대수술 | https://www.electimes.com/news/articleView.html?idxno=376728 | b6
+2026-12-29 12:48 | m-economynews.com | 국힘, 조희대 탄핵 원점 재검토 요구...“국회 전원위원회 소집 추진” | https://www.m-economynews.com/news/article.html?no=74911 | b42
+2026-12-29 12:47 | RadioInfo Australia | Sustainability focus will turn to AI in 2027 | google:RadioInfo Australia#32844c7c | bgb4
+2026-12-29 12:46 | 경향신문 | 내년부터 고용보험 가입 기준 ‘근로시간→소득’ 전환…월 80만원 이상 벌면 가입 | https://www.khan.co.kr/article/202612291246001 | b14
+2026-12-29 12:44 | Dominican Today | Cuba’s real blockade is in Havana | google:Dominican Today#c5856635 | ben2
+2026-12-29 12:43 | 중앙일보 | 국힘 “조희대 탄핵 원점 재검토…전원위 소집 요구할 것” | https://www.joongang.co.kr/article/25491611 | b42
+2026-12-29 12:40 | mediafine.co.kr | 손경식 경총 회장 신년사… "기업하기 좋은 환경 조성해야 경제 도약" | https://www.mediafine.co.kr/news/articleView.html?idxno=97629 | b15
+2026-12-29 12:40 | pointe.co.kr | 근로시간 무관 월 80만원 벌면 고용보험 가입…실업급여 보험료율 2.0%로 ↑ - 포인트경제 | https://www.pointe.co.kr/news/articleView.html?idxno=89890 | b18,b42,b46
+2026-12-29 12:39 | 데일리안 | 기후부 조직개편…첨단산업 전력·용수 지원 등 56명 보강 | https://www.dailian.co.kr/news/view/1733075/?sc=Naver | b6
+2026-12-29 12:38 | ziksir.com | 기후부, 메가프로젝트 전력·용수 적기 공급 위한 전담 조직 신설 | https://www.ziksir.com/news/articleView.html?idxno=158798 | b6
+2026-12-29 12:37 | ESG News | OneSource Ranks in 94th Percentile in First S&P Global ESG Assessment | google:ESG News#830c9bf8 | bgb4
+2026-12-29 12:37 | ESG News | Canada Moves to Join International Solar Alliance With India | google:ESG News#a8537d11 | bgb4
+2026-12-29 12:34 | 팝콘뉴스 | [현장] 구글·애플 과징금 637억에도…게임업계 “실질적 피해 회복 필요” < 산업·IT < 상생경제 < 기사본문 | http://www.popcornnews.net/news/articleView.html?idxno=145787 | b16?
+2026-12-29 12:30 | hidomin.com | [새해 자본시장 달라지는 것들] 전자주총·생산적 ISA 도입·증시 사이드카 손질 | https://www.hidomin.com/news/articleView.html?idxno=735814 | b27,b29
+2026-12-29 12:29 | AOL.com | Costco shoppers have just days left to claim cash back reward | google:AOL.com#162143e5 | bgb6
+2026-12-29 12:29 | 노컷뉴스 | 기후부 56명 증원…첨단산업 전력·태양광 전담조직 신설 | https://www.nocutnews.co.kr/news/6628298?utm_source=naver&utm_medium=article&utm_campaign=20261229161816 | b6
+2026-12-29 12:27 | 더구루 | '탈 네이버'에도 또 뚫렸다…日 라인야후 '라인뮤직' 1만5000명 개인 정보 유출 | https://www.theguru.co.kr/news/article.html?no=111620 | sw
+2026-12-29 12:26 | 아주경제 | 2027년부터 고용보험 가입 기준 바뀐다…월 보수 80만원으로 전환 | https://www.ajunews.com/view/20261229095134796 | b14,sw
+2026-12-29 12:25 | 연합뉴스 | 기후부 순환경제실 신설…메가프로젝트 전기·물 공급 50명 증원 | https://www.yna.co.kr/view/AKR20261229053600530?input=1195m | b6
+2026-12-29 12:25 | 뉴시스 | '월 80만원' 고용보험 가입…노사 실업급여 보험료율 0.1%p씩↑ | https://www.newsis.com/view/NISX20261229_0003927061 | b42
+2026-12-29 12:22 | yonhapnewstv.co.kr | 조희대 탄핵 첫 준비기일…여야 여론전 치열 | http://www.yonhapnewstv.co.kr/news/MYH20261229122126aBd | b42
+2026-12-29 12:20 | 천지일보 | 국민의힘, 탄핵소추 취소 결의안 상정 촉구… “전원위원회 소집 요구할 것” | https://www.newscj.com/news/articleView.html?idxno=3461551 | b42
+2026-12-29 12:16 | public25.com | 메가프로젝트 지원·순환경제 사회 전환… 기후부 조직 개편안 국무회의 의결 | https://www.public25.com/news/articleView.html?idxno=61171 | b6
+2026-12-29 12:16 | 이투뉴스 | 흑연·텅스텐 재활용 소재에 국가 품질인증 도입 | http://www.e2news.com/news/articleView.html?idxno=337567 | b6
+2026-12-29 12:15 | 더구루 | 구다이글로벌 '스킨1004', 日 뷰티 어워드 16관왕…열도 공략 가속 | https://www.theguru.co.kr/news/article.html?no=111625 | sw
+2026-12-29 12:15 | ESG News | What Is ESG Reporting? Standards, Rules & Steps | google:ESG News#75c23815 | bgb4
+2026-12-29 12:14 | 더구루 | 치매 신약 '레켐비', 중국 첫 출시…美·日 찍고 대륙 공략 | https://www.theguru.co.kr/news/article.html?no=111624 | sw
+2026-12-29 12:12 | 뉴시스 | 중기부, 기업성장정책실 신설…신성장 발굴·육성 | https://www.newsis.com/view/NISX20261228_0003926679 | b4,b42
+2026-12-29 12:12 | natv.go.kr | 국민의힘, 매주 수요 정책 토론회 개최..."비정상을 정상으로" | https://www.natv.go.kr/natv/news/newsView.do?newsId=514906 | b15
+2026-12-29 12:11 | 헤럴드경제 | IMF 구제금융 칼바람에 쓰러진 기업, 뿔뿔이 흩어진 가족 고난 버텨냈지만, 쓰라린 상처…치유는 아직 끝나지 않았다 | https://biz.heraldcorp.com/article/10982870?ref=naver | b14
+2026-12-29 12:10 | ziksir.com | [2027 신년사] 손경식 경총 회장 “기업하기 좋은 환경 조성해야…노동시장 규제 완화 필요” | https://www.ziksir.com/news/articleView.html?idxno=158796 | b15,b17
+2026-12-29 12:10 | kor.theasian.asia | 구속 중에도 멈추지 않는 세비…국회의 ‘무죄추정’은 왜 특별한가 | http://kor.theasian.asia/archives/427755 | b42
+2026-12-29 12:08 | taxtimes.co.kr | [신년사]손경식 경총 회장 "도전·혁신 정신으로 신산업 개척…글로벌 선도국가 도약" | https://www.taxtimes.co.kr/news/article.html?no=278452 | b15
+2026-12-29 12:08 | SR타임스 | [신년사] 손경식 경총 회장, “2027년 산업 대전환기 지속 가능한 경제 성장 도모해야” | http://www.srtimes.kr/news/articleView.html?idxno=221552 | b15
+2026-12-29 12:06 | 메가경제 | [신년사] 손경식 경총 회장 ＂반도체 호황에 안주 말아야…노동·규제 혁신 시급＂ | https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578161897743 | b15
+2026-12-29 12:06 | 신아일보 | [2027 신년사] 중견련 최진식 "양극화 넘어 전 산업 균형잡힌 발전" | https://www.shinailbo.co.kr/news/articleView.html?idxno=5100278 | b27,b42
+2026-12-29 12:04 | 조선비즈 | [2027 신년사] 손경식 경총 회장 “국내 정치적 안정 필수… 정년연장 앞서 임금 개편·재고용 논의해야” | https://biz.chosun.com/industry/company/2026/12/29/2FYFT2EJ2FGLXE4ASTE7JCNTXE/?utm_source=naver&utm_medium=original&utm_campaign=biz | b15
+2026-12-29 12:03 | 뉴스1 | 일몰법 처리 놓고 대치…민주 "국민 발목잡아" 국힘 "민생 인질범" | https://www.news1.kr/politics/assembly/6401540 | b42
+2026-12-29 12:02 | ESG News | What Are ESG Ratings? Scales, Firms & Rules | google:ESG News#a97441a7 | bgb11
+2026-12-29 12:02 | 신아일보 | [2027 신년사] 경총 손경식 "정년연장 앞서 임금체계 개편·재고용 해법 찾자" | https://www.shinailbo.co.kr/news/articleView.html?idxno=5100214 | b15
+2026-12-29 12:02 | 서울경제TV | 손경식 경총 회장 “일률적 정년연장 땐 청년 일자리 위축될 것” | https://www.sentv.co.kr/article/view/sentv202612290006 | b15
+2026-12-29 12:02 | 브릿지경제 | 손경식 “정년연장보다 임금체계 개편 먼저…청년 일자리 지켜야” | https://www.viva100.com/article/20261229500256 | b15,b17
+2026-12-29 12:02 | 지디넷코리아 | 손경식 경총 회장 "반도체 호황 안주할 때 아냐…노동시장 규제 풀어야" - ZDNet korea | https://zdnet.co.kr/view/?no=20261229111359 | b15,b17
+2026-12-29 12:02 | 연합인포맥스 | [2027 신년사] 손경식 경총 회장 "'초광역특구법'에 노동특례 포함해야" < IB/기업 < 기사본문 | https://news.einfomax.co.kr/news/articleView.html?idxno=4451689 | b15
+2026-12-29 12:02 | 브릿지경제 | 경제계 “AI 시대 투자·혁신이 성장 좌우…수출 1조달러 넘어 새 도약” | https://www.viva100.com/article/20261229500254 | b15
+2026-12-29 12:02 | 아주경제 | [신년사] 손경식 경총 회장 "산업 대전환기, 경직된 노동시장 개혁 시급" / 아주경제 | https://www.ajunews.com/view/20261229090212555 | b15
+2026-12-29 12:02 | 이데일리 | 손경식 경총 회장 "반도체 호황 안주 안 돼…노동개혁·규제혁신 서둘러야" | https://www.edaily.co.kr/News/Read?newsId=03480086645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | b15,b17
+2026-12-29 12:02 | 한국금융신문 | 손경식 경총 회장 "정년 늘리기 전에 임금체계부터 바꿔야" [2027 신년사] - 한국금융신문 | https://www.fntimes.com/html/view.php?ud=2026122911073397077de3572ddd_18 | b15
+2026-12-29 12:02 | 아시아타임즈 | 손경식 "반도체 호황 안주 말아야…노동·규제 개혁 시급" | https://www.asiatime.co.kr/article/20261229500196 | b15,b17
+2026-12-29 12:02 | 쿠키뉴스 | 손경식 경총 회장 “반도체 호황 안주할 때 아냐…노동·규제 개혁 시급... | https://www.kukinews.com/article/view/kuk202612290079?mtm_campaign=naver | b15
+2026-12-29 12:02 | 파이낸셜뉴스 | 손경식 경총 회장 "노동시장 규제 풀고 '기업하기 좋은 환경' 만들어야" [신년사] | https://www.fnnews.com/news/202612290859338293 | b15,b17
+2026-12-29 12:01 | 전자신문 | 손경식 경총 회장 “정년 연장 앞서 임금체계 개편·재고용 논의해야” | https://www.etnews.com/20261229000176 | b15,b17
+2026-12-29 12:01 | 아이뉴스24 | 손경식 "반도체 호황 안주해선 안 돼"…노동시장·규제 개혁 촉구[신년사] | http://www.inews24.com/view/9992888 | b15,b17
+2026-12-29 12:01 | 헤럴드경제 | 손경식 경총 회장 “반도체 호황에 안주 말자…경직된 노동시장 규제부터 완화해야” | https://biz.heraldcorp.com/article/10982640?ref=naver | b15,b17
+2026-12-29 12:01 | 한국경제 | "정년만 늘렸다간…" 반도체 호황 속 '뼈 있는 쓴소리' | https://www.hankyung.com/article/202612298136g | b15
+2026-12-29 12:01 | 서울경제 | 경총 손경식 회장 “경제 재도약 위해선 노동 유연화·신산업 규제 혁신 이뤄야” | https://www.sedaily.com/article/20132006?ref=naver | b15
+2026-12-29 12:01 | 데일리안 | 손경식 경총 회장 "반도체 호황에 안주 말고 경제 재도약해야" [신년사... | https://www.dailian.co.kr/news/view/1732993/?sc=Naver | b15,b17
+2026-12-29 12:01 | 이데일리 | 최진식 중견련 회장 "반도체 이후 준비해야…국가적 총력 필요한 때" | https://www.edaily.co.kr/News/Read?newsId=03476806645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article | b27
+2026-12-29 12:00 | SR타임스 | [2026 철강 결산] 中 저가 공세·美 관세·CBAM '삼중고'…현지화·고부가제품 '승부' | http://www.srtimes.kr/news/articleView.html?idxno=220990 | b3,b4
+2026-12-29 12:00 | 뉴스웍스 | 금감원, 주총 공시 서식 개정…안건 분석 쉽게 바꾼다 | https://www.newsworks.co.kr/news/articleView.html?idxno=908410 | b27
+2026-12-29 12:00 | CBS News | No charges filed in Twin Flames Universe investigation, Michigan AG says | google:CBS News#2cba1f42 | ben2
+2026-12-29 12:00 | 스카이데일리 | 산업부, 중견기업 10대 초격차 후보 기술 키운다 | https://m.skyedaily.com/news_view.html?ID=316917 | b6
+2026-12-29 12:00 | 팝콘뉴스 | 2027년 달라지는 아파트 관리 제도..분리배출·입찰기준 등 전면 개편 | http://www.popcornnews.net/news/articleView.html?idxno=145786 | b12,b41,b46
+2026-12-29 12:00 | 디지털타임스 | 손경식 경총 회장 “기업 경영 판단, 노사 갈등 원인 안되도록 제도 개선해야” | https://www.dt.co.kr/article/12102924?ref=naver | b15
+2026-12-29 12:00 | 머니투데이 | 손경식 경총 회장 신년사 "기업하기 좋은 환경 조성해야..노동규제 완화 필요" | https://www.mt.co.kr/industry/2026/12/29/2026122909242184129 | b15
+2026-12-29 12:00 | 에너지경제 | 2027년 재계 화두는 ‘투자·사람·규제’ | https://www.ekn.kr/web/view.php?key=20261229029519016 | b15,b17
+2026-12-29 12:00 | 한스경제 | [신년사] 손경식 "반도체 호황 안주 안 돼…노동·규제 혁신 시급" | http://www.hansbiz.co.kr/news/articleView.html?idxno=899205 | b15,b17
