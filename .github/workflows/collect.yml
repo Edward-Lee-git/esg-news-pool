@@ -38,7 +38,7 @@ jobs:
           EXTRA_QUERIES_JSON: ${{ secrets.EXTRA_QUERIES_JSON }}
           PYTHONUNBUFFERED: "1"
           ADVANCE_STATE: ${{ github.event.inputs.advance }}
-        run: python scripts/collect.py
+        run: python scripts/collect_entry.py
 
       - name: Commit
         run: |
