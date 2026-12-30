@@ -1,157 +1,256 @@
-# collected: 2026-12-30 07:30 KST
-# window: 2026-12-29 00:00 ~ 2026-12-30 07:30 KST
-# part 1 of 1, lines: 151
+# collected: 2026-12-31 07:30 KST
+# window: 2026-12-30 00:00 ~ 2026-12-31 07:30 KST
+# part 1 of 2, lines: 250
 # format: date | media | title | url | tags
 # note: 직전 날짜 정기 수집본에 이미 실린 기사는 이 목록에서 제외되어 있음
 
-2026-12-30 07:30 | medicopharma.co.kr | 삼성바이오에피스 키트루다 시밀러, 3상·美 허가심사 병행…포마이콘과 전략 차별화 | https://www.medicopharma.co.kr/news/articleView.html?idxno=71137 | a10,ax2,ax5
-2026-12-30 07:02 | 더벨 | [더벨][종합상사 투자 점검] 삼성물산, 8년 키운 태양광 개발사업…직접... | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612281059567440105933 | a1
-2026-12-30 07:01 | 헤럴드경제 | ‘순수 CDMO’로 연매출 5조 앞둔 존 림 삼성바이오로직스 대표…K-바이오 새 역사 | https://biz.heraldcorp.com/article/10982459?ref=naver | a7,ax2
-2026-12-30 07:00 | newsroad.co.kr | 삼성바이오, 유럽 제약사 CMO 계약 2천738억으로 '껑충'…3개월 만에 3배 확대 | http://www.newsroad.co.kr/news/articleView.html?idxno=70456 | ax2
-2026-12-30 06:46 | 브릿지경제 | 삼성바이오로직스 임단협 잠정합의안 오늘 투표 마감⋯노사갈등 봉합되나 | https://www.viva100.com/article/20261230500019 | a7,ax2
-2026-12-30 06:02 | 땅집고 | 신해철 사망 의료사고 낸 병원의 최후…경매로 넘어간 병원장의 아파트 | https://realty.chosun.com/site/data/html_dir/2026/12/29/2026122902442.html | a1
-2026-12-30 06:02 | 땅집고 | "공정위 전관들 돈잔치 벌이나" 느닷없는 정비사업 담합조사에 음모론 난무 | https://realty.chosun.com/site/data/html_dir/2026/12/29/2026122902478.html | a1,a3
-2026-12-30 06:00 | 아이뉴스24 | 삼성바이오, '파업 리스크' 종지부 찍나⋯운명의 찬반투표에 촉각 | http://www.inews24.com/view/9993148 | a7,ax2
-2026-12-30 05:52 | Seoul Economic Daily | Chiikawa Draws Winter Crowds to Everland Before Dawn | google:Seoul Economic Daily#c897e703 | aen1
-2026-12-30 05:00 | Seoul Economic Daily | Korea to Fine Brakeless Bicycle Riders 40,000 Won From January | google:Seoul Economic Daily#e2d46778 | aen2
-2026-12-30 04:26 | Contract Pharma | FDA Accepts Samsung Bioepis’ BLA for Review for Proposed Keytruda Biosimilar | google:Contract Pharma#7e32067b | aen4
-2026-12-30 03:00 | 머니투데이 | 삼성바이오, 노사갈등 해결 실마리… '매출 7조' 도약 채비 | https://www.mt.co.kr/thebio/2026/12/30/2026122919380923532 | ax2
-2026-12-30 01:00 | Seoul Economic Daily | UK Ticket Wins 44.8 Million Pounds in EuroMillions, Holder Unknown | google:Seoul Economic Daily#abe44128 | aen1
-2026-12-30 00:06 | AD HOC NEWS | Merck & Co. stock: FDA accepts rival Keytruda biosimilar filing | google:AD HOC NEWS#74b33c02 | aen4
-2026-12-29 23:38 | yakup.com | FDA, 삼성바이오에피스 키트루다 바이오시밀러 본심사 착수…18개 질환... | https://www.yakup.com/news/index.html?mode=view&cat=12&nid=337218 | a10,ax2,ax5
-2026-12-29 23:14 | Business Upturn | Merck faces another Keytruda biosimilar challenger after FDA accepts Samsung Bioepis application for review | google:Business Upturn#99f0a72f | aen4
-2026-12-29 23:09 | 아이뉴스24 | 삼성바이오로직스, 유럽 제약사 위탁생산 계약 1803억 증액 | http://www.inews24.com/view/9993191 | a7,ax2
-2026-12-29 23:09 | 아이뉴스24 | 삼성바이오 노사, 1년 만에 잠정합의⋯노조, 사측 '6.2% 인상안' 수용 | http://www.inews24.com/view/9993180 | ax2
-2026-12-29 22:02 | 뉴스필드 | President Park Hak-kyu, Previously Fined for Obstructing Investigation and Opposed by NPS, at Samsung Electronics' M&A Control Tower | google:뉴스필드#ff77d9d6 | aen2
-2026-12-29 21:32 | autodaily.co.kr | 삼성물산, 광주 신가동 재개발 수주⋯ 30년 만에 재진출 | https://www.autodaily.co.kr/news/articleView.html?idxno=603279 | a1
-2026-12-29 21:06 | Potret24.com | Agrinas Palma Nusantara Salurkan 1.152 Kotak Susu PKMK untuk Anak di Empat Kabupaten di Riau | google:Potret24.com#09679a8e | aid2
-2026-12-29 21:00 | TradingView | Samsung Bioepis Co., Ltd. Receives FDA Review of SB27 BLA | google:TradingView#ae66d0f9 | aen4
-2026-12-29 21:00 | Business Wire | U.S. FDA Accepts for Review BLA for SB27, Samsung Bioepis’ Proposed Biosimilar to Keytruda (Pembrolizumab) | google:Business Wire#5b17e32b | aen4
-2026-12-29 20:24 | 아시아경제 | [Breaking] Samsung C&T Selected as Contractor for Gwangju Singa-dong Redevelopment... Honam's First 'Raemian' | google:아시아경제#58e94a0e | aen1
-2026-12-29 20:24 | 아시아경제 | [속보]삼성물산, 광주 신가동 재개발 시공사 선정… 호남 첫 '래미안' | https://view.asiae.co.kr/article/2026122920064369241 | a1
-2026-12-29 20:18 | 뉴스1 | 삼성바이오로직스, 유럽에서 1803억 규모 위탁생산 추가 수주 | https://www.news1.kr/bio/general/6402286 | a7,ax2
-2026-12-29 20:10 | 데일리한국 | 삼성바이오로직스, 유럽 CMO 계약 확대…2738억원 규모 | https://daily.hankooki.com/news/articleView.html?idxno=1439949 | a7,ax2
-2026-12-29 19:15 | 재경일보 | Samsung Biologics reaches tentative agreement on wage and collective bargaining... ratification vote until the 30th | google:재경일보#b874ddfd | aen3
-2026-12-29 18:53 | YTN | 삼성바이오 노사 임단협 잠정 합의...임금 6.2%↑ | https://www.ytn.co.kr/_ln/0102_202612291853322094 | ax2
-2026-12-29 18:53 | 더팩트 | 삼성바이오 노사, 임금 6.2% 인상 잠정 합의…30일 조합원 투표 | https://news.tf.co.kr/read/economy/2406831.htm | ax2
-2026-12-29 18:52 | 아시아경제 | Samsung Biologics Raises CMO Contract with European Pharma Company to 273.8 Billion Won | google:아시아경제#0d8b2c49 | aen3
-2026-12-29 18:52 | 아시아경제 | 삼성바이오, 유럽 제약사 CMO 계약 2738억원으로 증액 | https://view.asiae.co.kr/article/2026122918525822277 | ax2
-2026-12-29 18:44 | MTN | 삼성바이오로직스 노사, 임금 6.2% 인상 잠정합의 | https://news.mtn.co.kr/article/2026122918431527857 | a7,ax2
-2026-12-29 18:44 | 뉴데일리경제 | 1년 끈 삼성바이오 임단협 … 노조, 결국 사측 6.2% 인상안 수용 | https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950353.html | ax2
-2026-12-29 18:39 | 뉴스웍스 | Samsung Biologics increases contract manufacturing agreement with European pharmaceutical company by 180.3 billion won | google:뉴스웍스#762cd698 | aen3
-2026-12-29 18:38 | 파이낸셜뉴스 | 삼성바이오, 임단협 1년 만에 6.2% 잠정합의...30일 투표가 마지막 고비 | https://www.fnnews.com/news/202612291833459084 | ax2
-2026-12-29 18:37 | 파이낸셜뉴스 | Samsung Biologics and Union Reach Tentative Deal on a 6.2% Pay Raise After a Year... Vote on the 30th Is the Final Hurdle | google:파이낸셜뉴스#b928d12a | aen3
-2026-12-29 18:32 | 데일리안 | 삼성바이오, 유럽 제약사와 CMO 계약 증액…총 2738억원 규모 | https://www.dailian.co.kr/news/view/1733435/?sc=Naver | ax2
-2026-12-29 18:32 | livebiz.today | 삼성바이오 겹경사...임단협 잠정합의 날 유럽 제약사와 2천700억짜리 위탁생산 계약(종합) | https://www.livebiz.today/news/articleView.html?idxno=208190 | ax2
-2026-12-29 18:32 | 인더스트리뉴스 | 삼성바이오 노사, 임금 6.2% 인상 잠정합의…보상 협의체 신설 | https://www.industrynews.co.kr/news/articleView.html?idxno=92482 | ax2
-2026-12-29 18:27 | kizmom.com | 삼성바이오로직스, 유럽 제약사 위탁생산 계약 2738억원…3개월 만에 1803억원 증액 | https://www.kizmom.com/news/articleView.html?idxno=114976 | a7,ax2
-2026-12-29 18:25 | BigGo Finance | Samsung Biologics Expands European Pharma CMO Contract to 273.8 Billion Won, 2.9x in Two Months | google:BigGo Finance#308f31ff | aen3
-2026-12-29 18:22 | 아주경제 | 삼성바이오로직스, 유럽 제약사와 잇단 증액 계약…이틀 새 2178억원 늘어 | https://www.ajunews.com/view/20261229181052093 | a7,ax2
-2026-12-29 18:16 | 헤럴드경제 | ‘1년 만에’ 삼성바이오 노사 임금 6.2% 인상 합의…성과급은? [비즈360] | https://biz.heraldcorp.com/article/10983376?ref=naver | ax2
-2026-12-29 18:15 | 연합뉴스 | 삼성바이오, 유럽 제약사와 2천738억원 규모 위탁생산 계약 | https://www.yna.co.kr/view/AKR20261229166200017?input=1195m | ax2
-2026-12-29 18:14 | 헤럴드경제 | Samsung Biologics reaches 6.2% wage deal with union after year of talks | google:헤럴드경제#73c29061 | aen3
-2026-12-29 18:14 | thebigdata.co.kr | [공시] 삼성바이오로직스, 의약품 위탁생산 계약금액 2737억원으로 증가...11월 회사 관심도 43.1% 상승 | https://www.thebigdata.co.kr/view.php?ud=202612291746407220d0a8833aad_23 | a7,ax2
-2026-12-29 18:12 | 데일리안 | 삼성바이오로직스 노조, 사측 6.2% 인상안 수용…임단협 잠정합의 | https://www.dailian.co.kr/news/view/1733423/?sc=Naver | a7,ax2
-2026-12-29 18:06 | 히트뉴스 | [HIT알공] 삼성바이오, 유럽 제약사와 2738억원 위탁생산 계약 | https://www.hitnews.co.kr/news/articleView.html?idxno=82166 | ax2
-2026-12-29 18:03 | Seoul Economic Daily | Auto ELW Trading Surges, Closing In on Samsung-SK hynix Volume | google:Seoul Economic Daily#54aa6bed | aen1
-2026-12-29 18:02 | Chosunbiz | Samsung Biologics raises European drugmaker contract to 273.8 billion won | google:Chosunbiz#d7eab916 | aen3
-2026-12-29 18:00 | 아시아투데이 | 삼성바이오, 1년 만에 노사갈등 출구…신뢰 회복·생산 안정화 과제 | https://www.asiatoday.co.kr/kn/view.php?key=20261229010011167 | ax2
-2026-12-29 17:49 | Seoul Economic Daily | Blue Waves of Mourning Fill Muan Airport | google:Seoul Economic Daily#57cdb628 | aen1
-2026-12-29 17:44 | 아시아경제 | Samsung Biologics Labor and Management Tentatively Agree on 6.2% Wage Hike, Set Up Bonus Consultative Body | google:아시아경제#20fbe1ce | aen3
-2026-12-29 17:44 | insightkorea.co.kr | '노조 리스크 털어낸' 존 림 삼성바이오로직스 대표, 수주 속도 낸다 | https://www.insightkorea.co.kr/news/articleView.html?idxno=262463 | a7,ax2
-2026-12-29 17:44 | 아시아경제 | 삼성바이오 노사 임금 6.2% 인상 잠정합의…성과급 협의체 구성 | https://view.asiae.co.kr/article/2026122917444208370 | ax2
-2026-12-29 17:42 | 파이낸셜포스트 | 삼성바이오로직스 유럽 위탁생산 2738억…두달 만에 2억달러 '껑충' | https://www.financialpost.co.kr/news/articleView.html?idxno=309388 | a7,ax2
-2026-12-29 17:36 | BigGo Finance | South Korea's Samsung Biologics, Union Reach Tentative 6.2% Wage Deal, Ending Year-Long Strike Standoff | google:BigGo Finance#1d460e9c | aen3
-2026-12-29 17:35 | 서울경제 | 삼성바이오, 유럽서 1803억 추가 수주…두 달 만에 계약액 3배로 | https://www.sedaily.com/article/20132267?ref=naver | ax2
-2026-12-29 17:34 | Seoul Economic Daily | Samsung Biologics Wins 180.3 Billion Won More in Europe, Tripling Deal | google:Seoul Economic Daily#b4d14d8b | aen3
-2026-12-29 17:34 | newsprime.co.kr | 삼성바이오 노사, 장기 파업 끝 임단협 '잠정합의' | http://www.newsprime.co.kr/news/article.html?no=761181 | a7,ax2
-2026-12-29 17:28 | 비즈니스포스트 | 삼성바이오로직스 생산능력 확대 앞두고 수주잔고 감소, 존 림 미국 현지... | https://www.businesspost.co.kr/BP?command=article_view&num=455552 | a7,ax2
-2026-12-29 17:27 | 한국일보 | 삼성바이오 노조, 사측 임금 인상안 수용... 조합원 찬반 투표 돌입 | https://www.hankookilbo.com/news/article/A2026122916460003926?did=NA | ax2
-2026-12-29 17:25 | 매일경제 | 삼성바이오 노사 임단협 잠정합의 | https://www.mk.co.kr/article/12245260 | ax2
-2026-12-29 17:24 | 전자신문 | 삼성바이오 노조, 사측 6.2% 임금 인상안 수용 | https://www.etnews.com/20261229000445 | ax2
-2026-12-29 17:23 | ddaily.co.kr | “11월 주식 발행 76% 급증”…삼성바이오로직스 대규모 유상증자 영향 | https://www.ddaily.co.kr/page/view/2026122917222392437 | a7,ax2
-2026-12-29 17:13 | 뉴스1 | 삼성바이오로직스 노사, 임금 6.2%↑ 잠정합의…연내 타결 주목(종합) | https://www.news1.kr/bio/general/6402084 | a7,ax2
-2026-12-29 17:07 | 헤럴드경제 | Even in high-inflation times, shoppers seek 100% cashmere — why do coats priced above W2m keep selling? | google:헤럴드경제#0fa80440 | aen1
-2026-12-29 17:03 | dongascience.com | [의학바이오게시판] 식약처, AI 가짜 의사 등 부당광고 365건 적발 外 | https://www.dongascience.com/news/view/81645 | ax2?
-2026-12-29 16:54 | 톱스타뉴스 | 삼성바이오로직스, 매출 대비 6.01% 의약품 위탁생산 계약 체결 | https://www.topstarnews.net/news/articleView.html?idxno=16312968 | a7,ax2
-2026-12-29 16:49 | Seoul Economic Daily | Samsung Biologics Reaches Tentative Deal on 6.2% Wage Hike | google:Seoul Economic Daily#d5bea98e | aen1
-2026-12-29 16:48 | press9.kr | 삼성바이오로직스, 유럽 제약사 CMO 계약 1803억 증액 | https://www.press9.kr/news/articleView.html?idxno=91192 | a7,ax2
-2026-12-29 16:46 | 잡포스트 | 삼성에피스홀딩스 45만3,000원…3분기 영업이익 1,051억 원 | https://www.job-post.co.kr/news/articleView.html?idxno=248463 | a9,ax3,ax4
-2026-12-29 16:44 | efnews.co.kr | 11월 주식발행 76.1% 증가 … 삼성바이오 유상증자 영향 | http://www.efnews.co.kr/news/articleView.html?idxno=135164 | a7,ax2
-2026-12-29 16:37 | JournalArta | Lee Jae-yong to Discuss Samsung’s Growth Before CES | google:JournalArta#44702807 | aen1
-2026-12-29 16:31 | 뉴스웍스 | KOSPI rebounds 2% despite U.S. airstrike on Cuba…Recovered to the 5,200 level on bargain buying | google:뉴스웍스#47e1ff96 | aen1
-2026-12-29 16:22 | the-biz.co.kr | 발전소 베테랑이 산업재해 막는다… 한수원, 안전이음단 확대 | http://www.the-biz.co.kr/news/articleView.html?idxno=734310 | a1
-2026-12-29 16:08 | 매일경제 | [단독] 파업 삼성바이오 노조 결국 사측안 6.2% 수용 | https://www.mk.co.kr/article/12245133 | a7,ax2
-2026-12-29 16:07 | 매일경제 | Exclusive: Striking Samsung Biologics Union Ultimately Accepts Company's 6.2% Offer | google:매일경제#53854fe1 | aen3
-2026-12-29 16:04 | opinionnews.co.kr | 10대 건설사 정비사업 69조 '역대 최대'…공정위, 입찰 담합 '정조준' | http://www.opinionnews.co.kr/news/articleView.html?idxno=149015 | a1,a3
-2026-12-29 15:57 | Potret24.com | Pasar Palapa Pekanbaru Bersolek, Gotong Royong Digelar Jelang Peresmian 30 Desember | google:Potret24.com#c5b76d48 | aid2
-2026-12-29 15:50 | s-journal.co.kr | 건설업 저PBR 탈출 분수령… 2027년 주총 감사위원 3% 룰 첫 적용 | https://www.s-journal.co.kr/news/articleView.html?idxno=46889 | a1
-2026-12-29 15:35 | Riaupower.com | Hujan dan Pasang Air Laut Picu Banjir di Dumai, Genangan Capai 40 Sentimeter | google:Riaupower.com#2a336528 | aid6
-2026-12-29 15:31 | 조선일보 | Blood Test Corrects Alzheimer's Misdiagnosis in 3 Out of 4 Cases | google:조선일보#800cf0bf | aen1
-2026-12-29 15:21 | 머니투데이 | Samsung Biologics Logistics Resolves Labor Dispute Uncertainty… “Aims for 7 Trillion Won in Revenue Next Year” | google:머니투데이#8791f464 | aen3
-2026-12-29 15:21 | 머니투데이 | 삼성바이오로직스, 노사갈등 불확실성 해소…"내년 매출 7조 도전" | https://www.mt.co.kr/thebio/2026/12/30/2026122915122236201 | a7,ax2
-2026-12-29 15:20 | Haluan Riau | Jelang Tahun Baru, Harga Cabai Merah di Pasar Rengat Tembus Rp 120 Ribu - Haluan Riau | google:Haluan Riau#2e585e1f | aid2
-2026-12-29 15:20 | 일요서울 | 1년간 이어진 노사 갈등 마침표 찍나… 삼성바이오로직스, 노사 잠정합의안 도출 | https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527179 | a7,ax2
-2026-12-29 14:37 | Seoul Economic Daily | Korea Scraps 'Marriage Penalty' for Young Farmers From 2027 | google:Seoul Economic Daily#dd71bab7 | aen2
-2026-12-29 14:18 | 더트래커 | 삼성바이오, 폴리펩타이드 2.7조 인수 막바지…규제 승인 2곳 남았다 | https://thetracker.co.kr/View.aspx?No=4378292 | ax2
-2026-12-29 14:01 | sports.donga.com | 에버랜드, 눈썰매로 질주하고 붕어빵 앞에서 급제동…스노우 버스터 개장 [PS] | https://sports.donga.com/life/article/all/20261229/135283373/1 | a1,a6
-2026-12-29 13:54 | 이투데이 | 삼성바이오로직스 노사 ‘운명의 날’…1년 갈등 봉합될까 | https://www.etoday.co.kr/news/view/2666269 | a7,ax2
-2026-12-29 13:44 | 비즈한국 | [단독] ‘갑질 논란’ DL이앤씨, 부당해고 등 구제신청 급증…10대 건설사 중 최다 | https://bizhankook.com/articles/dl-enc-unfair-dismissal-complaints.html | a1
-2026-12-29 13:04 | 연합인포맥스 | 임단협 잠정합의한 삼성바이오…수주잔고 반등·대형 M&A '청신호' | https://news.einfomax.co.kr/news/articleView.html?idxno=4451704 | ax2
-2026-12-29 13:02 | arunews.com | 목동한신청구, 리모델링 시공자 우선협상대상자에 삼성물산 | https://www.arunews.com/news/articleView.html?idxno=71368 | a1
-2026-12-29 13:01 | 한국경제 | 선진국, 바이오시밀러 시장 육성…삼성에피스·셀트리온 '기대' | https://www.hankyung.com/article/202612114013i | ax3
-2026-12-29 13:00 | the-biz.co.kr | 삼성바이오, 브라질 진출 보폭 확대… 생산시설 인증 잇따라 | http://www.the-biz.co.kr/news/articleView.html?idxno=734281 | ax2
-2026-12-29 13:00 | press9.kr | 삼성바이오 생산 AZ 신약, 적응증 확대 가속 | https://www.press9.kr/news/articleView.html?idxno=91147 | ax2
-2026-12-29 11:50 | weekly.hankooki.com | 삼성바이오에피스, 노사문화대상 장관상…김경아 사장 산업포장 | https://weekly.hankooki.com/news/articleView.html?idxno=7200966 | a10,ax2,ax5
-2026-12-29 11:33 | Chosunbiz | KOSPI and KOSDAQ rise over 1% as retail and foreign investors buy | google:Chosunbiz#c2d47405 | aen3
-2026-12-29 11:23 | KPI뉴스 | 베트남 최대 LNG 수주전…포스코이앤씨·삼성물산, 현지 파트너 바꿔 재격돌 | https://www.kpinews.kr/newsView/1065568075701604 | a1
-2026-12-29 11:20 | newsroad.co.kr | 11월 기업 직접금융 조달 4% 감소…삼성바이오 유상증자에 주식 발행은 급증 | http://www.newsroad.co.kr/news/articleView.html?idxno=70418 | a7,ax2
-2026-12-29 11:18 | newstomato.com | 삼성바이오 노사, 임단협 잠정합의…조합원 투표 촉각 | http://www.newstomato.com/ReadNews.aspx?no=1325627&inflow=N | ax2
-2026-12-29 11:13 | Seoul Economic Daily | KOSPI Must Rise 47% for Retail Investors to Break Even | google:Seoul Economic Daily#d70fbdb4 | aen1
-2026-12-29 11:08 | 파이낸셜뉴스 | World's First Biopharma Contract Manufacturing Law Takes Effect on 31st, Boosting Korean Firms | google:파이낸셜뉴스#8981e974 | aen3
-2026-12-29 11:08 | The Korea Times | Everland to roll out Snow Buster sledding slopes for winter break | google:The Korea Times#5e21eb7e | aen1
-2026-12-29 11:08 | newstomato.com | (2026 바이오헬스 결산)주가 급락·파업·임상 실패…바람 잘 날 없었다 | http://www.newstomato.com/ReadNews.aspx?no=1325619&inflow=N | a7?,ax2?
-2026-12-29 11:08 | docdocdoc.co.kr | 바이오벤처 15곳 전원 탈락…'준혁신형'은 사다리인가 차별인가 | https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045829 | a10,ax2,ax5
-2026-12-29 11:06 | smedaily.co.kr | 삼성바이오 유상증자…국내 주식발행액 전체의 90.1% 차지 | http://www.smedaily.co.kr/news/articleView.html?idxno=368171 | a1,a7,ax2
-2026-12-29 11:05 | Seoul Economic Daily | Korea Flags 365 Online Ads Using AI-Generated Fake Doctors | google:Seoul Economic Daily#20bc283a | aen1
-2026-12-29 11:05 | BigGo Finance | AI Giants and K-Biotech Share the Stage: JPM Healthcare 2027 Opens in San Francisco in January | google:BigGo Finance#8a29bb76 | aen3
-2026-12-29 11:04 | 뉴스투데이 | 삼성바이오로직스 노사, 임단협 잠정합의...29~30일 조합원 찬반투표 | https://www.news2day.co.kr/article/20261229500144 | a7,ax2
-2026-12-29 11:00 | PPSS | 삼성바이오로직스 노사, 1년 만에 임단협 잠정합의…오늘부터 이틀간 조합원 투표 | https://www.ppss.kr/news/articleView.html?idxno=328992 | a7,ax2
-2026-12-29 10:52 | news.bbsi.co.kr | 11월 주식 발행액 3조원 육박…삼성바이오로직스 유상증자 영향 | https://news.bbsi.co.kr/news/articleView.html?idxno=4127609 | a7,ax2
-2026-12-29 10:48 | 시사저널 | 삼성바이오 노사 1년 만에 잠정합의…부결 땐 집행부 사퇴 | https://www.sisajournal.com/news/articleView.html?idxno=399023 | ax2
-2026-12-29 10:43 | 매일경제 | Samsung Biologics reaches tentative labor deal after yearlong dispute | https://www.mk.co.kr/article/12244895 | a8,aen3
-2026-12-29 10:33 | ddaily.co.kr | 오픈AI도 삼성바이오도 샌프란시스코로…2027년 바이오 시장 화두는 | https://www.ddaily.co.kr/page/view/2026122909405470198 | ax2
-2026-12-29 10:13 | 뉴스1 | 연말에도 멈추지 않는 삼성바이오…1~5공장 24시간 가동 | https://www.news1.kr/bio/pharmaceutical-bio/6401237 | ax2
-2026-12-29 10:12 | 삼성물산 뉴스룸 | Winter, by Degree: Samsung C&T Fashion Group Redefines the Seasonal Wardrobe | google:삼성물산 뉴스룸#17d3b2c2 | aen1
-2026-12-29 10:06 | globalepic.co.kr | 삼성바이오로직스 노사, 임단협 잠정합의안 도출… 30일까지 찬반 투표 | https://www.globalepic.co.kr/view.php?ud=2026122910040624944ee4ea3d05_29 | a7,ax2
-2026-12-29 10:04 | 아시아경제 | KOSPI Rebounds 1%, Tops 5,200; Samsung Electronics and SK hynix Also Gain | google:아시아경제#c218f0d2 | aen1
-2026-12-29 10:04 | 뉴스1 | 삼성바이오로직스 노사, 1년 갈등 종지부 찍나 | https://www.news1.kr/bio/general/6401186 | a7,ax2
-2026-12-29 10:02 | Seoul Economic Daily | Retail Investors Dump 1.8 Trillion Won of Samsung, SK hynix | google:Seoul Economic Daily#b7a7f2c5 | aen1
-2026-12-29 09:52 | pointe.co.kr | 11월 주식 발행 76% 급증…삼성바이오 유상증자 효과, 회사채는 8% 감소 | https://www.pointe.co.kr/news/articleView.html?idxno=89874 | a7,ax2
-2026-12-29 09:52 | it.chosun.com | 두 차례 파업 끝 합의점 찾았다… 삼성바이오 노사, 30일 최종 타결 판가름 | https://it.chosun.com/news/articleView.html?idxno=3000000004315 | a7,ax2
-2026-12-29 09:50 | 헤럴드경제 | Everland opens Snow Buster sledding zone for winter break | google:헤럴드경제#fc0809bb | aen1
-2026-12-29 09:48 | 미디어펜 | 11월 국내기업 주식발행 3조원 육박…삼성바이오로직스 유증 영향 | https://www.mediapen.com/news/view/1147651 | a7,ax2
-2026-12-29 09:40 | 이코노믹리뷰 | 삼성바이오에피스, 조직문화 개선·내부 결속 강화 '박차' | https://www.econovill.com/news/articleView.html?idxno=762567 | a10,ax2,ax5
-2026-12-29 09:26 | 쿠키뉴스 | 삼성바이오로직스 노사, 임단협 잠정합의…노조 쟁의행위 중단 | https://www.kukinews.com/article/view/kuk202612290016?mtm_campaign=naver | a7,ax2
-2026-12-29 09:22 | 한스경제 | 삼성바이오 2.7조 유증에…11월 기업 주식 발행 76% 급증 | http://www.hansbiz.co.kr/news/articleView.html?idxno=899116 | ax2
-2026-12-29 09:13 | Chosunbiz | Korean stocks rebound despite Cuba strikes and chip export concerns | google:Chosunbiz#37752f25 | aen3
-2026-12-29 09:08 | 뉴시안 | [기자수첩] '시험대' 오른 삼성바이오 노사 화합…안방 흔들릴 틈 없다 | https://www.newsian.co.kr/news/articleView.html?idxno=104035 | ax2
-2026-12-29 09:03 | 조선비즈 | 삼성바이오로직스 노사 임단협 잠정 합의…장기 분규 봉합 수순 | https://biz.chosun.com/science-chosun/bio/2026/12/29/BLDEPESEPVFXRPYWPSOHQ4I7EE/?utm_source=naver&utm_medium=original&utm_campaign=biz | a7,ax2
-2026-12-29 09:02 | Chosunbiz | Samsung Biologics and union reach tentative deal to end labor dispute | google:Chosunbiz#3c92a74c | aen3
-2026-12-29 09:01 | joseilbo.com | 삼성바이오 2.67조원 증자의 착시…中企 자금조달 58% ‘뚝’ | http://www.joseilbo.com/news/news_read.php?uid=582743&class=18&grp= | ax2
-2026-12-29 09:00 | 파이낸셜포스트 | '삼성바이오 효과' 11월 주식 발행 76% ↑…기업 직접금융은 ↓ | https://www.financialpost.co.kr/news/articleView.html?idxno=309218 | ax2
-2026-12-29 08:56 | 아시아타임즈 | 삼성바이오로직스 노사, 1년 만에 임단협 잠정합의…갈등 마침표 찍나 | https://www.asiatime.co.kr/article/20261229500045 | a7,ax2
-2026-12-29 08:55 | 재경일보 | Samsung Biologics to raise 2.665 trillion won in capital increase… November public offering hits 2.9562 trillion won | google:재경일보#73e64992 | aen3
-2026-12-29 08:53 | 한국경제 | 삼성바이오 노사, 1년 만에 임단협 잠정합의…30일까지 찬반투표 | https://www.hankyung.com/article/202612297441i | ax2
-2026-12-29 08:52 | insight.co.kr | 창사 첫 전면파업까지 갔던 삼성바이오 노사, 1년 만에 임단협 잠정합의 | https://www.insight.co.kr/news/587797 | a7,ax2
-2026-12-29 08:50 | 연합인포맥스 | 미국 쿠바 공습과 삼성바이오 노사 합의도출 등 이시각 주요뉴스 | https://news.einfomax.co.kr/news/articleView.html?idxno=4451607 | ax2
-2026-12-29 08:42 | 한스경제 | 삼성바이오로직스 노사 갈등 '마침표' 찍나…30일 운명의 투표 | http://www.hansbiz.co.kr/news/articleView.html?idxno=899096 | a7,ax2
-2026-12-29 08:36 | 아시아경제 | Everland's "Snow Buster" Sledding Hill Opens... Free for Everland Visitors | google:아시아경제#296cd25a | aen1
-2026-12-29 08:32 | 로이슈 | 미아2구역 시공자 선정 파행…잇단 의혹에 갈등 심화 | https://www.lawissue.co.kr/view.php?ud=20261229004014872567191f6c6e_12 | a1
-2026-12-29 08:29 | Seoul Economic Daily | Bargain Hunting Lifts Samsung, SK hynix, Rare-Earth Stocks Despite U.S. Strikes on Cuba | google:Seoul Economic Daily#3253641e | aen1
-2026-12-29 08:14 | 세계일보 | 삼성바이오 주식 수 4.9% 늘었다…2조6650억원 유증 자금 어디로 | https://www.segye.com/newsView/20261229502597?OutUrl=naver | ax2
-2026-12-29 08:10 | 신아일보 | 삼성웰스토리, 외식 프랜차이즈 메뉴 온라인 상품화 지원…플롭 냉동피자 컬리 입점 | https://www.shinailbo.co.kr/news/articleView.html?idxno=5099766 | a12,ax6
-2026-12-29 08:06 | medicopharma.co.kr | 삼성바이오에피스 ‘탈츠 시밀러’ 1상 모집 종료…유럽 3상 면제 기준 주목 | https://www.medicopharma.co.kr/news/articleView.html?idxno=71121 | a10,ax2,ax5
-2026-12-29 07:40 | jasm.co.kr | 11월 주식 발행, 전월보다 76.1% 증가…삼바 유상증자 영향 | https://www.jasm.co.kr/news/view/329359/?sc=Naver | a7,ax2
-2026-12-29 07:32 | mbnmoney.mbn.co.kr | 삼성바이오 대규모 유증 영향…11월 주식 발행 76% 늘어 2조9천억 | http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005993782 | ax2
-2026-12-29 06:25 | Seoul Economic Daily | Watches Detect Sleep Disorders, Shoes Read Fall Risk: The 'Wearable Hospital' | google:Seoul Economic Daily#df67c3c7 | aen1
+2026-12-31 06:12 | 히트뉴스 | 대웅·메디톡스 균주전쟁, 콜린 재평가… 새해 이어지는 소송전 | https://www.hitnews.co.kr/news/articleView.html?idxno=82025 | a10,ax2,ax5
+2026-12-31 06:10 | cbci.co.kr | 오가노이드주 강세…드림씨아이에스 10%대, 엠비디·삼성바이오로직스 8%대 | https://www.cbci.co.kr/news/articleView.html?idxno=640251 | a7,ax2
+2026-12-31 06:02 | 한국금융신문 | 대형 딜이 가른 ECM 성적표…IPO '삼성증권' 유상증자 '한투증권' 1위 [2026 IB 결산 - ECM] | https://www.fntimes.com/html/view.php?ud=2026123020233557130f4390e77d_18 | a7,ax2
+2026-12-31 06:00 | 한스경제 | [데스크칼럼] 삼성바이오로직스, 비 온 뒤 더 단단해지길 | http://www.hansbiz.co.kr/news/articleView.html?idxno=899903 | a7,ax2
+2026-12-31 05:44 | Seoul Economic Daily | Cuba Strikes Split Trump's MAGA Base: 'We All Got Duped' | google:Seoul Economic Daily#6db4103c | aen1
+2026-12-31 00:32 | 동아일보 | 삼성바이오 노사, 1년만에 임단협 타결 | https://www.donga.com/news/Economy/article/all/20261230/135293745/2 | ax2
+2026-12-31 00:30 | Haluan Riau | PT Inecda Salurkan CSR Bantu Korban Banjir di Kecamatan Rengat - Haluan Riau | google:Haluan Riau#32b0120c | aid2,aid8
+2026-12-31 00:26 | cbci.co.kr | 삼성바이오로직스 8.3%·에코프로비엠 9.4% 상승…코스피 1.16% 하락·코스닥 2.27% 올라 | https://www.cbci.co.kr/news/articleView.html?idxno=640177 | a7,ax2
+2026-12-31 00:08 | SabangMeraukeNEWS | Penyitaan Kebun Sawit, Militer, dan Kredibilitas Berkelanjutan | google:SabangMeraukeNEWS#fa732c5c | aid8
+2026-12-31 00:04 | Potret24.com | Agrinas Palma Nusantara Renovasi Dua Musholla dan Perbaiki Drainase di Riau Lewat Program TJSL | google:Potret24.com#6676a701 | aid2
+2026-12-31 00:02 | Seoul Economic Daily | KDB Union Backed Politicians to Block Busan Move | google:Seoul Economic Daily#4b56be92 | aen1
+2026-12-31 00:02 | 중앙일보 | 삼성바이오 임단협 타결했지만…“이미 고객사 신뢰 훼손” | https://www.joongang.co.kr/article/25492217 | ax2
+2026-12-30 23:24 | 뉴스웍스 | 고객사 홍보 도왔더니 식자재 거래 10%↑…삼성웰스토리, 올해 30여 곳 지원 | https://www.newsworks.co.kr/news/articleView.html?idxno=908689 | a12,ax6
+2026-12-30 22:56 | 더퍼스트미디어 | 삼성웰스토리, 고객사 마케팅까지 지원하니 식자재 거래액 10% 이상 늘었다 | http://www.thefirstmedia.net/news/articleView.html?idxno=217648 | a12,ax6
+2026-12-30 22:50 | webeconomy.co.kr | 삼성물산, 2조42억원 규모 광주 신가동 재개발 수주…광주 첫 래미안 | https://www.webeconomy.co.kr/news/articleView.html?idxno=2434692 | a1
+2026-12-30 21:30 | econonews.co.kr | 코스피, 1%대 낙폭에 5200선 밑으로...삼성바이오로직스, 셀트리온 등 상승 | http://www.econonews.co.kr/news/articleView.html?idxno=449499 | a7,ax2
+2026-12-30 21:16 | Haluan Riau | Polres Inhu Amankan 19 Tersangka Penyalahgunaan BBM Subsidi, Dua Di Antaranya Pemain dari Jambi - Haluan Riau | google:Haluan Riau#7e4df4a4 | aid2
+2026-12-30 20:56 | 인천일보 | 삼성바이오 노사, 1년 진통 끝 임단협 마침표 | https://www.incheonilbo.com/news/articleView.html?idxno=1340563 | ax2
+2026-12-30 20:47 | Mongabay.co.id | Catatan Akhir Tahun: Nihilnya Pemulihan Lingkungan dan Perbaikan Tata Kelola Hutan | google:Mongabay.co.id#9b796894 | aid9
+2026-12-30 19:44 | newsquest.co.kr | “1년 진통 끝, 첫 전면파업 마침표”…삼성바이오로직스 노사, 임단협 전격 타결 | https://www.newsquest.co.kr/news/articleView.html?idxno=308018 | a7,ax2
+2026-12-30 19:35 | Pharmaceutical Technology | FDA accepts Samsung Bioepis’ SB27 BLA for review | google:Pharmaceutical Technology#305c1b25 | aen4
+2026-12-30 19:11 | 녹색경제신문 | 광주 신가동, 3년 만에 삼성물산으로 시공사 교체…공사비 부담은 숙제 | https://www.greened.kr/news/articleView.html?idxno=359105 | a1
+2026-12-30 19:10 | 더파마뉴스 | Korean HansBioMed faces additional $4.8 million BellaGel damages claim | google:더파마뉴스#b7bba9f1 | aen3
+2026-12-30 19:04 | sports.hankooki.com | [건설소식] 삼성물산 건설부문·호반그룹·부영그룹·IPARK현대산업개발·한화 건설부문·중흥그룹·대우건설 | https://sports.hankooki.com/news/articleView.html?idxno=6946153 | a1,a3
+2026-12-30 18:38 | TipRanks | Samsung Life Insurance Discloses 2027 Samsung C&T Transactions, Including ₩74,858 Million in Q3 | google:TipRanks#605bb78d | aen1
+2026-12-30 18:37 | Vietnam.vn | The Director of Thai Nguyen University held a meeting with Samsung C&T Group of South Korea. | google:Vietnam.vn#920f1a72 | aen1
+2026-12-30 18:26 | 데일리한국 | [건설업계 브리핑] 삼성물산·IPARK현산·대우건설·동부건설·현대건설·한화건설·LH·현엔 | https://daily.hankooki.com/news/articleView.html?idxno=1440358 | a1
+2026-12-30 18:24 | ddaily.co.kr | 삼성바이오·셀트리온 거점에 바이오과기원 추진…이훈기 의원 법안 발의 | https://www.ddaily.co.kr/page/view/2026123018214263926 | ax2
+2026-12-30 18:19 | 서울파이낸스 | 삼성바이오, 임단협 잠정합의안 가결···1년 노사 갈등 일단락 | https://www.seoulfn.com/news/articleView.html?idxno=647325 | ax2
+2026-12-30 18:10 | 데일리팝 | 광주 신가동 4718세대 재개발, 새 시공사에 삼성물산 선정 | http://www.dailypop.kr/news/articleView.html?idxno=106448 | a1
+2026-12-30 18:10 | 한겨레 | ‘창사 첫 파업’ 삼성바이오, 임단협 타결…법원 파업제한 영향 미친 듯 | https://www.hani.co.kr/arti/economy/marketing/1294390.html | a7,ax2
+2026-12-30 18:02 | woodkorea.co.kr | 삼성물산, 2조원 규모 광주 신가동 재개발 수주…4718세대 ‘래미안 광주’ 제안 | https://www.woodkorea.co.kr/news/articleView.html?idxno=93525 | a1
+2026-12-30 18:00 | biztribune.co.kr | 삼성바이오로직스 노사 임단협 1년 만에 타결…임금 6.2% 인상 | http://www.biztribune.co.kr/news/articleView.html?idxno=365380 | a7,ax2
+2026-12-30 18:00 | 서울경제TV | 삼성바이오 노사 임단협 타결…1년 파업 갈등 일단락 | https://www.sentv.co.kr/article/view/sentv202612300099 | a7,ax2
+2026-12-30 17:55 | Seoul Economic Daily | Hyundai E&C Chief Shifts Safety Focus to "Keeping" From "Building" | google:Seoul Economic Daily#e918018e | aen13
+2026-12-30 17:54 | 이코노믹리뷰 | [유통 브리프] 삼성웰스토리, 세븐일레븐, 이마트24, 퍼시스그룹 | https://www.econovill.com/news/articleView.html?idxno=762957 | a12,ax6
+2026-12-30 17:52 | jndn.com | 삼성물산, 광주 신가동 재개발 시공사 선정 | http://www.jndn.com/article.php?aid=1798620508445862096 | a1
+2026-12-30 17:47 | Finimize | Samsung Biologics Reaches Labor Deal After Year-Long Dispute | google:Finimize#15028aaa | aen3
+2026-12-30 17:46 | 서울경제 | 삼성바이오로직스, 임금 6.2% 인상…1년 만에 임단협 타결 | https://www.sedaily.com/article/20132800?ref=naver | a7,ax2
+2026-12-30 17:45 | Seoul Economic Daily | Samsung Biologics Raises Wages 6.2%, Ending Yearlong Labor Standoff | google:Seoul Economic Daily#05f8b361 | aen3
+2026-12-30 17:43 | 매일경제 | Korea Investment & Securities Reclaims No. 1 Spot in Equity Issuance After 6 Years; KB Securities Defends Bond Crown for 14th Straight Year | google:매일경제#78e11d18 | aen3
+2026-12-30 17:36 | 허프포스트코리아 | 삼성바이오로직스 1년간의 노사 갈등 끝냈다: 노조는 임금 6.2% 인상 수용... | https://www.huffingtonpost.kr/article/263390 | a7,ax2
+2026-12-30 17:30 | e코노미톡뉴스 | 호남에 첫발 내딛는 래미안…삼성물산, 광주 신가동 품었다 | https://www.economytalk.kr/news/articleView.html?idxno=426175 | a1
+2026-12-30 17:27 | 부산일보 | 삼성바이오로직스 임단협 1년 만에 타결…찬성률 80.61% | https://www.busan.com/view/busan/view.php?code=2026123017255925638 | a7,ax2
+2026-12-30 17:25 | BigGo Finance | Two Years Before Keytruda Patent Expiry, Samsung Bioepis' SB27 Enters FDA Full Review | google:BigGo Finance#e2d608ba | aen4
+2026-12-30 17:24 | fieldnews.kr | 임단협 1년 만에 타결됐지만 남은 부담…삼성바이오로직스, 3분기 재고평가손실 430억 | http://www.fieldnews.kr/news/articleView.html?idxno=34336 | a7,ax2
+2026-12-30 17:23 | PPID TNI AD | Sungai Indragiri dan Kuantan Meluap, Ratusan Rumah serta Ratusan Hektare Kebun Sawit Terdampak Banjir | google:PPID TNI AD#8797ae15 | aid6,aid8
+2026-12-30 17:18 | SBS | KOSPI, Which Hit 9,000 This Year, Closes 2026 at 5,177 With Annual Gain of 22.9% | google:news.sbs.co.kr#7185578d | aen1
+2026-12-30 17:18 | 한국경제 | 호남에 첫 래미안…삼성물산, 30년 만에 광주 입성 | https://www.hankyung.com/article/2026123017531 | a1
+2026-12-30 17:16 | thepowernews.co.kr | 삼성웰스토리, 고객사 30여 곳 마케팅 지원...식자재 거래액 평균 10% 이상 증가 | https://www.thepowernews.co.kr/view.php?ud=202612301126129418204ead0791_7 | a12,ax6
+2026-12-30 17:14 | 아주경제 | 삼성웰스토리, 식자재 고객사 마케팅 지원…거래액 10% 이상 늘어 | https://www.ajunews.com/view/20261230171217002 | a12,ax6
+2026-12-30 17:14 | 부산일보 | 삼성웰스토리, 고객사 홍보·마케팅 지원 | https://www.busan.com/view/busan/view.php?code=2026123017132124271 | a12,ax6
+2026-12-30 17:10 | GoRiau.com | Cabut Laporan Dugaan Pemalsuan Buku Nikah Terhadap Suparman, Opi Afdayani Akui Sempat Emosi dan Diprovokasi | google:GoRiau.com#7a310a4f | aid9
+2026-12-30 17:08 | insightkorea.co.kr | 최영재 삼성물산 대표, 호남·경남에 ‘첫 깃발’…지방에도 '래미안 바람' < 건설·부동산 < 산업 < 기사본문 | https://www.insightkorea.co.kr/news/articleView.html?idxno=262533 | a1
+2026-12-30 17:08 | wikileaks-kr.org | 삼성물산, 광주 신가동 재개발 시공사 선정, 올해 도시정비서 14.8조 수주 | https://www.wikileaks-kr.org/news/articleView.html?idxno=197220 | a1
+2026-12-30 17:08 | 더벨 | [더벨]삼성바이오로직스, '영업익 15% 성과급' 비용 리스크 해소 | https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612301530078240103288 | a7,ax2
+2026-12-30 17:08 | 헤럴드경제 | 파업·가처분·한노총까지…삼성바이오로직스 1년 진통 끝 ‘임단협 마침표’ | https://biz.heraldcorp.com/article/10984520?ref=naver | a7,ax2
+2026-12-30 17:00 | ekoreanews.co.kr | 삼성물산 건설부문, 2조 규모 광주 신가동 재개발 시공사 선정 | https://www.ekoreanews.co.kr/news/articleView.html?idxno=89921 | a1,a3
+2026-12-30 16:54 | niceeconomy.co.kr | [산업 브리핑] 삼성SDI·부영그룹·삼성물산·동부건설 | https://www.niceeconomy.co.kr/news/articleView.html?idxno=92514 | a1
+2026-12-30 16:54 | 비즈니스포스트 | [오늘의 주목주] '노사 갈등 해소 기대감' 삼성바이오로직스 주가 8%대 ... | https://www.businesspost.co.kr/BP?command=article_view&num=455641 | a7,ax2
+2026-12-30 16:54 | 글로벌이코노믹 | 삼성바이오에피스, 키트루다 바이오시밀러 美 FDA 심사 착수 | https://www.g-enews.com/view.php?ud=202612301638274618fda4f5ab74_1 | a10,ax2,ax5
+2026-12-30 16:54 | 아주경제 | 46조 '키트루다' 놓고 정면 승부…삼성바이오에피스, FDA 본심사 진입 | https://www.ajunews.com/view/20261230163607779 | a10,ax2,ax5
+2026-12-30 16:49 | 뉴스핌 | 삼성바이오로직스, 1년 만에 노사 갈등 봉합…생산 차질 리스크 덜었다 | https://www.newspim.com/news/view/20261230000885 | a7,ax2
+2026-12-30 16:48 | 일요신문 | [단독] 삼성물산, 세계 2위 초고층 빌딩 ‘메르데카118’ 발주처와 수천억 원대 중재중 | https://ilyo.co.kr/?ac=article_view&entry_id=514324 | a1
+2026-12-30 16:42 | newskr.kr | 삼성바이오 임단협 1년 만에 매듭…6.2% 인상 가결 | http://www.newskr.kr/news/articleView.html?idxno=109422 | ax2
+2026-12-30 16:40 | www.theconnectmoney.com | KOSPI Surges 101.1% in First Half, Plunges 38.9% in Second; Ends Year at 5,177.80 | google:www.theconnectmoney.com#c774b341 | aen3,aen5
+2026-12-30 16:35 | BigGo Finance | Trump Semiconductor Curbs Push KOSPI Back to 5,177; KOSDAQ Rebounds Over 2% | google:BigGo Finance#f1072711 | aen3
+2026-12-30 16:29 | 조선일보 | Tesla Files Trademark for Modular AI Data Center MEGAPOD in South Korea | google:조선일보#30b755d6 | aen1
+2026-12-30 16:28 | 아시아타임즈 | 삼성물산, 광주 신가동 2조원 수주…'래미안' 호남 첫발 | https://www.asiatime.co.kr/article/20261230500435 | a1
+2026-12-30 16:26 | 인더스트리뉴스 | 삼성바이오로직스 노사, 1년 만에 임단협 타결…임금 평균 6.2% 인상 | https://www.industrynews.co.kr/news/articleView.html?idxno=92565 | a7,ax2
+2026-12-30 16:25 | 블로터 | 삼성바이오 노사, 임금 인상 6.2% 합의…성과급 개편 불씨 여전 | https://www.bloter.net/news/articleView.html?idxno=682853 | ax2
+2026-12-30 16:24 | 녹색경제신문 | [2026 자본시장 결산②] 빚 갚기 위한 유상증자…상장사 자금조달의 역설 | https://www.greened.kr/news/articleView.html?idxno=359098 | a7,ax2
+2026-12-30 16:20 | 글로벌이코노믹 | 삼성바이오로직스, 창사 첫 전면파업 겪고 1년 만에 임단협 타결 | https://www.g-enews.com/view.php?ud=20261230160105487b065b72042_1 | a7,ax2
+2026-12-30 16:19 | The Korea Times | KOSPI ends year on weak note; Kosdaq jumps on battery, biotech stocks | google:The Korea Times#3e7306e1 | aen3
+2026-12-30 16:15 | 디지털타임스 | 42조원 ‘키트루다’ 핵심특허 만료 2년 앞…삼성에피스 선점 전략 순항 | https://www.dt.co.kr/article/12103238?ref=naver | ax3
+2026-12-30 16:10 | 더파마뉴스 | Samsung Biologics union approves labor deal with 80.61% vote | google:더파마뉴스#792fa5e1 | aen3
+2026-12-30 16:10 | 비즈니스포스트 | 삼성바이오에피스 '키트루다' 바이오시밀러, 미국 FDA 허가 심사 돌입 | https://www.businesspost.co.kr/BP?command=article_view&num=455623 | a10,ax2,ax5
+2026-12-30 16:09 | 전자신문 | 삼성바이오로직스 임단협 타결…조합원 80.61% 찬성 | https://www.etnews.com/20261230000391 | a7,ax2
+2026-12-30 16:06 | BigGo Finance | South Korea's KOSPI Ends Year at 5,177 After Breaching 9,000; Up 22.9% for 2026 but Down 38.9% in Second Half | google:BigGo Finance#648b6f52 | aen3,aen5
+2026-12-30 16:04 | 중앙일보 | 두 차례 파업 겪은 삼성바이오로직스, 1년 만에 임단협 타결 | https://www.joongang.co.kr/article/25492110 | a7,ax2
+2026-12-30 16:01 | 아시아경제 | '9,000-Point' KOSPI Makes History, Ends Year Around 5,100 | google:아시아경제#5da7d8bb | aen1
+2026-12-30 15:59 | 파이낸셜뉴스 | KOSPI, Which Climbed as High as 9,000 This Year, Closes at 5,177.80 [fn Closing Market Review] | google:파이낸셜뉴스#72845f04 | aen3
+2026-12-30 15:58 | 핀포인트뉴스 | [거래소 기관] 삼성바이오로직스·현대차·현대모비스 담고 삼성전자· SK하이닉스· 대한항공 팔았다 | https://www.pinpointnews.co.kr/news/articleView.html?idxno=519301 | a7,ax2
+2026-12-30 15:48 | Seoul Economic Daily | Kumho Tire Offers Up to 12-Month Interest-Free Installments on Winter Tires | google:Seoul Economic Daily#d062818e | aen1
+2026-12-30 15:46 | mbnmoney.mbn.co.kr | 삼성물산, 공사비 2조원대 광주 신가동 재개발 수주 | http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005995161 | a1
+2026-12-30 15:40 | thevaluenews.co.kr | [건설 레이더] IPARK몰·삼성물산·IPARK현대산업개발, 고객 공략… 맥스데이·광주 수주·목련마을 | http://www.thevaluenews.co.kr/news/view.php?idx=204908 | a1
+2026-12-30 15:40 | 딜사이트 | '창사 첫 파업' 삼성바이오, 1년 만에 임단협 마침표 | https://dealsite.co.kr/articles/175578 | a7?,ax2
+2026-12-30 15:38 | biztribune.co.kr | 삼성물산, 광주 신가동 재개발 시공사 선정…2조원 규모 래미안 조성 | http://www.biztribune.co.kr/news/articleView.html?idxno=365325 | a1
+2026-12-30 15:38 | press9.kr | 삼성바이오에피스, 고유상 부사장 사내이사 선임 | https://www.press9.kr/news/articleView.html?idxno=91263 | a10,ax2,ax5
+2026-12-30 15:34 | whitepaper.co.kr | 삼성바이오 노사, 1년 갈등 끝에 임금 6.2% 인상 임단협 타결 | http://www.whitepaper.co.kr/news/articleView.html?idxno=270207 | ax2
+2026-12-30 15:32 | 시사CAST | 삼성물산, 총 공사비 2조 규모 '광주 신가동 재개발' 시공사 선정 | http://www.sisacast.kr/news/articleView.html?idxno=103832 | a1
+2026-12-30 15:32 | 시사CAST | 삼성웰스토리, 식자재 거래액 평균 10% 이상 증가…‘고객사 홍보·마케팅’ 제공 결실 | http://www.sisacast.kr/news/articleView.html?idxno=103831 | a12,ax6
+2026-12-30 15:31 | Chosunbiz | Samsung Biologics and union reach wage deal after year of talks | google:Chosunbiz#9507a4bb | aen3
+2026-12-30 15:30 | AOL.co.uk | EU anti-deforestation rules kick in after years of resistance | google:AOL.co.uk#5f9059e9 | aen11
+2026-12-30 15:26 | 조선일보 | Samsung Biologics Labor and Management Reach Wage Agreement | google:조선일보#3fb7410b | aen3
+2026-12-30 15:25 | 재경일보 | Samsung Biologics labor union approves tentative agreement with 80.61% of votes in favor | google:재경일보#434cab10 | aen3
+2026-12-30 15:24 | 비즈워치 | 삼성바이오 노사, 임단협 1년 갈등 '잠정합의'로 일단락 | https://news.bizwatch.co.kr/article/healthcare/2026/12/30/0013 | ax2
+2026-12-30 15:22 | 미디어펜 | 삼성물산, 광주 첫 ‘래미안’ 짓는다…2조짜리 신가동 재개발 확보 | https://www.mediapen.com/news/view/1148049 | a1
+2026-12-30 15:20 | public25.com | 삼성물산, 전남광주 신가동 재개발 시공사 선정... 4178가구 조성 | https://www.public25.com/news/articleView.html?idxno=61357 | a1
+2026-12-30 15:16 | 히트뉴스 | 삼성바이오 노사, 1년여 갈등 끝 임단협 타결 | https://www.hitnews.co.kr/news/articleView.html?idxno=82205 | ax2
+2026-12-30 15:12 | SR타임스 | 삼성바이오로직스, 임단협 타결…1년 지속 노사갈등 해소 | http://www.srtimes.kr/news/articleView.html?idxno=221687 | a7,ax2
+2026-12-30 15:04 | 노컷뉴스 | 삼성바이오, 임단협 타결…'임금 6.2% 인상' 노사 합의 | https://www.nocutnews.co.kr/news/6629141?utm_source=naver&utm_medium=article&utm_campaign=20261230150328 | ax2
+2026-12-30 15:02 | 대한경제 | 삼성물산, 2조원 규모 광주 신가동 재개발 수주 | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301440217550378 | a1
+2026-12-30 14:59 | jnilbo.com | 삼성바이오로직스 노사, 창사 첫 파업 딛고 임단협 타결…임금 6.2% 인상 | https://www.jnilbo.com/news/articleView.html?idxno=90000101043 | a7,ax2
+2026-12-30 14:54 | 뉴데일리경제 | 광주 첫 래미안 … 삼성물산, 2조원 규모 신가동 재개발 수주 | https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050254.html | a1
+2026-12-30 14:48 | 아시아경제 | Prosecutors Likely to Conclude Judicial Processing of Vice Chairman Lee Jae-yong and Others This Week... Final Discussion Held Yesterday in Department Head Meeting | google:아시아경제#f0bab046 | aen1,aen2,aen3
+2026-12-30 14:48 | 한국금융신문 | 삼성물산, 2조원 신가동 재개발 품었다…광주 첫 래미안 진출 | https://www.fntimes.com/html/view.php?ud=202612301332349909048b718333_18 | a1
+2026-12-30 14:44 | kdfnews.com | 삼성바이오로직스 노사 임단협 타결…임금 6.2% 인상 합의 | http://www.kdfnews.com/news/articleView.html?idxno=192940 | a7,ax2
+2026-12-30 14:42 | newspost.kr | 삼성물산, 광주 첫 래미안 단지...신가동 재개발 수주 | https://www.newspost.kr/news/articleView.html?idxno=228929 | a1
+2026-12-30 14:40 | 아시아타임즈 | 삼성바이오로직스, 노사 리스크 털고 내년 '매출 7조원 시대' 정조준 | https://www.asiatime.co.kr/article/20261230500358 | a7,ax2
+2026-12-30 14:40 | Seoul Economic Daily | Samsung C&T Wins 2 Trillion Won Gwangju Redevelopment Project | google:Seoul Economic Daily#e1328d08 | aen1
+2026-12-30 14:39 | Seoul Economic Daily | Signiel Busan Revamps Premium Membership With Stronger Dining Perks | google:Seoul Economic Daily#87197782 | aen1
+2026-12-30 14:34 | 데일리한국 | 삼성바이오로직스, 임단협 타결…1년만에 노사 갈등 봉합 | https://daily.hankooki.com/news/articleView.html?idxno=1440203 | a7,ax2
+2026-12-30 14:33 | Seoul Economic Daily | Samsung Biologics, Epis Jump 9% on Labor Deal, U.S. Rule Change | google:Seoul Economic Daily#d4ba14d6 | aen3,aen5
+2026-12-30 14:32 | Seoul Economic Daily | Korail Opens Lunar New Year Ticket Sales Jan. 7, Triples Fare Penalty | google:Seoul Economic Daily#d35c012a | aen2
+2026-12-30 14:32 | 뉴데일리경제 | 삼성바이오 노조, 결국 사측 6.2% 인상안 수용 … 1년 갈등 종지부 | https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050200.html | ax2
+2026-12-30 14:30 | koreabiomed.com | Samsung Bioepis joins Formycon in FDA review for Keytruda biosimilar | https://www.koreabiomed.com/news/articleView.html?idxno=34355 | a11,aen4
+2026-12-30 14:28 | koreareport.co.kr | 삼성물산, 광주 신가동 재개발 수주…2조 42억원 규모 | https://www.koreareport.co.kr/news/articleView.html?idxno=56574 | a1
+2026-12-30 14:24 | Seoul Economic Daily | Samsung Biologics Settles Wage Talks After a Year, Pay Up 6.2% | google:Seoul Economic Daily#ff6ccdf5 | aen3
+2026-12-30 14:24 | 매일일보 | 삼성바이오로직스 임단협 잠정합의안 가결… 평균 임금인상률 6.2% 합의 | https://www.m-i.kr/news/articleView.html?idxno=2036890 | a7,ax2
+2026-12-30 14:23 | 파이낸셜뉴스 | 노사 갈등 끝낸 삼성바이오로직스, 9%대 급등 [종목 NOW] | https://www.fnnews.com/news/202612301416019955 | a7,ax2
+2026-12-30 14:22 | Korea JoongAng Daily | Samsung Biologics' union accepts new wage and bonus deal after a year of negotiations | google:Korea JoongAng Daily#c6b4bb6e | aen3
+2026-12-30 14:22 | 파이낸셜뉴스 | Samsung Biologics Shares Surge 9% After Union Approves Labor Deal [Stock NOW] | google:파이낸셜뉴스#6170a94a | aen3
+2026-12-30 14:22 | 아주경제 | 삼성바이오로직스, 창사 첫 파업 딛고 1년 만에 임단협 타결…임금 평균 6.2% 인상 | https://www.ajunews.com/view/20261230140018115 | a7,ax2
+2026-12-30 14:22 | obsnews.co.kr | 삼성바이오로직스 임단협 타결…임금 평균 6.2% 인상 | https://www.obsnews.co.kr/news/articleView.html?idxno=1548805 | a7
+2026-12-30 14:21 | 한경비즈니스 | 첫 전면파업까지 갔던 삼성바이오로직스…1년 만에 임단협 타결 | https://magazine.hankyung.com/business/article/202612301145b | a7,ax2
+2026-12-30 14:20 | Seoul Economic Daily | Worker Loses Finger at Daejeon Bakery Sungsimdang; Union Demands Probe | google:Seoul Economic Daily#d84dc66a | aen13
+2026-12-30 14:20 | ttlnews.com | 삼성물산, 광주 신가동 재개발 시공사 선정…4718세대 조성 | http://www.ttlnews.com/news/articleView.html?idxno=3176625 | a1
+2026-12-30 14:18 | 메디컬투데이 | 삼성물산, 2조 원 규모 광주 신가동 재개발 수주… 첫 래미안 입성 | https://www.mdtoday.co.kr/news/articleView.html?idxno=634321 | a1
+2026-12-30 14:18 | 포쓰저널 | 삼성바이오, 1년 노사갈등 봉합…성과급 갈등은 숙제 | http://www.4th.kr/news/articleView.html?idxno=2125218 | ax2
+2026-12-30 14:17 | 한국경제TV | 삼성바이오로직스 노사갈등 봉합…잠정합의안 80% 찬성 | http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300091&t=NN | a7,ax2
+2026-12-30 14:14 | newswell.co.kr | '광주 첫 래미안' 들어선다… 삼성물산, 2조원 규모 재개발 수주 | http://www.newswell.co.kr/news/articleView.html?idxno=24942 | a1
+2026-12-30 14:14 | 잡포스트 | 삼성물산 29만4,500원…오후 5% 하락 | https://www.job-post.co.kr/news/articleView.html?idxno=248645 | a1
+2026-12-30 14:13 | 조선일보 | 삼성바이오 노사, 1년 만에 갈등 봉합…임금 6.2% 인상 | https://www.chosun.com/economy/science/2026/12/30/POZHNID4QBHK7E37OTRA3WAJNQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news | ax2
+2026-12-30 14:12 | asiaa.co.kr | 삼성물산, 광주 신가동 4718가구 재개발 시공 맡는다 | https://www.asiaa.co.kr/news/articleView.html?idxno=278304 | a1
+2026-12-30 14:10 | 파이낸셜포스트 | 삼성바이오로직스, 길었던 노사 갈등 끝…임금 6.2%인상 합의 '가결' | https://www.financialpost.co.kr/news/articleView.html?idxno=309544 | a7,ax2
+2026-12-30 14:10 | insightkorea.co.kr | Samsung Biologics CEO John Rim Seeks to Revive Orders as Labor Dispute Nears Resolution | https://www.insightkorea.co.kr/news/articleView.html?idxno=262508 | a8
+2026-12-30 14:08 | 제민일보 | 삼성바이오로직스, 노사 대립 마침표…임금 6.2% 올리고 타결금 200% 지급 | https://www.jemin.com/news/articleView.html?idxno=856278 | a7,ax2
+2026-12-30 14:08 | 연합인포맥스 | 삼성바이오, 1년 끈 임단협 마무리…임금 6.2% 인상·타결금 200% | https://news.einfomax.co.kr/news/articleView.html?idxno=4451925 | ax2
+2026-12-30 14:08 | mediafine.co.kr | 삼성바이오 임단협 타결… 조합원 80.6% 찬성, 1년 만에 교섭 마무리 | https://www.mediafine.co.kr/news/articleView.html?idxno=97708 | ax2
+2026-12-30 14:08 | it.chosun.com | 삼성바이오 노사, 1년 만에 임단협 타결… 임금 6.2% 인상 합의 | https://it.chosun.com/news/articleView.html?idxno=3000000004462 | ax2
+2026-12-30 14:07 | 데일리안 | 삼성바이오로직스, 파업 리스크 해소…'수주 족쇄' 풀었다(종합) | https://www.dailian.co.kr/news/view/1733826/?sc=Naver | a7,ax2
+2026-12-30 14:04 | 한스경제 | 삼성바이오로직스 노사 극적 봉합…갈등 털고 '해피 뉴이어' | http://www.hansbiz.co.kr/news/articleView.html?idxno=899835 | a7,ax2
+2026-12-30 14:02 | 대한경제 | [부음] 최상문(전 삼성물산 국내영업팀 수석)씨 본인상 | https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301350571120361 | a1
+2026-12-30 13:58 | 뉴스1 | 삼성바이오로직스, 1년 만에 임단협 타결…경영 불확실성 덜었다(종합) | https://www.news1.kr/bio/pharmaceutical-bio/6403108 | a7,ax2
+2026-12-30 13:58 | newstomato.com | 삼성바이오 임단협 1년만 타결…임금 6.2% 인상 | http://www.newstomato.com/ReadNews.aspx?no=1325789&inflow=N | ax2
+2026-12-30 13:56 | 잡포스트 | 삼성에피스홀딩스 49만4,500원…50만원 근접 | https://www.job-post.co.kr/news/articleView.html?idxno=248636 | a9,ax3,ax4
+2026-12-30 13:55 | mydaily.co.kr | 노사 갈등 털어낸 삼성바이오로직스…2027년 성장 가속페달 | https://www.mydaily.co.kr/page/view/2026122922381765663 | a7,ax2
+2026-12-30 13:51 | 뉴스1 | Biotech and Battery Stocks Surge on Final Trading Day, KOSDAQ Up 1.2%, KOSPI Down 1.7% | google:뉴스1#2587d03b | aen3
+2026-12-30 13:50 | 1conomynews.co.kr | 삼성물산, 광주 신가동 재개발 수주…공사비 2조42억 | https://www.1conomynews.co.kr/news/articleView.html?idxno=52442 | a1
+2026-12-30 13:50 | segyebiz.com | 삼성바이오 노사 임단협, 8개월만의 타결… 일단 한숨 돌렸는데 내년은? - 세계일보 | http://www.segyebiz.com/newsView/20261230510139?OutUrl=naver | ax2
+2026-12-30 13:48 | 뉴스웍스 | [특징주] 유럽 제약사 위탁생산 계약 증액…삼성바이오로직스 7%↑ | https://www.newsworks.co.kr/news/articleView.html?idxno=908598 | a7,ax2
+2026-12-30 13:46 | 파이낸셜뉴스 | 삼성물산, 광주 신가동 재개발 시공사 선정...2조42억원 규모 | https://www.fnnews.com/news/202612301334084696 | a1
+2026-12-30 13:45 | 파이낸셜뉴스 | Samsung C&T Wins Singa-dong Redevelopment Contract in Gwangju Worth 2.0042 Trillion Won | google:파이낸셜뉴스#1ea5e05b | aen1
+2026-12-30 13:44 | 매일경제 | “Raemian Is Finally Coming to Gwangju”; A 4,718-Unit “Mammoth Complex” Worth About 2 Trillion Won Is Born | google:매일경제#996ca8cb | aen1,aen2
+2026-12-30 13:44 | 잡포스트 | 삼성바이오로직스 158만3,000원…오후 7.91% 상승 | https://www.job-post.co.kr/news/articleView.html?idxno=248626 | a7,ax2
+2026-12-30 13:44 | 한국일보 | 삼성바이오, 두 차례 파업에도 임금 6.2% 인상… 성과급 상한 유지 | https://www.hankookilbo.com/news/article/A2026123012470001893?did=NA | a7,ax2
+2026-12-30 13:41 | 더팩트 | 삼성바이오 노조 임단협 합의안 가결...1년 만에 노사 갈등 봉합 | https://news.tf.co.kr/read/economy/2407117.htm | ax2
+2026-12-30 13:40 | ziksir.com | 삼성바이오로직스 노사, 임단협 최종 타결…1년 갈등 마침표 | https://www.ziksir.com/news/articleView.html?idxno=159035 | a7,ax2
+2026-12-30 13:37 | 아시아경제 | Samsung Biologics Wage and Collective Bargaining Deal Reached After a Year; Average Pay to Rise 6.2% | google:아시아경제#49613e18 | aen3
+2026-12-30 13:36 | 아시아타임즈 | 삼성바이오로직스, 임단협 최종 타결…1년 만에 노사 갈등 마무리 | https://www.asiatime.co.kr/article/20261230500306 | a7,ax2
+2026-12-30 13:30 | MTN | 삼성바이오, 임단협 합의안 가결…1년 만에 노사 갈등 마무리 | https://news.mtn.co.kr/article/2026123012224165210 | ax2
+2026-12-30 13:29 | 매일경제 | Samsung C&T Wins 2 Trillion-Won Singa-dong Project, Gwangju’s First Raemian | google:매일경제#6e8bf473 | aen1,aen2
+2026-12-30 13:27 | Seoul Economic Daily | Seoul Caps Private Urban Complex Projects at 500% Floor Area Ratio | google:Seoul Economic Daily#9eb4375b | aen1
+2026-12-30 13:26 | 이코노미사이언스 | 광주 신가동에 4718세대 대단지 들어선다…삼성물산, '래미안 광주' 조성 | https://www.e-science.co.kr/news/articleView.html?idxno=143490 | a1
+2026-12-30 13:26 | 비즈니스코리아 | Samsung Biologics Labor Dispute Ends With 6.2% Wage Increase After Yearlong Standoff | https://www.businesskorea.co.kr/news/articleView.html?idxno=284979 | a8,aen3
+2026-12-30 13:24 | Indian Pharma Post | Samsung Bioepis’ Keytruda biosimilar candidate SB27 gets FDA review acceptance | google:Indian Pharma Post#898b79fd | aen4
+2026-12-30 13:21 | 뉴시스 | 삼성바이오 임단협 1년만에 타결…6.2%인상 합의(종합) | https://www.newsis.com/view/NISX20261230_0003929366 | ax2
+2026-12-30 13:18 | pointe.co.kr | 삼성바이오로직스 2026 임단협 가결…창사 첫 전면파업 등 1년 갈등 봉합 | https://www.pointe.co.kr/news/articleView.html?idxno=89960 | a7,ax2
+2026-12-30 13:16 | wolyo.co.kr | 삼성바이오, 창사 첫 파업 끝 임단협 타결…노조의 성적표는 | https://www.wolyo.co.kr/news/articleView.html?idxno=322962 | a7,ax2
+2026-12-30 13:15 | polinews.co.kr | 삼성바이오, 기존 고객 계약 확대 이어져···올해 공시 수주액 1.8조원 | https://www.polinews.co.kr/news/articleView.html?idxno=751918 | ax2
+2026-12-30 13:09 | SBSBiz | 창사 첫 파업까지 겪은 삼성바이오…임금 6.2% 인상, 1년 갈등 마무리 | https://biz.sbs.co.kr/article_hub/20000355866?division=NAVER | a7?,ax2
+2026-12-30 13:07 | 시대신문 | 삼성바이오 임단협 타결, 임금 회사안대로 6.2% 인상 | https://www.sidae.com/article/2026123012445730564 | ax2
+2026-12-30 13:03 | 서울경제 | 삼성바이오로직스, 유럽 CMO 계약 2738억으로 확대…두 달 새 2.9배 | https://www.sedaily.com/article/20132573?ref=naver | a7,ax2
+2026-12-30 13:02 | Seoul Economic Daily | Samsung Biologics Expands Europe CMO Deal to 273.8 Billion Won | google:Seoul Economic Daily#b98c1a06 | aen3
+2026-12-30 13:02 | 뷰어스 | [건설 Pick] 삼성물산, 2조원 규모 광주 신가동 재개발 수주 外 | https://theviewers.co.kr/View.aspx?No=4380045 | a1
+2026-12-30 13:00 | 글로벌이코노믹 | 삼성물산, 2조 규모 신가동 재개발 품었다…‘래미안 광주’ 첫선 | https://www.g-enews.com/view.php?ud=202612301257211594d6c92cbcc5_1 | a1
+2026-12-30 12:56 | 경북매일 | 삼성바이오 임금 6.2% 인상…1년 노사갈등 봉합 | https://www.kbmaeil.com/article/20261230500387 | ax2
+2026-12-30 12:53 | 머니투데이 | Samsung Biologics Logistics Union Approves Collective Bargaining Agreement… 6.2% Wage Hike | google:머니투데이#58672725 | aen3
+2026-12-30 12:53 | 머니투데이 | 삼성바이오로직스 노조 임단협 합의안 가결…임금 6.2% 인상 | https://www.mt.co.kr/thebio/2026/12/31/2026123012510852074 | a7,ax2
+2026-12-30 12:52 | mbn.mk.co.kr | 새해 앞두고 삼성바이오 임단협 타결…임금 6.2% 인상 | http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5239034 | ax2
+2026-12-30 12:44 | 뉴스웍스 | 삼성바이오로직스 임단협 잠정합의안 가결…80% 찬성 | https://www.newsworks.co.kr/news/articleView.html?idxno=908590 | a7,ax2
+2026-12-30 12:42 | 연합뉴스 | 새해 앞두고 삼성바이오 노사 임단협 타결…'파업 리스크' 해소 | https://www.yna.co.kr/view/AKR20261230095800017?input=1195m | a7,ax2
+2026-12-30 12:42 | livebiz.today | 삼성바이오 노사 임금 6.2% 인상 합의…찬성률 80.6% 가결 | https://www.livebiz.today/news/articleView.html?idxno=208220 | ax2
+2026-12-30 12:38 | 글로벌경제신문 | 삼성물산, 광주 신가동 재개발 사업 수주... 4718세대 건설 | https://www.getnews.co.kr/news/articleView.html?idxno=892459 | a1
+2026-12-30 12:34 | 뉴시안 | 삼성바이오 노사 갈등, 1년 만에 '종지부'…잠정합의안 '가결' 연내 봉합 | https://www.newsian.co.kr/news/articleView.html?idxno=104146 | ax2
+2026-12-30 12:28 | en.yna.co.kr | Unionized workers of Samsung Biologics approve wage deal after nearly 1 year of negotiations | https://en.yna.co.kr/view/AEN20261230004300320?input=2106m | a8,aen3
+2026-12-30 12:27 | 데일리안 | 삼성바이오 임단협 최종 타결…1년 만에 노사 갈등 일단락 | https://www.dailian.co.kr/news/view/1733787/?sc=Naver | ax2
+2026-12-30 12:26 | 스마트투데이 | 삼성물산, 2조 광주 신가동 재개발 수주… 올해 도시정비 수주 15조 육박 | https://www.smarttoday.co.kr/ko-kr/articles/114982 | a1
+2026-12-30 12:26 | RiauPagi.com | PT Tunggal Perkasa Plantations Gunakan Teknologi Tinggi dalam Pengolahan Sawit, Humas/CDO: Tapi Tidak Abaikan Lingkungan | google:RiauPagi.com#3038b036 | aid8
+2026-12-30 12:25 | BigGo Finance | South Korea's Samsung C&T Wins 2 Trillion Won Gwangju Singa-dong Redevelopment Project, First Raemian in Honam | google:BigGo Finance#ff304f50 | aen1
+2026-12-30 12:24 | 브릿지경제 | 삼성바이오로직스 임단협 가결⋯찬성률 80.61% | https://www.viva100.com/article/20261230500539 | a7,ax2
+2026-12-30 12:22 | koreatimes.co.kr | Samsung Biologics settles yearlong wage dispute | https://www.koreatimes.co.kr/path/A2026123010060002053 | a8,aen3
+2026-12-30 12:19 | 뉴시스 | 삼성바이오 노사, 1년갈등 끝냈다…임금 6.2% 인상 | https://www.newsis.com/view/NISX20261230_0003929325 | ax2
+2026-12-30 12:14 | 뉴스1 | 삼성바이오로직스 임단협 가결…1년 갈등 마침표 | https://www.news1.kr/bio/pharmaceutical-bio/6403016 | a7,ax2
+2026-12-30 12:12 | mbn.mk.co.kr | [속보] 삼성바이오 임단협 잠정합의안 가결 | http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5239032 | ax2
+2026-12-30 12:11 | SBSBiz | 1년만에 타결…삼성바이오 임단협 잠정합의안 가결 | https://biz.sbs.co.kr/article_hub/20000355861?division=NAVER | ax2
+2026-12-30 12:10 | 매일경제 | 삼성바이오로직스, 임단협 타결…임금 6.2% 인상·보상협의체 설립 | https://www.mk.co.kr/article/12245916 | a7,ax2
+2026-12-30 12:10 | 서울경제TV | 삼성바이오로직스, 찬성률 80.61%로 임단협 타결…1년 갈등 마침표 | https://www.sentv.co.kr/article/view/sentv202612300087 | a7,ax2
+2026-12-30 12:10 | 뉴시스 | [속보]삼성바이오 노조, 임단협 가결…80.6% 찬성 | https://www.newsis.com/view/NISX20261230_0003929317 | ax2
+2026-12-30 12:09 | 매일경제 | Samsung Biologics Union Deal Brings 6.2% Raise, Creates Compensation Consultative Body | google:매일경제#5670c50d | aen3
+2026-12-30 12:09 | 데일리안 | [속보] 삼성바이오 임단협 찬성률 80.61%로 가결…노사 분쟁 '끝' | https://www.dailian.co.kr/news/view/1733785/?sc=Naver | ax2
+2026-12-30 12:00 | Seoul Economic Daily | Seoul Police Repatriate Fugitive in 10 Billion Won Philippine Scam | google:Seoul Economic Daily#bec4a441 | aen2
+2026-12-30 11:50 | 중앙이코노미뉴스 | 광주에 첫 '래미안' 깃발…삼성물산, 2조 재개발 품었다 | https://www.joongangenews.com/news/articleView.html?idxno=574240 | a1
+2026-12-30 11:50 | 시사오늘 | 삼성물산, 정비사업 수주액 '15조원' 육박 | https://www.sisaon.co.kr/news/articleView.html?idxno=207363 | a1
+2026-12-30 11:50 | koreabiomed.com | Samsung Biologics' CDMO pact with European pharma nearly triples to $201M | https://www.koreabiomed.com/news/articleView.html?idxno=34351 | a8,aen3
+2026-12-30 11:42 | 비즈니스포스트 | 삼성물산 2조 규모 전남광주 재개발 수주, '래미안 광주' 4718세대 조성 | https://www.businesspost.co.kr/BP?command=article_view&num=455588 | a1
+2026-12-30 11:34 | newsprime.co.kr | [카드] 삼성물산, 광주광역시 신가동 재개발 '지역 1호 래미안 재탄생' 예고 | http://www.newsprime.co.kr/news/article.html?no=761263 | a1
+2026-12-30 11:32 | 매일일보 | [건설레이더] 삼성물산, 광주 신가동 4718세대 ‘래미안광주’ 재개발 사업 수주 | https://www.m-i.kr/news/articleView.html?idxno=2036733 | a1
+2026-12-30 11:28 | segyebiz.com | 삼성물산, 2조 규모 전남광주 신가동 재개발 수주... 단지명 '래미안 광주' | http://www.segyebiz.com/newsView/20261230507495?OutUrl=naver | a1
+2026-12-30 11:28 | 로이슈 | 삼성웰스토리, 식자재 고객사 마케팅 지원 확대…거래액 평균 10% 증가 | https://www.lawissue.co.kr/view.php?ud=202612301126129418204ead0791_12 | a12,ax6
+2026-12-30 11:26 | datanews.co.kr | 삼성물산 건설부문, 2조42억 원 규모 광주 신가동 재개발 수주 | http://www.datanews.co.kr/news/article.html?no=148417 | a1,a3
+2026-12-30 11:26 | koreatimes.co.kr | Samsung Bioepis clears FDA hurdle for Keytruda cancer drug biosimilar | https://www.koreatimes.co.kr/path/A2026123010300005402 | a11,aen4
+2026-12-30 11:24 | marketscreener.com | Samsung C&T Bags KRW2 Trillion Housing Redevelopment Contract; Shares Down 5% | google:marketscreener.com#fcae037c | aen1
+2026-12-30 11:24 | 비즈니스코리아 | Samsung Biologics Expands European CMO Deal | https://www.businesskorea.co.kr/news/articleView.html?idxno=284962 | a8,aen3
+2026-12-30 11:15 | 파이낸셜뉴스 | "삼성전자 급락하자 6억어치 사더니"...자사주 올해만 144억원어치 불어난 '갤럭시맨' | https://www.fnnews.com/news/202612301032416450 | a9,ax3,ax4
+2026-12-30 11:10 | 더파마뉴스 | Korean drugmaker Yuhan aims to complete AI drug platform in first half of 2027 | google:더파마뉴스#8f1d5fb5 | aen3
+2026-12-30 11:10 | PPSS | 삼성물산, 호남에 첫 ‘래미안’ 진출 확정 광주 신가동 2조원 재개발 수주 확정 | https://www.ppss.kr/news/articleView.html?idxno=329237 | a1
+2026-12-30 11:10 | 부산일보 | 삼성바이오 노사, 임금 6.2% 인상 잠정합의…찬반투표 돌입 | https://www.busan.com/view/busan/view.php?code=2026123011071928582 | ax2
+2026-12-30 11:05 | 재경일보 | Gwangju to Welcome Its First Raemian Apartment Complex... Samsung C&T Tapped for Singa-dong Redevelopment | google:재경일보#bfcc0c1d | aen1
+2026-12-30 11:04 | goodkyung.com | [굿모닝! 30일 건설업계 소식] 삼성물산·호반그룹·한화·HDC그룹·LH·동부건설 | https://www.goodkyung.com/news/articleView.html?idxno=294971 | a1
+2026-12-30 11:01 | Seoul Economic Daily | Employers Oppose Expanding Presumed Work-Related Illness Rules | google:Seoul Economic Daily#106ab5ea | aen13
+2026-12-30 11:00 | lcnews.co.kr | 현대엔지니어링·삼성물산, 재난 복구 모듈러 주택 기증·2조원대 대단지 수주 | https://www.lcnews.co.kr/news/articleView.html?idxno=213804 | a1
+2026-12-30 10:59 | ddaily.co.kr | 46조원 키트루다 시장 정조준…삼성바이오에피스, 美 FDA 본심사 진입 | https://www.ddaily.co.kr/page/view/2026123010543969725 | a10,ax2,ax5
+2026-12-30 10:54 | 허프포스트코리아 | 삼성물산 광주에서 첫 래미안 2조 규모 수주, 지방 도시정비사업 선별 ... | https://www.huffingtonpost.kr/article/263365 | a1
+2026-12-30 10:54 | smartbizn.com | 삼성물산, 광주 첫 래미안 짓는다···2조원 신가동 재개발 수주 | https://www.smartbizn.com/news/articleView.html?idxno=163866 | a1
+2026-12-30 10:50 | 토요경제 | 삼성바이오에피스, 연 매출 316억달러 항암제 ‘키트루다’ 복제약 美 허가 심사 돌입 | https://sateconomy.co.kr/news/view/1065571989221456 | a10,ax2,ax5
+2026-12-30 10:49 | 데일리안 | 광주에 첫 '래미안'…삼성물산, 신가동 재개발 수주 | https://www.dailian.co.kr/news/view/1733705/?sc=Naver | a1
+2026-12-30 10:48 | thebigdata.co.kr | [공시] 삼성물산, 2조42억원 규모 신가동 재개발 시공사 선정...11월 '재개발' 관심도 급상승 | https://www.thebigdata.co.kr/view.php?ud=202612300945094292d0a8833aad_23 | a1
+2026-12-30 10:48 | 뉴스웍스 | [부동산 나들이] LH '신규택지설계공모'·삼성물산 '광주 신가동 재개발 수주'·IPARK현산 '목련마을 재건축 현장 점검'·정인욱재단 '복지사각지대 지원' | https://www.newsworks.co.kr/news/articleView.html?idxno=908562 | a1
+2026-12-30 10:46 | dailymedi.com | 삼성바이오로직스 파업 종료…임단협 잠정합의 | https://www.dailymedi.com/news/news_view.php?wr_id=944189 | a7,ax2
+2026-12-30 10:46 | 뉴시스 | 모더나 백신특허소송 승소에 관련주 '질주'…소마젠 25%↑ | https://www.newsis.com/view/NISX20261230_0003929112 | a7,ax2
+2026-12-30 10:43 | joseilbo.com | 삼성물산, 2조원 규모 광주 신가동 재개발 수주…올해 누적 '14.8조' 역대... | http://www.joseilbo.com/news/news_read.php?uid=582846&class=17&grp= | a1
+2026-12-30 10:42 | 브릿지경제 | 삼성물산, 2조원 규모 신가동 재개발 수주…광주 첫 ‘래미안’ 짓는다 | https://www.viva100.com/article/20261230500175 | a1
+2026-12-30 10:42 | cstimes.com | 삼성물산, 광주 신가동 재개발 시공사 선정…'래미안 광주' 제안 | https://www.cstimes.com/news/articleView.html?idxno=733797 | a1
+2026-12-30 10:42 | 소비자가만드는신문 | 삼성물산, 2조 규모 광주 신가동 재개발 수주…호남 첫 래미안 탄생 | https://www.consumernews.co.kr/news/articleView.html?idxno=771595 | a1
+2026-12-30 10:40 | 파이낸셜포스트 | 삼성바이오에피스, '키트루다' 시밀러 美 허가 관문 진입 | https://www.financialpost.co.kr/news/articleView.html?idxno=309471 | a10,ax2,ax5
+2026-12-30 10:36 | 뉴시스 | 삼성물산, 광주 신가동 재개발 수주…호남 첫 래미안 | https://www.newsis.com/view/NISX20261230_0003928991 | a1
+2026-12-30 10:36 | thepowernews.co.kr | 삼성물산, 2조 규모 광주 신가동 재개발 수주…4718세대 조성 | https://www.thepowernews.co.kr/view.php?ud=202612301034241443de3f0aa1be_7 | a1
+2026-12-30 10:36 | newsfreezone.co.kr | 셀트리온 vs 삼성바이오에피스, 美관세·대형 항암제가 가른다 | https://www.newsfreezone.co.kr/news/articleView.html?idxno=726549 | a10,ax2,ax5
+2026-12-30 10:32 | 헤럴드경제 | Samsung C&T wins W2tr Gwangju redevelopment project, marking brand's first entry into the city | google:헤럴드경제#b16933ae | aen1
+2026-12-30 10:30 | 토요경제 | 삼성물산, 광주에 첫 래미안…2조원 규모 신가동 재개발 수주 | https://sateconomy.co.kr/news/view/1065575310292616 | a1
+2026-12-30 10:26 | moneystorm.kr | [시장추적] 광주에 첫 '래미안' 깃발 꼽은 삼성물산, 연말까지 현대건설과 치열한 1위경쟁....내년은 더 치열해질듯 | https://www.moneystorm.kr/news/articleView.html?idxno=10197 | a1
+2026-12-30 10:26 | newsroad.co.kr | 삼성물산, 광주 첫 '래미안 광주' 수주…4718가구 초대형 랜드마크 예고 | http://www.newsroad.co.kr/news/articleView.html?idxno=70477 | a1
+2026-12-30 10:20 | 파이낸셜투데이 | 삼성바이오 노사, 6.2% 인상 잠정합의…성과급 협의체로 접점 찾아 | http://www.ftoday.co.kr/news/articleView.html?idxno=373167 | ax2
+2026-12-30 10:19 | catchnews.kr | '1만평 광장·8㎞ 순환형 산책로' 삼성물산, 2兆 신가동 재개발 수주 | https://www.catchnews.kr/news/articleView.html?idxno=132223 | a1
+2026-12-30 10:18 | weeklytoday.com | [건설업계 동향] 삼성물산ㆍ현대엔지니어링ㆍIPARK현대산업개발 (12.30) | http://www.weeklytoday.com/news/articleView.html?idxno=807312 | a1
+2026-12-30 10:18 | 연합인포맥스 | 삼성물산, 2조원대 신가동 재개발 따내…광주 첫 '래미안' 선보인다 | https://news.einfomax.co.kr/news/articleView.html?idxno=4451860 | a1
+2026-12-30 10:16 | 아이뉴스24 | 삼성바이오에피스 '키트루다' 시밀러, 美 FDA 본심사 진입 | http://www.inews24.com/view/9993403 | a10,ax2,ax5
+2026-12-30 10:15 | 전자신문 | 삼성웰스토리, 식자재 공급 넘어 마케팅까지…고객사 거래액 10%↑ | https://www.etnews.com/20261230000140 | a12,ax6
